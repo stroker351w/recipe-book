@@ -12,3 +12,4 @@ samples/
 
 # Private social media data exports (chat history). Never publish.
 exports/
+.DS_Store
