@@ -1,0 +1,64 @@
+{
+  "id": "0249-steak-salad-with-chimichurri",
+  "seq": 249,
+  "title": "Steak Salad with Chimichurri",
+  "description": "A hearty, lettuce-free salad of seared steak, crisp cucumbers, cherry tomatoes, chickpeas and shaved parmesan tossed in a bright, garlicky chimichurri. It holds up beautifully for meal prep, and the flavors only get better as it sits.",
+  "category": "Salads",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chimichurri",
+      "items": [
+        "1/3 cup olive oil",
+        "1/4 cup cilantro, chopped",
+        "1/4 cup parsley, chopped",
+        "3 cloves garlic, minced",
+        "1 lemon, juiced",
+        "1 tsp oregano",
+        "1/2 tsp red pepper flakes",
+        "1/2 tsp salt",
+        "1/4 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Salad",
+      "items": [
+        "1 1/2 lbs steak of choice (ribeye or New York strip)",
+        "salt, to taste",
+        "black pepper, to taste",
+        "6 Persian cucumbers, chopped",
+        "2 cups cherry tomatoes, halved",
+        "1 (15 oz) can garbanzo beans, drained and rinsed",
+        "1/2 red onion, thinly sliced",
+        "1/2 cup parmesan cheese, freshly shaved"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix all chimichurri ingredients together in a small bowl or measuring cup. Taste and adjust seasoning as needed.",
+    "Season the steak generously on both sides with salt and pepper.",
+    "Heat a cast-iron skillet over medium-high heat until extremely hot.",
+    "Add the steak and leave it untouched for 3 minutes.",
+    "Flip and cook 3 minutes more, or to your desired doneness.",
+    "Remove from the heat and let rest for 10 minutes, then cut into bite-size cubes.",
+    "In a large bowl, combine the cucumbers, tomatoes, garbanzo beans, red onion and parmesan.",
+    "Pour the chimichurri over the vegetables and toss to coat well.",
+    "Add the steak cubes, toss again, and serve."
+  ],
+  "tips": [
+    "Because there's no lettuce, this salad won't get soggy, making it ideal for meal prep; the flavors improve over a few days.",
+    "Any steak works; ribeye or New York strip are great choices. Adjust searing time for thickness and preferred doneness.",
+    "Letting the steak rest 10 minutes before cutting keeps it juicy."
+  ],
+  "creator": "Kalejunkie",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1543680940473094&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1DGQK6LvBd",
+  "submitted_url": "https://www.facebook.com/share/r/1DGQK6LvBd/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:22:55+00:00",
+  "cover": "media/0249-steak-salad-with-chimichurri.jpg",
+  "qr": "media/0249-steak-salad-with-chimichurri-qr.svg"
+}

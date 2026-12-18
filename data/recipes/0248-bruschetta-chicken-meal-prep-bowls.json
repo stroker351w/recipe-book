@@ -1,0 +1,77 @@
+{
+  "id": "0248-bruschetta-chicken-meal-prep-bowls",
+  "seq": 248,
+  "title": "Bruschetta Chicken Meal Prep Bowls",
+  "description": "Herb-seasoned roasted chicken topped with melted mozzarella, served over crispy Italian potatoes and finished with fresh tomato-basil bruschetta and a drizzle of balsamic glaze. A light, high-protein summer meal prep that stays bright and flavorful all week.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~2 lb boneless skinless chicken breasts",
+        "~1 tbsp avocado oil",
+        "~1 tbsp Italian seasoning",
+        "~1 tsp garlic powder",
+        "~1 tsp paprika",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1 cup shredded mozzarella cheese"
+      ]
+    },
+    {
+      "section": "Potatoes",
+      "items": [
+        "~1.5 lb baby potatoes, halved or sliced",
+        "~1 tbsp avocado oil",
+        "~1 tsp Italian seasoning",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp salt"
+      ]
+    },
+    {
+      "section": "Bruschetta",
+      "items": [
+        "~2 Roma tomatoes, diced",
+        "~1 cup cherry tomatoes, halved",
+        "~3 cloves garlic, minced",
+        "~1/4 cup fresh basil, chopped",
+        "~1 tbsp olive oil",
+        "~1 tbsp balsamic vinegar",
+        "salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~2 tbsp balsamic glaze"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven or air fryer oven to 400°F.",
+    "Toss the potatoes with avocado oil, Italian seasoning, garlic powder and salt.",
+    "Roast the potatoes for 25-30 minutes, flipping halfway, until golden and crispy.",
+    "Rub the chicken with avocado oil and season with Italian seasoning, garlic powder, paprika, salt and pepper.",
+    "Cook the chicken at 400°F for 18-22 minutes, until it reaches 165°F inside.",
+    "Slice the chicken, sprinkle with mozzarella and return to the heat for 2-3 minutes until the cheese melts.",
+    "Combine the diced and cherry tomatoes, garlic, basil, olive oil and balsamic vinegar in a bowl; season with salt and pepper.",
+    "Divide the potatoes among 4 meal prep containers and top with the cheesy chicken.",
+    "Spoon the bruschetta over the chicken and drizzle with balsamic glaze."
+  ],
+  "tips": [
+    "Each bowl has about 55 grams of protein, making it great for macro tracking.",
+    "For meal prep, store the bruschetta separately and add it just before eating to keep everything fresh."
+  ],
+  "creator": "Amy Funderburk",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=4004912426474578&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/14YkuXpmcJX",
+  "submitted_url": "https://www.facebook.com/share/r/14YkuXpmcJX/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:22:37+00:00",
+  "cover": "media/0248-bruschetta-chicken-meal-prep-bowls.jpg",
+  "qr": "media/0248-bruschetta-chicken-meal-prep-bowls-qr.svg"
+}

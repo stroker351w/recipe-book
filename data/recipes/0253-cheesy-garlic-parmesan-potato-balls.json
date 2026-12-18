@@ -1,0 +1,84 @@
+{
+  "id": "0253-cheesy-garlic-parmesan-potato-balls",
+  "seq": 253,
+  "title": "Cheesy Garlic Parmesan Potato Balls",
+  "description": "Golden, crispy panko-crusted potato balls seasoned with garlic and Parmesan, each hiding a gooey, stretchy mozzarella center. They make a crowd-pleasing appetizer served with your favorite dipping sauce.",
+  "category": "Appetizers & Snacks",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Potato Balls",
+      "items": [
+        "4 large Yukon gold potatoes, peeled and cut into 2-inch cubes",
+        "4 tbsp cornstarch",
+        "salt, to taste",
+        "1 tbsp garlic powder",
+        "1 tsp ground black pepper",
+        "1 tsp dried parsley",
+        "1/2 cup freshly grated Parmesan cheese",
+        "8 oz whole milk mozzarella cheese block, cut into small cubes"
+      ]
+    },
+    {
+      "section": "Dry Batter",
+      "items": [
+        "1 cup all-purpose flour",
+        "1 tbsp cornstarch",
+        "salt, to taste",
+        "1/2 tsp ground black pepper",
+        "1 tsp garlic powder"
+      ]
+    },
+    {
+      "section": "Egg Wash",
+      "items": [
+        "2 large eggs",
+        "3 tbsp water"
+      ]
+    },
+    {
+      "section": "Breadcrumb Coating",
+      "items": [
+        "1 cup panko breadcrumbs",
+        "1 tsp dried parsley"
+      ]
+    },
+    {
+      "section": "For Frying and Serving",
+      "items": [
+        "~4 cups neutral oil, for frying",
+        "1/4 cup grated Parmesan cheese, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Boil the potato cubes in salted water until fork-tender, about 15 minutes, then drain well.",
+    "Mash the potatoes in a large mixing bowl.",
+    "Add the cornstarch, salt, pepper, garlic powder, dried parsley and Parmesan, and mix until it comes together like a dough.",
+    "Take a portion of the potato mixture, flatten it in your palm and place a cube of mozzarella in the center.",
+    "Wrap the potato around the cheese and roll into a sealed ball; repeat with the remaining mixture.",
+    "In a shallow dish, mix the flour, cornstarch, salt, pepper and garlic powder for the dry batter.",
+    "In a second bowl, whisk the eggs and water together.",
+    "In a third bowl, combine the panko and dried parsley.",
+    "Coat each ball in the dry batter, then dip in the egg wash, then roll in the panko mixture until evenly coated.",
+    "Heat the oil to 350°F in a deep pot.",
+    "Fry the balls in batches for 2 to 3 minutes, until golden brown and crispy, then drain on paper towels.",
+    "Sprinkle with grated Parmesan and serve hot."
+  ],
+  "tips": [
+    "Make sure the mozzarella is fully sealed inside the potato so the cheese doesn't leak out while frying.",
+    "Fry in small batches to keep the oil at 350°F for an evenly crisp crust.",
+    "Serve with a dipping sauce like marinara or a spicy mayo."
+  ],
+  "creator": "Im’s foodstory",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1502455691225417&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1aZpXzq2hq",
+  "submitted_url": "https://www.facebook.com/share/r/1aZpXzq2hq/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:23:59+00:00",
+  "cover": "media/0253-cheesy-garlic-parmesan-potato-balls.jpg",
+  "qr": "media/0253-cheesy-garlic-parmesan-potato-balls-qr.svg"
+}

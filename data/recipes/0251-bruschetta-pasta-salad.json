@@ -1,0 +1,60 @@
+{
+  "id": "0251-bruschetta-pasta-salad",
+  "seq": 251,
+  "title": "Bruschetta Pasta Salad",
+  "description": "Juicy Roma tomatoes marinated in a garlicky balsamic vinaigrette, tossed with mini bow-tie pasta, fresh basil and plenty of shaved Parmesan. It's a bright summer pasta salad that comes together in under 20 minutes and disappears fast at any barbecue.",
+  "category": "Salads",
+  "servings": "6",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Marinated Tomatoes",
+      "items": [
+        "5 roma tomatoes, diced",
+        "1 shallot, minced",
+        "2 cloves garlic, grated",
+        "1/4 cup olive oil",
+        "2 tbsp balsamic vinegar",
+        "1 tbsp red wine vinegar",
+        "1 tsp dried oregano",
+        "1/2 tsp red pepper flakes",
+        "~1 tsp salt, plus more to taste",
+        "~1/2 tsp black pepper, plus more to taste"
+      ]
+    },
+    {
+      "section": "Salad",
+      "items": [
+        "1 lb small pasta (such as mini farfalle)",
+        "1 cup shaved Parmesan",
+        "~1 cup fresh basil leaves (a big handful), torn or chopped",
+        "Salt, for the pasta water"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil.",
+    "In a bowl, combine the diced tomatoes, shallot, garlic, olive oil, balsamic vinegar, red wine vinegar, oregano, red pepper flakes, salt and black pepper.",
+    "Stir and let the tomatoes marinate while the pasta cooks.",
+    "Cook the pasta according to package directions until al dente, then drain.",
+    "Transfer the pasta to a large serving bowl.",
+    "Spoon the marinated tomatoes and all their juices over the pasta.",
+    "Add the basil and shaved Parmesan, then season with more black pepper.",
+    "Toss everything together until well coated, taste and adjust salt, and serve."
+  ],
+  "tips": [
+    "Marinate the tomatoes while the pasta cooks so they release their juices into the vinaigrette.",
+    "Fresh garden tomatoes in summer make this even better.",
+    "Great for summer barbecues and picnics."
+  ],
+  "creator": "britacooks",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1628001798497484&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1cJmVEqpSQ",
+  "submitted_url": "https://www.facebook.com/share/r/1cJmVEqpSQ/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:23:27+00:00",
+  "cover": "media/0251-bruschetta-pasta-salad.jpg",
+  "qr": "media/0251-bruschetta-pasta-salad-qr.svg"
+}

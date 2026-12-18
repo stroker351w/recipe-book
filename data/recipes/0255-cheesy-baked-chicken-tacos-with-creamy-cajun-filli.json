@@ -1,0 +1,83 @@
+{
+  "id": "0255-cheesy-baked-chicken-tacos-with-creamy-cajun-filli",
+  "seq": 255,
+  "title": "Cheesy Baked Chicken Tacos with Creamy Cajun Filling",
+  "description": "Crispy oven-baked tortillas stuffed with smoky, creamy Cajun chicken, peppers and corn, then blanketed in melted mozzarella and cheddar. A zesty paprika-lime sauce on the side makes them perfect for a fun family dinner.",
+  "category": "Chicken & Poultry",
+  "servings": "5",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken Filling",
+      "items": [
+        "1 lb boneless chicken breast, cut into small pieces",
+        "Salt, to taste",
+        "1 tbsp smoked paprika",
+        "1 tsp garlic powder",
+        "1/2 tsp black pepper",
+        "1 tsp Cajun seasoning",
+        "1 tbsp oil, plus ~1 tbsp more for cooking",
+        "1-2 cloves garlic, minced",
+        "1 yellow onion, diced",
+        "1 cup mixed bell peppers, diced",
+        "1/2 cup corn, boiled",
+        "1 jalapeño, seeded and chopped (optional)",
+        "4 tbsp cream cheese",
+        "1 tbsp lemon juice",
+        "1/4 cup water"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "1/2 cup mayonnaise",
+        "1/2 cup sour cream",
+        "1 tbsp smoked paprika",
+        "1 tsp garlic powder",
+        "1 tsp Cajun seasoning",
+        "1 tbsp lime juice",
+        "1 tsp hot sauce",
+        "1-2 tbsp fresh cilantro, chopped",
+        "Salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "To Assemble",
+      "items": [
+        "10 mini flour tortillas",
+        "2 tbsp oil, for brushing",
+        "1 cup shredded mozzarella and cheddar cheese blend"
+      ]
+    }
+  ],
+  "steps": [
+    "In a bowl, combine the chicken with salt, smoked paprika, garlic powder, black pepper, Cajun seasoning and 1 tbsp oil; mix until evenly coated.",
+    "Heat a little oil in a pan over medium heat and cook the chicken for 3-4 minutes, stirring occasionally.",
+    "Add the minced garlic and cook for 1-2 minutes until fragrant.",
+    "Add the onion, bell peppers, corn and jalapeño; cook 3-4 minutes until the vegetables soften slightly and the chicken is cooked through.",
+    "Lower the heat and stir in the cream cheese, lemon juice and water until the cream cheese melts into a creamy sauce.",
+    "If the mixture is thin, simmer 1-2 minutes to thicken; adjust salt and remove from heat.",
+    "Whisk together all the sauce ingredients in a small bowl and set aside.",
+    "Preheat the oven to 400°F.",
+    "Lightly brush one side of each tortilla with oil.",
+    "Flip the tortillas and spoon filling onto the un-oiled side, then fold and stand them upright in a baking dish.",
+    "Sprinkle the cheese over the tacos.",
+    "Bake for 10-15 minutes, until the tortillas are crisp and the cheese is melted and golden.",
+    "Serve hot with the sauce."
+  ],
+  "tips": [
+    "Packing the folded tacos snugly side by side in a baking dish keeps them standing upright while baking.",
+    "The jalapeño is optional; leave it out for a milder, kid-friendly filling.",
+    "Oiling only the outside of the tortillas helps them crisp without getting greasy inside."
+  ],
+  "creator": "Iram Mansoor (@iramsfoodstory)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DXmlxMukSY_/",
+  "source_url_normalized": "https://instagram.com/reel/DXmlxMukSY_",
+  "submitted_url": "https://www.instagram.com/reel/DXmlxMukSY_/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:24:40+00:00",
+  "cover": "media/0255-cheesy-baked-chicken-tacos-with-creamy-cajun-filli.jpg",
+  "qr": "media/0255-cheesy-baked-chicken-tacos-with-creamy-cajun-filli-qr.svg"
+}

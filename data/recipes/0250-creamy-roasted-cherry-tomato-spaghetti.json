@@ -1,0 +1,64 @@
+{
+  "id": "0250-creamy-roasted-cherry-tomato-spaghetti",
+  "seq": 250,
+  "title": "Creamy Roasted Cherry Tomato Spaghetti",
+  "description": "Halved cherry tomatoes are slow-roasted until sweet and jammy, then blended with cream, parmesan and fresh basil into a silky blush sauce. It is a simple, irresistible pasta that tastes like summer.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "1 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Roasted Tomatoes",
+      "items": [
+        "~2 lb cherry tomatoes, halved",
+        "~3 tbsp olive oil",
+        "~1 tsp salt",
+        "~1 tsp dried oregano or Italian herbs"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "~1 cup heavy cream",
+        "~3/4 cup grated parmesan",
+        "~6 leaves fresh basil",
+        "~1/2 tsp red pepper flakes",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~1 lb spaghetti",
+        "~1/2 cup reserved pasta water",
+        "Chili flakes, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to ~250°F.",
+    "Halve the cherry tomatoes and spread them cut side up in a single layer on a baking sheet.",
+    "Drizzle with olive oil and season with salt and herbs.",
+    "Roast for ~1 hr 15 min, until shriveled, concentrated and slightly caramelized, like sun-dried tomatoes.",
+    "Transfer the roasted tomatoes to a blender with the cream, parmesan, basil and red pepper flakes.",
+    "Blend until smooth and creamy, then season with salt and pepper.",
+    "Cook the spaghetti in well-salted boiling water until al dente, reserving some pasta water before draining.",
+    "Pour the sauce into a large skillet and warm over medium-low heat.",
+    "Add the spaghetti and toss to coat, adding pasta water as needed for a glossy sauce.",
+    "Serve topped with a sprinkle of chili flakes."
+  ],
+  "tips": [
+    "Roast the tomatoes low and slow to bring out their sweetness and get a sun-dried flavor.",
+    "Loosen the sauce with starchy pasta water so it clings to every strand."
+  ],
+  "creator": "Jo and Bart",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=982664607640381&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1DaJeijVrB",
+  "submitted_url": "https://www.facebook.com/share/r/1DaJeijVrB/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:23:10+00:00",
+  "cover": "media/0250-creamy-roasted-cherry-tomato-spaghetti.jpg",
+  "qr": "media/0250-creamy-roasted-cherry-tomato-spaghetti-qr.svg"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "0254-creamy-red-pesto-rigatoni-with-roasted-peppers-and",
+  "seq": 254,
+  "title": "Creamy Red Pesto Rigatoni with Roasted Peppers and Sun-Dried Tomatoes",
+  "description": "A silky, savory pasta coated in a homemade red pesto of roasted peppers, sun-dried tomatoes, almonds and basil, finished with cream. It feels fancy but comes together easily on a weeknight.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Red Pesto",
+      "items": [
+        "~1 (12 oz) jar roasted red peppers, drained",
+        "~1/2 cup sun-dried tomatoes in oil, drained",
+        "~1/3 cup whole almonds",
+        "~1 cup fresh basil leaves",
+        "~2 cloves garlic, peeled",
+        "~1/2 cup grated Parmesan cheese",
+        "~1/4 cup olive oil",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~1 lb rigatoni or paccheri",
+        "~1 tbsp olive oil",
+        "~2 shallots, thinly sliced",
+        "~1/2 cup heavy cream",
+        "~1/2 cup reserved pasta water",
+        "~2 tbsp fresh parsley, chopped, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil and cook the pasta until al dente, reserving about 1/2 cup of pasta water before draining.",
+    "Add the roasted red peppers, sun-dried tomatoes, almonds, basil and garlic to a food processor.",
+    "Add the Parmesan, olive oil, salt and pepper, then blend until a fairly smooth pesto forms.",
+    "Heat the olive oil in a large skillet over medium heat and sauté the shallots for 3 to 4 minutes until soft.",
+    "Add the red pesto to the skillet and cook for 2 to 3 minutes, stirring, until warmed through.",
+    "Pour in the heavy cream and stir until the sauce is smooth and creamy.",
+    "Add the drained pasta and a splash of pasta water, tossing until every piece is well coated.",
+    "Plate and garnish with chopped parsley."
+  ],
+  "tips": [
+    "Use the oil from the sun-dried tomato jar in place of some of the olive oil for extra flavor.",
+    "Loosen the sauce with reserved pasta water until it's glossy and clings to the pasta."
+  ],
+  "creator": "Jo and Bart",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1683540079420449&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1CMggsPBn6",
+  "submitted_url": "https://www.facebook.com/share/r/1CMggsPBn6/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:24:14+00:00",
+  "cover": "media/0254-creamy-red-pesto-rigatoni-with-roasted-peppers-and.jpg",
+  "qr": "media/0254-creamy-red-pesto-rigatoni-with-roasted-peppers-and-qr.svg"
+}
