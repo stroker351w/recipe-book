@@ -1,0 +1,72 @@
+{
+  "id": "0201-sticky-black-forest-pudding-egg-free-and-dairy-fre",
+  "seq": 201,
+  "title": "Sticky Black Forest Pudding (Egg-Free and Dairy-Free)",
+  "description": "A gooey, rich chocolate sponge studded with tart cherries and drenched in a thick, sticky chocolate sauce that seeps into every pocket. Serve it warm with a scoop of melting vanilla ice cream for the ultimate cozy dessert.",
+  "category": "Desserts",
+  "servings": "9",
+  "prep_time": "20 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Cake",
+      "items": [
+        "~1 1/2 cups all-purpose flour",
+        "~1/2 cup unsweetened cocoa powder",
+        "~1 cup granulated sugar",
+        "~1 tsp baking soda",
+        "~1/2 tsp baking powder",
+        "~1/4 tsp salt",
+        "~1 cup unsweetened plant milk",
+        "~1/3 cup neutral oil",
+        "~1 tbsp apple cider vinegar",
+        "~1 tsp vanilla extract",
+        "~1 1/2 cups frozen pitted cherries"
+      ]
+    },
+    {
+      "section": "Sticky Chocolate Sauce",
+      "items": [
+        "~1/2 cup dairy-free dark chocolate, chopped",
+        "~1/2 cup light brown sugar",
+        "~2 tbsp unsweetened cocoa powder",
+        "~3/4 cup dairy-free cream or plant milk",
+        "~2 tbsp dairy-free butter",
+        "~1 pinch salt"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "Dairy-free vanilla ice cream, to taste",
+        "Fresh cherries, to taste (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and grease an 8x8- or 9x9-inch baking dish.",
+    "In a large bowl, whisk together the plant milk, oil, vinegar and vanilla.",
+    "Add the flour, cocoa powder, sugar, baking soda, baking powder and salt, and whisk until a smooth batter forms.",
+    "Fold in the frozen cherries.",
+    "Pour the batter into the prepared dish and spread it evenly.",
+    "Bake for 30 to 35 minutes, until risen and a skewer comes out with just a few moist crumbs.",
+    "While the cake bakes, combine the chocolate, brown sugar, cocoa, cream, butter and salt in a saucepan over medium-low heat.",
+    "Stir until melted, smooth and thickened, about 3 to 5 minutes.",
+    "Pour the warm sauce over the hot cake, letting it seep into the cracks and pockets.",
+    "Cut into squares and serve warm with a scoop of vanilla ice cream."
+  ],
+  "tips": [
+    "The full recipe is behind the creator's subscription, so amounts here are estimates for a classic egg-free chocolate sponge.",
+    "Serve warm so the ice cream melts into the sticky sauce.",
+    "Frozen cherries add a tart, fruity contrast to the rich chocolate, and there's no need to thaw them first."
+  ],
+  "creator": "Rosie Brown (@recipebyrosie)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DRXBmjLCI1H/",
+  "source_url_normalized": "https://instagram.com/reel/DRXBmjLCI1H",
+  "submitted_url": "https://www.instagram.com/reel/DRXBmjLCI1H/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:01:14+00:00",
+  "cover": "media/0201-sticky-black-forest-pudding-egg-free-and-dairy-fre.jpg",
+  "qr": "media/0201-sticky-black-forest-pudding-egg-free-and-dairy-fre-qr.svg"
+}
