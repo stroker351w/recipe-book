@@ -1,0 +1,82 @@
+{
+  "id": "0203-crispy-garlic-parmesan-chicken-tenders-with-creamy",
+  "seq": 203,
+  "title": "Crispy Garlic Parmesan Chicken Tenders with Creamy Chili Sauce",
+  "description": "Golden panko-crusted chicken strips tossed in garlic butter and showered with fresh Parmesan and parsley. Served with a smoky, tangy chili mayo for dipping, they make an irresistible family dinner or party snack.",
+  "category": "Chicken & Poultry",
+  "servings": "4-6",
+  "prep_time": "25 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "2 lb chicken breast, cut into strips",
+        "salt, to taste",
+        "1 tbsp garlic powder",
+        "1 tsp ground black pepper",
+        "~4 cups oil, for frying"
+      ]
+    },
+    {
+      "section": "Breading",
+      "items": [
+        "2 cups all-purpose flour",
+        "salt, to taste",
+        "1 tbsp garlic powder",
+        "1 tsp ground black pepper",
+        "3 eggs, beaten",
+        "2 cups panko breadcrumbs"
+      ]
+    },
+    {
+      "section": "Garlic Parmesan Butter",
+      "items": [
+        "1/2 cup butter",
+        "4-5 cloves garlic, finely chopped",
+        "2 tbsp fresh parsley, chopped",
+        "1 cup Parmesan cheese, freshly grated"
+      ]
+    },
+    {
+      "section": "Creamy Chili Sauce",
+      "items": [
+        "1/2 cup mayonnaise",
+        "2 tbsp ketchup",
+        "1-2 tbsp chili sauce, to taste",
+        "1/2 tbsp Dijon mustard",
+        "salt, to taste",
+        "1 tsp smoked paprika",
+        "1 tbsp garlic powder",
+        "1 tsp ground black pepper"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the chicken strips with salt, garlic powder and black pepper, tossing to coat evenly.",
+    "In a shallow bowl, mix the flour, salt, garlic powder and black pepper.",
+    "Beat the eggs in a second shallow dish and place the panko in a third.",
+    "Dredge each chicken strip in the flour, dip in the egg, then press into the panko to coat evenly.",
+    "Heat the oil in a deep frying pan over medium-high heat.",
+    "Fry the chicken strips in batches for 5-6 minutes, flipping halfway, until golden brown and crispy; drain.",
+    "Melt the butter in a small pan over medium heat, add the garlic and sauté for 1 minute until fragrant; set aside.",
+    "Stir together the mayonnaise, ketchup, chili sauce, Dijon, salt, smoked paprika, garlic powder and black pepper for the sauce.",
+    "Toss the fried chicken in a large bowl with the garlic butter.",
+    "Top with freshly grated Parmesan and chopped parsley and toss again.",
+    "Serve hot with the creamy chili sauce for dipping."
+  ],
+  "tips": [
+    "Adjust the chili sauce to your heat preference.",
+    "Fry in batches so the oil stays hot and the coating stays crisp.",
+    "Grate the Parmesan fresh over the hot tenders so it clings and melts slightly."
+  ],
+  "creator": "Iram Mansoor",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DRkJUQ2jevE/",
+  "source_url_normalized": "https://instagram.com/reel/DRkJUQ2jevE",
+  "submitted_url": "https://www.instagram.com/reel/DRkJUQ2jevE/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:02:41+00:00",
+  "cover": "media/0203-crispy-garlic-parmesan-chicken-tenders-with-creamy.jpg",
+  "qr": "media/0203-crispy-garlic-parmesan-chicken-tenders-with-creamy-qr.svg"
+}

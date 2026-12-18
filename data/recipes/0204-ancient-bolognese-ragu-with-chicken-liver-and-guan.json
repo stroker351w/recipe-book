@@ -1,0 +1,71 @@
+{
+  "id": "0204-ancient-bolognese-ragu-with-chicken-liver-and-guan",
+  "seq": 204,
+  "title": "Ancient Bolognese Ragù with Chicken Liver and Guanciale",
+  "description": "A rustic, slow-simmered Bolognese made the old way from Bologna, using humble cuts like chicken liver, guanciale, and pork and beef blade roast. After five gentle hours it turns rich and deeply meaty, perfect tossed with tagliatelle and finished with Parmigiano.",
+  "category": "Pasta & Noodles",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "5 hr",
+  "ingredients": [
+    {
+      "section": "Sauce",
+      "items": [
+        "4-5 tbsp extra-virgin olive oil",
+        "7 oz chicken livers, finely chopped",
+        "5 oz guanciale (or pancetta), skin removed and diced",
+        "18 oz pork blade roast, sinew removed and diced small",
+        "14 oz beef blade roast, sinew removed and diced small",
+        "1/2 white onion, chopped",
+        "1 stalk celery, chopped",
+        "1 carrot, chopped",
+        "2 glasses (~1 1/2 cups) dry red wine, divided",
+        "28 oz peeled whole tomatoes, mashed",
+        "28 oz tomato passata",
+        "3 tbsp tomato paste",
+        "1/2 cup milk (optional)",
+        "~3-4 cups boiling water, added as needed",
+        "Salt, to taste",
+        "Black pepper, to taste"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~1 1/2 lb tagliatelle or fettuccine",
+        "~1/2 cup grated Parmigiano Reggiano (or pecorino)"
+      ]
+    }
+  ],
+  "steps": [
+    "Cut the chicken livers, pork, beef, and guanciale into small pieces, trimming away any tough white sinew. Set aside.",
+    "Pour the peeled tomatoes into a bowl and mash them with a masher or fork.",
+    "Heat the olive oil in a large, deep pot (cast iron preferred) over medium heat.",
+    "Add the onion, celery, and carrot and cook for about 15 minutes, until soft.",
+    "About 5 minutes into cooking the vegetables, add about 1/2 cup of the red wine.",
+    "Add the guanciale and cook until it starts to crisp, adding a splash more wine if the pot dries out.",
+    "Add the chicken liver, beef, and pork with a small pinch of salt and stir with a wooden spoon to combine.",
+    "Pour in a full glass (~3/4 cup) of red wine and simmer on low for 5-10 minutes, until the wine evaporates.",
+    "Stir in the tomato paste, mashed tomatoes, and passata.",
+    "Simmer on low for 4-5 hours, stirring every 20 minutes and adding about 1/2 cup boiling water whenever the sauce starts to reduce.",
+    "If using milk, stir it in toward the end of cooking and let it simmer gently into the sauce.",
+    "Season generously with salt and pepper.",
+    "Cook the pasta in salted boiling water until al dente.",
+    "Warm a generous amount of sauce in a frying pan over low heat, add the drained pasta, and toss until well coated, adding a little more sauce on top.",
+    "Twist the pasta onto plates, spoon more sauce over the top, and finish with grated Parmigiano Reggiano."
+  ],
+  "tips": [
+    "Swap pancetta for guanciale, or use beef heart and liver instead of blade roast for an even more traditional sauce.",
+    "Watch for a ring forming around the sides of the pot; that means the sauce is reducing and needs about 1/2 cup boiling water.",
+    "The sauce freezes well: cool completely, freeze in an airtight container, thaw overnight in the fridge, and reheat gently."
+  ],
+  "creator": "Vincenzo's Plate",
+  "platform": "Web",
+  "source_url": "https://www.vincenzosplate.com/ancient-bolognese-sauce/",
+  "source_url_normalized": "https://vincenzosplate.com/ancient-bolognese-sauce",
+  "submitted_url": "https://www.vincenzosplate.com/ancient-bolognese-sauce/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:03:05+00:00",
+  "cover": "media/0204-ancient-bolognese-ragu-with-chicken-liver-and-guan.jpg",
+  "qr": "media/0204-ancient-bolognese-ragu-with-chicken-liver-and-guan-qr.svg"
+}

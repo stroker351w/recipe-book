@@ -1,0 +1,82 @@
+{
+  "id": "0205-chicken-parm-stuffed-onion-rings",
+  "seq": 205,
+  "title": "Chicken Parm Stuffed Onion Rings",
+  "description": "Thick onion rings packed with a creamy, cheesy rotisserie chicken filling, fried in a crunchy panko crust and finished with garlic butter and Parmesan. A fun, shareable snack that's perfect for dunking in marinara.",
+  "category": "Appetizers & Snacks",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "1 whole rotisserie chicken, meat shredded",
+        "1 (8 oz) block cream cheese, softened",
+        "~1 cup shredded mozzarella cheese",
+        "~1/2 cup grated Parmesan cheese",
+        "~1 tsp garlic powder",
+        "~1 tsp Italian seasoning",
+        "~1/2 tsp salt",
+        "~1/2 tsp black pepper",
+        "~2 tbsp fresh parsley, chopped",
+        "~3 cloves garlic, minced"
+      ]
+    },
+    {
+      "section": "Onion Rings",
+      "items": [
+        "~2 large white onions, cut into 1-inch-thick rings"
+      ]
+    },
+    {
+      "section": "Batter and Coating",
+      "items": [
+        "~2 cups buttermilk",
+        "~2 eggs",
+        "~1 tsp garlic powder",
+        "~1 tsp paprika",
+        "~1/2 tsp salt",
+        "~2 cups all-purpose flour",
+        "~3 cups panko breadcrumbs",
+        "Neutral oil, for frying"
+      ]
+    },
+    {
+      "section": "Garlic Butter Topping",
+      "items": [
+        "~4 tbsp butter, melted",
+        "~2 cloves garlic, minced",
+        "~1 tbsp fresh parsley, chopped",
+        "~1/4 cup grated Parmesan cheese, for finishing",
+        "Marinara sauce, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Shred the meat from the rotisserie chicken into a large bowl, discarding skin and bones.",
+    "Add the cream cheese, mozzarella, Parmesan, spices, parsley and garlic, and mix by hand until well combined.",
+    "Cut the onions into thick rings and separate pairs of rings so a smaller ring sits inside a larger one, leaving a gap between them.",
+    "Pack the chicken filling into the gap between each pair of rings, pressing firmly.",
+    "Freeze the stuffed rings for about 30 minutes to firm up.",
+    "Whisk together the buttermilk, eggs and seasonings to make the batter.",
+    "Dredge each frozen ring in flour, dip in the buttermilk batter, then coat thoroughly in panko.",
+    "Heat oil to 350°F and fry the rings in batches for 3 to 4 minutes, until crispy and golden brown.",
+    "Drain on a wire rack.",
+    "Stir together the melted butter, garlic and parsley, and brush over the hot rings.",
+    "Sprinkle with Parmesan and serve with marinara for dipping."
+  ],
+  "tips": [
+    "Use store-bought rotisserie chicken to save time on the filling.",
+    "Freezing the stuffed rings before breading helps them hold their shape while frying."
+  ],
+  "creator": "tasty",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7538152728069999886/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7538152728069999886",
+  "submitted_url": "https://www.tiktokv.com/share/video/7538152728069999886/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:03:36+00:00",
+  "cover": "media/0205-chicken-parm-stuffed-onion-rings.jpg",
+  "qr": "media/0205-chicken-parm-stuffed-onion-rings-qr.svg"
+}
