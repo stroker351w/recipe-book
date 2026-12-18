@@ -1,0 +1,64 @@
+{
+  "id": "0056-roasted-tomato-boursin-soup-with-sourdough-ham-gri",
+  "seq": 56,
+  "title": "Roasted Tomato Boursin Soup with Sourdough Ham Grilled Cheese",
+  "description": "Oven-roasted tomatoes, red pepper, onion and garlic blended with creamy Boursin into a silky soup, served alongside a crispy, mayo-toasted sourdough grilled cheese stuffed with ham and melty cheese. The ultimate cozy soup-season dinner.",
+  "category": "Soups & Stews",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "50 min",
+  "ingredients": [
+    {
+      "section": "Roasted Tomato Soup",
+      "items": [
+        "~2 lbs tomatoes on the vine, quartered",
+        "1 red bell pepper, seeded and cut into chunks",
+        "1 white onion, cut into large chunks",
+        "1 head garlic, cloves peeled",
+        "~3 tbsp extra virgin olive oil",
+        "~1 tsp flaky sea salt, plus more to taste",
+        "~1/2 tsp black pepper",
+        "1 (5.2 oz) package Boursin garlic & fine herbs cheese",
+        "~1 cup chicken or vegetable broth, as needed to thin",
+        "Fresh herbs such as basil or parsley, for garnish (optional)"
+      ]
+    },
+    {
+      "section": "Grilled Cheese",
+      "items": [
+        "1 loaf sourdough bread, cut into ~8 slices",
+        "~4 tbsp mayonnaise, for the outside of the bread",
+        "~8 slices cheddar cheese",
+        "~4 slices pepper jack or Havarti cheese",
+        "~8 slices deli ham"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 425°F.",
+    "Spread the tomatoes, red pepper, onion and garlic on a large sheet pan.",
+    "Drizzle with olive oil and season with flaky salt and black pepper.",
+    "Roast for ~35–40 minutes, until the vegetables are soft and lightly charred.",
+    "Transfer the roasted vegetables and their juices to a blender, add the Boursin, and blend until smooth, adding broth to reach your desired thickness.",
+    "Pour the soup into a pot and keep warm over low heat; season to taste with salt.",
+    "Halve the sourdough loaf and cut into slices.",
+    "Layer cheese and ham between two slices of bread for each sandwich.",
+    "Spread mayonnaise on the outside of both slices of bread.",
+    "Cook the sandwiches in a cast-iron skillet over medium-low heat for ~3–4 minutes per side, until deeply golden and the cheese is melted.",
+    "Slice the sandwiches and serve with bowls of the tomato soup, garnished with herbs if desired."
+  ],
+  "tips": [
+    "Spreading mayo on the outside of the bread instead of butter gives an extra crispy, evenly golden crust.",
+    "Fresh homemade sourdough works best; slice it thick so it holds up to the melty fillings.",
+    "Use the roasting pan juices in the blender for extra flavor in the soup."
+  ],
+  "creator": "Trent Schulte (@cookwithtrent)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DF8SGTyxh9S/",
+  "source_url_normalized": "https://instagram.com/reel/DF8SGTyxh9S",
+  "submitted_url": "https://www.instagram.com/reel/DF8SGTyxh9S/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:50:16+00:00",
+  "cover": "media/0056-roasted-tomato-boursin-soup-with-sourdough-ham-gri.jpg",
+  "qr": "media/0056-roasted-tomato-boursin-soup-with-sourdough-ham-gri-qr.svg"
+}

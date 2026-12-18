@@ -1,0 +1,42 @@
+{
+  "id": "0052-whole-strand-boiled-spaghetti",
+  "seq": 52,
+  "title": "Whole-Strand Boiled Spaghetti",
+  "description": "A playful take on plain boiled spaghetti that keeps every strand long and unbroken by letting the pasta soften into the pot. Simple, satisfying, and ready for any sauce you love.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "2 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~1 lb dried spaghetti",
+        "~4 qt water",
+        "~1 tbsp kosher salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring the water to a rolling boil in a large pot over high heat and season with the salt.",
+    "Stand the whole bundle of spaghetti in the pot without breaking it.",
+    "Wait about 5 seconds for the submerged ends to soften, then gently push the strands down into the water, helping them along with a pasta fork as needed.",
+    "Note which ends were sticking out of the pot, since they went into the water last.",
+    "Boil, stirring occasionally, for about 12 minutes until the first ends are tender.",
+    "Lift the pasta and drape the fully cooked ends over the side of the pot, leaving the later ends submerged for about 1 more minute to catch up.",
+    "Drain and serve with your favorite sauce."
+  ],
+  "tips": [
+    "Don't break the spaghetti to fit the pot; it softens within seconds and slides right in.",
+    "Keep track of which ends went into the water last so you can give them a little extra cooking time."
+  ],
+  "creator": "Henry’s Kitchen",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DEppzQtRopJ/",
+  "source_url_normalized": "https://instagram.com/reel/DEppzQtRopJ",
+  "submitted_url": "https://www.instagram.com/reel/DEppzQtRopJ/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:48:48+00:00",
+  "cover": "media/0052-whole-strand-boiled-spaghetti.jpg",
+  "qr": "media/0052-whole-strand-boiled-spaghetti-qr.svg"
+}

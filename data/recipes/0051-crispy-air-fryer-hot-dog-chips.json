@@ -1,0 +1,42 @@
+{
+  "id": "0051-crispy-air-fryer-hot-dog-chips",
+  "seq": 51,
+  "title": "Crispy Air Fryer Hot Dog Chips",
+  "description": "Frozen hot dogs shaved into thin ribbons and air-fried until crisp, curly and snackable. A fun, salty game-day bite that's perfect for dunking in mustard or your favorite sauce.",
+  "category": "Appetizers & Snacks",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "5 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "4 jumbo hot dogs",
+        "~1 tsp cooking spray",
+        "~1/4 cup dipping sauce of choice, such as yellow mustard"
+      ]
+    }
+  ],
+  "steps": [
+    "Freeze the hot dogs for 2 to 3 hours or overnight, until solid.",
+    "Preheat the air fryer to 350°F (175°C).",
+    "Using a vegetable peeler, shave the frozen hot dogs lengthwise into thin ribbons.",
+    "Place the hot dog ribbons in the air fryer basket and lightly mist with cooking spray.",
+    "Air fry for about 5 minutes, shaking the basket halfway through, until crispy and deep red.",
+    "Serve immediately with your favorite dipping sauce."
+  ],
+  "tips": [
+    "The hot dogs must be frozen solid so the peeler can shave clean, thin slices.",
+    "Shake the basket halfway through so the chips crisp evenly.",
+    "They're done when the ribbons curl, darken and turn crisp; serve right away for the best crunch."
+  ],
+  "creator": "Tasty",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFoIEYwJC4i/",
+  "source_url_normalized": "https://instagram.com/reel/DFoIEYwJC4i",
+  "submitted_url": "https://www.instagram.com/reel/DFoIEYwJC4i/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:48:27+00:00",
+  "cover": "media/0051-crispy-air-fryer-hot-dog-chips.jpg",
+  "qr": "media/0051-crispy-air-fryer-hot-dog-chips-qr.svg"
+}

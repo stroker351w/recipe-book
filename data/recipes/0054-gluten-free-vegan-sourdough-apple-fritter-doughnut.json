@@ -1,0 +1,79 @@
+{
+  "id": "0054-gluten-free-vegan-sourdough-apple-fritter-doughnut",
+  "seq": 54,
+  "title": "Gluten-Free Vegan Sourdough Apple Fritter Doughnuts",
+  "description": "Bakery-style apple fritters made from an apple cider-flavored gluten-free sourdough dough, packed with spiced apples, fried until golden and dipped in a maple glaze. A cozy fall and winter treat that happens to be vegan and gluten-free.",
+  "category": "Breads & Baking",
+  "servings": "10",
+  "prep_time": "45 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Dough",
+      "items": [
+        "~1/2 cup active gluten-free sourdough starter",
+        "~2 1/4 cups gluten-free flour blend, plus more for dusting",
+        "~2 tbsp psyllium husk powder",
+        "~3/4 cup apple cider, warmed",
+        "~3 tbsp coconut sugar or brown sugar",
+        "~3 tbsp vegan butter, melted",
+        "~1 tsp ground cinnamon",
+        "~1/2 tsp salt"
+      ]
+    },
+    {
+      "section": "Spiced Apple Filling",
+      "items": [
+        "~2 medium apples, peeled and diced small",
+        "~2 tbsp brown sugar",
+        "~1 1/2 tsp ground cinnamon",
+        "~1/4 tsp ground nutmeg",
+        "~1 tbsp vegan butter",
+        "~2 tbsp cinnamon sugar, for sprinkling"
+      ]
+    },
+    {
+      "section": "Maple Glaze",
+      "items": [
+        "~1 1/2 cups powdered sugar",
+        "~3 tbsp maple syrup",
+        "~2 tbsp plant milk or apple cider"
+      ]
+    },
+    {
+      "section": "For Frying",
+      "items": [
+        "~6 cups neutral oil, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix the starter, warm apple cider, sugar, melted vegan butter, flour blend, psyllium, cinnamon and salt into a smooth dough.",
+    "Cover and let the dough ferment at room temperature until puffy, ~6 to 10 hours or overnight.",
+    "Cook the diced apples with vegan butter, brown sugar, cinnamon and nutmeg over medium heat for ~5 minutes until just tender; cool completely.",
+    "Turn the dough onto a floured surface and press or roll it into a large rectangle about 1/2 inch thick.",
+    "Spread the spiced apples over the dough and sprinkle with cinnamon sugar.",
+    "Fold or roll the dough over the filling to enclose it.",
+    "Use a bench scraper to cut the dough into long strips, then cut across into small pieces.",
+    "Gather handfuls of pieces into rough rounds and set each on a small square of parchment paper.",
+    "Cover and proof until slightly puffy, ~1 hour.",
+    "Heat the oil in a heavy pot to 350°F.",
+    "Lower the fritters into the oil (parchment can be removed once it releases) and fry 2 to 3 minutes per side until deep golden.",
+    "Drain the fritters briefly on a rack or paper towels.",
+    "Whisk the powdered sugar, maple syrup and plant milk into a smooth, pourable glaze.",
+    "Dip each warm fritter into the glaze, turning to coat, and set on parchment to let the glaze set."
+  ],
+  "tips": [
+    "Frying the shaped fritters on individual parchment squares makes them easy to lower into the oil without losing their shape.",
+    "Dip the fritters while still warm so the glaze soaks into all the nooks and sets glossy."
+  ],
+  "creator": "sourdoughwithrebecca",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7470574451344592150/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7470574451344592150",
+  "submitted_url": "https://www.tiktokv.com/share/video/7470574451344592150/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:49:27+00:00",
+  "cover": "media/0054-gluten-free-vegan-sourdough-apple-fritter-doughnut.jpg",
+  "qr": "media/0054-gluten-free-vegan-sourdough-apple-fritter-doughnut-qr.svg"
+}

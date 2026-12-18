@@ -1,0 +1,62 @@
+{
+  "id": "0050-chicken-milanese-burrata-salad",
+  "seq": 50,
+  "title": "Chicken Milanese Burrata Salad",
+  "description": "Golden, herb-flecked chicken cutlets sliced over peppery arugula and sweet cherry tomatoes, finished with creamy torn burrata and a drizzle of balsamic glaze. An easy weeknight dinner that feels like a treat.",
+  "category": "Salads",
+  "servings": "2",
+  "prep_time": "15 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Chicken Milanese",
+      "items": [
+        "~2 boneless skinless chicken breasts, butterflied and pounded thin",
+        "~1/3 cup all-purpose flour",
+        "~1 large egg, beaten",
+        "~1/2 cup panko breadcrumbs",
+        "~1/4 cup grated Parmesan cheese",
+        "~1 tbsp fresh parsley, finely chopped",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "~1/4 cup olive oil, for frying"
+      ]
+    },
+    {
+      "section": "Salad",
+      "items": [
+        "~4 cups arugula",
+        "~1 cup cherry tomatoes, halved",
+        "~1 ball (8 oz) burrata",
+        "~2 tbsp balsamic glaze",
+        "Salt and pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Butterfly the chicken breasts and pound to an even 1/4-inch thickness; season with salt and pepper.",
+    "Mix panko, Parmesan, parsley, garlic powder, salt and pepper in a shallow dish.",
+    "Dredge each cutlet in flour, dip in beaten egg, then press firmly into the breadcrumb mixture.",
+    "Heat olive oil in a large skillet over medium-high heat until shimmering.",
+    "Fry the cutlets 3 to 4 minutes per side until deep golden and cooked through.",
+    "Transfer to a wire rack to stay crisp and rest a few minutes.",
+    "Divide arugula between two shallow bowls and scatter the halved cherry tomatoes on top.",
+    "Slice the chicken into strips and lay it over the salad.",
+    "Tear the burrata into pieces and dot it around the bowl.",
+    "Drizzle with balsamic glaze and serve immediately."
+  ],
+  "tips": [
+    "Rest the fried chicken on a wire rack rather than paper towels so the crust stays crunchy.",
+    "Fry in batches if needed so the pan isn't crowded and the coating browns evenly."
+  ],
+  "creator": "Mandi Hickman (@dashofmandi)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DDvE9j8JLH3/",
+  "source_url_normalized": "https://instagram.com/reel/DDvE9j8JLH3",
+  "submitted_url": "https://www.instagram.com/reel/DDvE9j8JLH3/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:48:14+00:00",
+  "cover": "media/0050-chicken-milanese-burrata-salad.jpg",
+  "qr": "media/0050-chicken-milanese-burrata-salad-qr.svg"
+}

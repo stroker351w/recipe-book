@@ -1,0 +1,56 @@
+{
+  "id": "0053-brown-butter-cinnamon-toast-crunch-marshmallow-tre",
+  "seq": 53,
+  "title": "Brown Butter Cinnamon Toast Crunch Marshmallow Treats",
+  "description": "Gooey, no-bake marshmallow bars made with nutty brown butter and Cinnamon Toast Crunch cereal, finished with a sweet cinnamon glaze drizzle. A quick, crowd-pleasing treat for game day or a midweek pick-me-up.",
+  "category": "Desserts",
+  "servings": "12",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Treats",
+      "items": [
+        "~1/2 cup (1 stick) unsalted butter",
+        "~16 oz mini marshmallows",
+        "~1 tsp vanilla extract",
+        "~1/4 tsp salt",
+        "~9 cups Cinnamon Toast Crunch cereal"
+      ]
+    },
+    {
+      "section": "Cinnamon Glaze",
+      "items": [
+        "~1 cup powdered sugar",
+        "~1/2 tsp ground cinnamon",
+        "~2 tbsp milk",
+        "~1/2 tsp vanilla extract"
+      ]
+    }
+  ],
+  "steps": [
+    "Grease or line a 9x13-inch baking pan.",
+    "Melt the butter in a large pot over medium heat, swirling, until it foams and turns golden brown with a nutty smell, about 5 to 7 minutes.",
+    "Add the vanilla, salt and mini marshmallows to the brown butter.",
+    "Stir over low heat until the marshmallows are completely melted and smooth.",
+    "Remove from the heat and fold in the Cinnamon Toast Crunch until evenly coated.",
+    "Transfer the mixture to the prepared pan and gently press into an even layer without packing too tightly.",
+    "Let set at room temperature for about 1 hour, then cut into squares.",
+    "Whisk the powdered sugar, cinnamon, milk and vanilla until smooth and pipeable.",
+    "Drizzle the glaze over the bars and let it set before serving."
+  ],
+  "tips": [
+    "Watch the butter closely while browning; once it smells nutty and turns amber, move on so it doesn't burn.",
+    "Press the mixture lightly into the pan to keep the bars soft and gooey.",
+    "Full recipe is available at mymessykitchenn.com."
+  ],
+  "creator": "Emily | My Messy Kitchen (@mymessykitchenn)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFtamyrMe0w/",
+  "source_url_normalized": "https://instagram.com/reel/DFtamyrMe0w",
+  "submitted_url": "https://www.instagram.com/reel/DFtamyrMe0w/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:49:02+00:00",
+  "cover": "media/0053-brown-butter-cinnamon-toast-crunch-marshmallow-tre.jpg",
+  "qr": "media/0053-brown-butter-cinnamon-toast-crunch-marshmallow-tre-qr.svg"
+}
