@@ -1,0 +1,75 @@
+{
+  "id": "0180-crispy-fried-onion-potatoes-au-gratin",
+  "seq": 180,
+  "title": "Crispy Fried Onion Potatoes au Gratin",
+  "description": "Thin layers of buttery Yukon Gold potatoes bake in a creamy roasted garlic and herb cheddar sauce, then get crowned with a mountain of golden homemade fried onions. It's a cozy, crowd-pleasing side for holidays or Sunday dinner.",
+  "category": "Side Dishes",
+  "servings": "8-10",
+  "prep_time": "25 min",
+  "cook_time": "1 hr 5 min",
+  "ingredients": [
+    {
+      "section": "Potatoes and Sauce",
+      "items": [
+        "3 lbs Yukon Gold potatoes, thinly sliced",
+        "3 tbsp unsalted butter",
+        "1 head roasted garlic, mashed",
+        "1/4 cup all-purpose flour",
+        "1 1/2 cups whole milk, room temperature",
+        "1 cup vegetable or chicken broth",
+        "1 1/2 cups shredded sharp cheddar cheese (mix of yellow and white), divided",
+        "1 tbsp fresh rosemary, chopped",
+        "1 tbsp fresh thyme, chopped",
+        "~1 tbsp salt-free garlic herb seasoning (such as Garlic of Eden)",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Crispy Fried Onions",
+      "items": [
+        "4 cups vegetable oil, for frying",
+        "2 tbsp all-purpose flour",
+        "1 large yellow onion, thinly sliced into rings",
+        "1 tsp kosher salt"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~2 tbsp fresh parsley and thyme, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F and grease a 9x13-inch baking dish with butter or nonstick spray.",
+    "Melt the butter in a saucepan over medium heat.",
+    "Whisk in the flour and cook for 1 minute to form a roux.",
+    "Gradually whisk in the milk and broth and cook, whisking constantly, until thickened, 5-8 minutes.",
+    "Stir in the mashed roasted garlic, rosemary, thyme, garlic seasoning, salt and pepper.",
+    "Remove from heat and stir in 1 cup of the cheddar until smooth and melted.",
+    "Layer half of the sliced potatoes in the dish and spread half of the sauce over them.",
+    "Repeat with the remaining potatoes and sauce, then sprinkle the remaining 1/2 cup cheese on top.",
+    "Cover tightly with foil and bake for 50 minutes.",
+    "Uncover and bake 15 minutes more, until bubbling, golden and the potatoes are fork-tender.",
+    "While the potatoes bake, heat the oil in a deep skillet to 350°F.",
+    "Toss the onion rings with the flour, shaking off the excess.",
+    "Fry the onions in small batches for 2-5 minutes until golden and crisp.",
+    "Drain on paper towels and sprinkle with the kosher salt.",
+    "Let the baked potatoes rest for 10 minutes.",
+    "Top generously with the fried onions, garnish with parsley and thyme, and serve hot."
+  ],
+  "tips": [
+    "Make ahead: assemble the potatoes and sauce up to 1 day in advance, cover and refrigerate, then add 10-15 minutes to the covered bake time. Add the onions just before serving.",
+    "Store-bought crispy fried onions work in a pinch; use vegetable broth to make the dish vegetarian.",
+    "Use room-temperature milk and broth to keep the sauce smooth, and fry onions in small batches so they stay crisp rather than soggy."
+  ],
+  "creator": "Mymanabites",
+  "platform": "Web",
+  "source_url": "https://mymanabites.com/crispy-fried-onion-potatoes-au-gratin-potatoes/",
+  "source_url_normalized": "https://mymanabites.com/crispy-fried-onion-scalloped-potatoes",
+  "submitted_url": "https://mymanabites.com/crispy-fried-onion-scalloped-potatoes/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:51:26+00:00",
+  "cover": "media/0180-crispy-fried-onion-potatoes-au-gratin.jpg",
+  "qr": "media/0180-crispy-fried-onion-potatoes-au-gratin-qr.svg"
+}

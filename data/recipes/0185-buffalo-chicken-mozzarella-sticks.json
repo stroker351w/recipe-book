@@ -1,0 +1,58 @@
+{
+  "id": "0185-buffalo-chicken-mozzarella-sticks",
+  "seq": 185,
+  "title": "Buffalo Chicken Mozzarella Sticks",
+  "description": "All the creamy, spicy goodness of buffalo chicken dip packed into a crispy, golden fried stick. Using a rotisserie chicken keeps prep easy, and the double breadcrumb coat delivers serious crunch.",
+  "category": "Appetizers & Snacks",
+  "servings": "8 sticks",
+  "prep_time": "20 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "2 cups shredded chicken (rotisserie chicken works well)",
+        "6 oz cream cheese, softened",
+        "8 oz mozzarella, grated",
+        "1/2 cup buffalo sauce",
+        "~1/2 tsp black pepper",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp onion powder"
+      ]
+    },
+    {
+      "section": "Coating & Frying",
+      "items": [
+        "4 eggs, whisked",
+        "3 cups seasoned breadcrumbs",
+        "~6 cups vegetable oil, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "Shred the chicken into a large bowl.",
+    "Add the cream cheese, mozzarella, buffalo sauce, pepper, garlic powder and onion powder, and mix until well combined.",
+    "Line a loaf pan with parchment paper and press the mixture firmly and evenly into the pan.",
+    "Freeze for 1 to 2 hours, until firm.",
+    "Lift the block out using the parchment and cut it into 8 sticks.",
+    "Heat the oil in a heavy pot or Dutch oven over medium-high heat to about 350°F.",
+    "Dip each stick in the eggs, then roll in the breadcrumbs.",
+    "Dip each stick in the eggs and breadcrumbs a second time for a double coat.",
+    "Fry in two batches, flipping occasionally, until golden brown, about 3 to 4 minutes.",
+    "Drain on a paper towel-lined plate and serve warm."
+  ],
+  "tips": [
+    "Freezing the filling is key: it keeps the sticks firm enough to bread and fry without falling apart.",
+    "The double coat of egg and breadcrumbs helps prevent the cheese from leaking during frying.",
+    "Fry in batches so the oil temperature stays steady and the sticks crisp evenly."
+  ],
+  "creator": "karissaastevens",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7572708395258613023/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7572708395258613023",
+  "submitted_url": "https://www.tiktokv.com/share/video/7572708395258613023/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:53:31+00:00",
+  "cover": "media/0185-buffalo-chicken-mozzarella-sticks.jpg",
+  "qr": "media/0185-buffalo-chicken-mozzarella-sticks-qr.svg"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "0181-giant-nested-ravioli-with-four-cheese-marinara-pes",
+  "seq": 181,
+  "title": "Giant Nested Ravioli with Four Cheese, Marinara, Pesto, Butternut Squash and Beetroot",
+  "description": "A playful showstopper of ravioli tucked inside ravioli, each layer hiding a different filling from cheesy to herby to sweet squash, finished with a silky egg-and-cheese sauce, crispy bits and a snowfall of Parmesan. It's a fun weekend project that slices open into colorful stripes.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "1 hr 30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Pasta Dough",
+      "items": [
+        "~4 cups (500 g) 00 flour, plus more for dusting",
+        "~5 large eggs plus ~4 egg yolks",
+        "~1 small cooked beetroot, pureed (to color one batch of dough pink)"
+      ]
+    },
+    {
+      "section": "Fillings",
+      "items": [
+        "~1 cup ricotta",
+        "~1/4 cup grated Parmesan",
+        "~1/4 cup grated pecorino",
+        "~1/4 cup shredded mozzarella",
+        "~1/4 cup crumbled gorgonzola",
+        "~1 cup marinara sauce",
+        "~1 cup basil pesto",
+        "~2 cups roasted butternut squash, mashed and seasoned",
+        "~1 cup cooked beetroot, grated or pureed",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Sauce and Topping",
+      "items": [
+        "~3 egg yolks",
+        "~1/2 cup grated Parmesan, plus more for topping",
+        "~1/2 cup roasted butternut squash puree",
+        "~1/2 cup hot pasta water",
+        "~4 oz bacon or pancetta, cut in strips and fried crisp",
+        "Black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix flour with eggs and yolks into a smooth dough; color a portion pink with beetroot puree. Knead, wrap and rest 30 minutes.",
+    "Roll the dough through a pasta machine into thin sheets.",
+    "Mix the four cheeses with salt and pepper, spoon onto a pasta sheet, cover with a second sheet, press out air and cut with a fluted wheel into small ravioli.",
+    "Cook the small ravioli in salted boiling water for 2–3 minutes and lift out with a spider.",
+    "Lay a larger sheet on a floured board, spread with marinara, set the small ravioli on top, cover with another sheet and seal the edges.",
+    "Repeat with progressively larger sheets, spreading pesto, then butternut squash, then beetroot between layers and sealing each time.",
+    "Trim the outer ravioli with a fluted wheel and cook it gently in a wide pot of salted simmering water for ~6–8 minutes until the pasta is tender.",
+    "Whisk egg yolks, Parmesan, squash puree and plenty of black pepper, then slowly whisk in hot pasta water to make a smooth sauce.",
+    "Transfer the giant ravioli to a board and pour the sauce over the top.",
+    "Scatter with crispy bacon and a thick layer of grated Parmesan, then slice in half to reveal the layers and serve."
+  ],
+  "tips": [
+    "Precook the innermost ravioli so the center is fully cooked by the time the outer layers are done.",
+    "Add the hot pasta water to the yolks gradually while whisking so the eggs thicken without scrambling.",
+    "Press out all air pockets as you seal each layer to keep the ravioli from bursting while cooking."
+  ],
+  "creator": "Oli Paterson",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQpbjZfiNN4/",
+  "source_url_normalized": "https://instagram.com/reel/DQpbjZfiNN4",
+  "submitted_url": "https://www.instagram.com/reel/DQpbjZfiNN4/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:52:00+00:00",
+  "cover": "media/0181-giant-nested-ravioli-with-four-cheese-marinara-pes.jpg",
+  "qr": "media/0181-giant-nested-ravioli-with-four-cheese-marinara-pes-qr.svg"
+}

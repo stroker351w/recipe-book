@@ -1,0 +1,64 @@
+{
+  "id": "0188-crispy-cheesy-ground-beef-tacos",
+  "seq": 188,
+  "title": "Crispy Cheesy Ground Beef Tacos",
+  "description": "Seasoned ground beef and melty cheese tucked into flour tortillas and pan-fried until golden and crisp. Served with lime wedges and a creamy cilantro lime sauce for dipping.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Tacos",
+      "items": [
+        "~1 tbsp olive oil",
+        "~1 medium white onion, diced",
+        "~2 cloves garlic, minced",
+        "~1 lb ground beef",
+        "~2 tbsp taco seasoning (or a mix of chili powder, cumin, paprika, salt and pepper)",
+        "~2 tbsp tomato paste or salsa",
+        "~8 small flour tortillas",
+        "~2 cups shredded mozzarella or Monterey Jack cheese",
+        "~2 tbsp oil or butter, for frying",
+        "~2 tbsp chopped fresh cilantro, for garnish",
+        "1 lime, cut into wedges, for serving"
+      ]
+    },
+    {
+      "section": "Cilantro Lime Sauce",
+      "items": [
+        "~1/2 cup sour cream or Greek yogurt",
+        "~1/2 cup fresh cilantro leaves",
+        "~1 lime, juiced",
+        "~1 clove garlic",
+        "Salt to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the olive oil in a large skillet over medium heat.",
+    "Add the diced onion and cook for 3 to 4 minutes until softened.",
+    "Stir in the garlic and cook for 30 seconds.",
+    "Add the ground beef and cook over medium-high heat, breaking it up, for 6 to 8 minutes until browned.",
+    "Stir in the taco seasoning and tomato paste and cook 2 minutes more; drain excess fat if needed.",
+    "Blend the sour cream, cilantro, lime juice, garlic and salt until smooth to make the sauce.",
+    "Sprinkle shredded cheese over half of each tortilla.",
+    "Spoon the beef mixture over the cheese and fold the tortillas in half.",
+    "Heat a little oil or butter in a skillet over medium heat.",
+    "Fry the tacos 2 to 3 minutes per side until golden, crisp and the cheese is melted.",
+    "Garnish with cilantro and serve with lime wedges and the cilantro lime sauce."
+  ],
+  "tips": [
+    "Press the folded tacos gently with a spatula while frying so the cheese melts and seals the tortilla.",
+    "Fry in batches so the pan stays hot and the shells crisp up evenly."
+  ],
+  "creator": "a flavorful bite (@aflavorfulbite)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQW32A0jcGK/",
+  "source_url_normalized": "https://instagram.com/reel/DQW32A0jcGK",
+  "submitted_url": "https://www.instagram.com/reel/DQW32A0jcGK/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:54:38+00:00",
+  "cover": "media/0188-crispy-cheesy-ground-beef-tacos.jpg",
+  "qr": "media/0188-crispy-cheesy-ground-beef-tacos-qr.svg"
+}
