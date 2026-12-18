@@ -1,0 +1,65 @@
+{
+  "id": "0030-creamy-steak-and-parmesan-orzo",
+  "seq": 30,
+  "title": "Creamy Steak and Parmesan Orzo",
+  "description": "Tender cubes of seared rump steak sit atop a rich, cheesy one-pan orzo made creamy with cream cheese, parmesan and herbs. A comforting, high-protein dinner with minimal washing up.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Steak",
+      "items": [
+        "1 rump steak (~10 oz)",
+        "~1/4 tsp salt",
+        "~1/4 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Orzo",
+      "items": [
+        "1 tbsp light butter (15 g)",
+        "1/2 onion, diced",
+        "2/3 cup dried orzo (120 g)",
+        "1 2/3 cups chicken stock (400 ml)",
+        "1/2 tsp garlic powder",
+        "1/2 tsp onion granules",
+        "1 tbsp mixed dried herbs",
+        "2 tbsp cream cheese (30 g)",
+        "3 1/2 tbsp heavy cream (50 ml)",
+        "~1/4 cup grated parmesan cheese (20 g)",
+        "Pinch of salt and pepper"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~1 small handful arugula or parsley, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter in a large pan over medium heat.",
+    "Add the diced onion and cook for 3-4 minutes until softened.",
+    "Stir in the dried orzo, garlic powder, onion granules, mixed herbs, salt and pepper.",
+    "Pour in the chicken stock, bring to a simmer and cook for 10-12 minutes, stirring often, until the orzo is tender and most of the stock is absorbed.",
+    "Stir in the cream cheese, heavy cream and parmesan until melted and creamy; remove from the heat.",
+    "Meanwhile, season the steak with salt and pepper and sear in a hot pan over high heat for 2-3 minutes per side for medium-rare.",
+    "Rest the steak for 5 minutes, then cut into bite-size cubes.",
+    "Divide the creamy orzo between two bowls, top with the steak cubes and sprinkle with chopped greens."
+  ],
+  "tips": [
+    "Rest the steak before cubing so the juices stay in the meat.",
+    "Add a splash of extra stock if the orzo thickens too much before serving."
+  ],
+  "creator": "Kirsty Fletcher | Easy Balanced Recipes",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DE5R-G5IZmy/",
+  "source_url_normalized": "https://instagram.com/reel/DE5R-G5IZmy",
+  "submitted_url": "https://www.instagram.com/reel/DE5R-G5IZmy/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:41:30+00:00",
+  "cover": "media/0030-creamy-steak-and-parmesan-orzo.jpg",
+  "qr": "media/0030-creamy-steak-and-parmesan-orzo-qr.svg"
+}

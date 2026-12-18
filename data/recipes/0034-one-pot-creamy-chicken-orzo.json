@@ -1,0 +1,62 @@
+{
+  "id": "0034-one-pot-creamy-chicken-orzo",
+  "seq": 34,
+  "title": "One-Pot Creamy Chicken Orzo",
+  "description": "Golden, paprika-spiced chicken breasts nestled into creamy, lemony orzo enriched with garlic-herb cheese and Parmesan. It's an easy one-pan weeknight dinner the whole family will love.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~1.5 lb boneless skinless chicken breasts (about 2 large), halved into thin cutlets",
+        "~1/2 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1 tsp garlic powder",
+        "~1 tsp paprika",
+        "~1 tsp Italian seasoning",
+        "~2 tbsp olive oil"
+      ]
+    },
+    {
+      "section": "Orzo",
+      "items": [
+        "~1 1/2 cups dry orzo",
+        "~32 oz chicken broth",
+        "~1/2 lemon, juiced",
+        "~5 oz garlic and herb soft cheese spread (such as Boursin)",
+        "~1/2 cup grated Parmesan cheese, plus more for topping",
+        "Salt and pepper to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Slice the chicken breasts in half horizontally to make thin cutlets.",
+    "Season both sides with salt, pepper, garlic powder, paprika and Italian seasoning.",
+    "Heat olive oil in a large deep skillet over medium-high heat.",
+    "Sear the chicken 4-5 minutes per side until golden and cooked through, then transfer to a parchment-lined plate, keeping any juices.",
+    "Add the dry orzo to the same pan and toast in the drippings for 1-2 minutes, stirring.",
+    "Pour in the chicken broth and bring to a boil.",
+    "Reduce to a simmer and cook 10-12 minutes, stirring often, until the orzo is tender and most of the broth is absorbed.",
+    "Squeeze in the lemon juice and stir.",
+    "Stir in the garlic-herb cheese until melted and creamy.",
+    "Pour the reserved chicken juices from the parchment back into the pan and stir.",
+    "Slice the chicken and lay it on top of the orzo.",
+    "Sprinkle generously with grated Parmesan and serve hot."
+  ],
+  "tips": [
+    "Pour the chicken resting juices back into the orzo for extra flavor.",
+    "Toasting the orzo in the chicken drippings before adding broth adds a nutty depth."
+  ],
+  "creator": "the.holmestead",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7433597674059812127/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7433597674059812127",
+  "submitted_url": "https://www.tiktokv.com/share/video/7433597674059812127/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:42:44+00:00",
+  "cover": "media/0034-one-pot-creamy-chicken-orzo.jpg",
+  "qr": "media/0034-one-pot-creamy-chicken-orzo-qr.svg"
+}

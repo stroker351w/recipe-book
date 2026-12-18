@@ -1,0 +1,74 @@
+{
+  "id": "0035-lemon-chicken-orzo",
+  "seq": 35,
+  "title": "Lemon Chicken Orzo",
+  "description": "Crispy, well-seasoned seared chicken breasts served over creamy, lemony garlic orzo with a shower of fresh Parmesan. A simple, bright weeknight dinner that comes together in about 30 minutes.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "2 lb boneless skinless chicken breasts",
+        "~1 tbsp olive oil",
+        "~1 tsp garlic powder",
+        "~1 tsp dried oregano",
+        "~1 tsp dried basil",
+        "~1 tsp paprika",
+        "salt, to taste",
+        "black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Lemon Orzo",
+      "items": [
+        "1 1/2 cups orzo",
+        "2-3 cloves garlic, minced",
+        "2-3 cups chicken broth (low sodium)",
+        "~2 tbsp heavy cream or milk",
+        "juice of 1 lemon",
+        "1 tbsp butter",
+        "salt, to taste",
+        "black pepper, to taste",
+        "red pepper flakes, to taste (optional)"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~1/2 cup Parmesan, freshly grated",
+        "~4 cups fresh spinach"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Pat the chicken breasts dry and tenderize them with a meat mallet or the palm of your hand.",
+    "Season both sides of the chicken with garlic powder, oregano, basil, paprika, salt and pepper.",
+    "Heat a cast iron skillet over medium-high heat with a little olive oil until the oil shimmers.",
+    "Add the chicken and sear without moving it for 5 minutes.",
+    "Meanwhile, mince the garlic.",
+    "Heat another pan over medium-high heat and toast the orzo, stirring, for 2 to 3 minutes.",
+    "Flip the chicken breasts and transfer the whole skillet to the oven for 10 to 12 minutes, until cooked through.",
+    "Add the chicken broth and minced garlic to the orzo and simmer for 12 to 14 minutes, stirring often, until thickened and tender.",
+    "Remove the chicken from the oven and let it rest, then slice.",
+    "Stir a splash of cream or milk, the lemon juice, butter, salt, pepper and red pepper flakes into the orzo until creamy.",
+    "Serve the orzo topped with sliced chicken, freshly grated Parmesan and a side of spinach."
+  ],
+  "tips": [
+    "No meat tenderizer? Press and flatten the chicken with the palm of your hand.",
+    "Don't move the chicken for the first 5 minutes so it develops a crisp, browned crust while staying juicy inside.",
+    "Start with 2 cups of broth and add more as needed until the orzo is tender and creamy."
+  ],
+  "creator": "kelbimueller1",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7434176167952829738/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7434176167952829738",
+  "submitted_url": "https://www.tiktokv.com/share/video/7434176167952829738/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:43:08+00:00",
+  "cover": "media/0035-lemon-chicken-orzo.jpg",
+  "qr": "media/0035-lemon-chicken-orzo-qr.svg"
+}

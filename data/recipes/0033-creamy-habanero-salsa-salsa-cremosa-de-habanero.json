@@ -1,0 +1,47 @@
+{
+  "id": "0033-creamy-habanero-salsa-salsa-cremosa-de-habanero",
+  "seq": 33,
+  "title": "Creamy Habanero Salsa (Salsa Cremosa de Habanero)",
+  "description": "A silky, emulsified habanero salsa made by gently confiting onion and garlic in oil, then blending with charred habaneros and fresh citrus. It's fiery, bright and creamy, perfect on cochinita pibil, carne asada or just with tortilla chips.",
+  "category": "Sauces, Dips & Dressings",
+  "servings": "8",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~6 habanero peppers, stems removed",
+        "1 large white onion, cut into large chunks",
+        "~20 cloves garlic, peeled",
+        "~1 cup neutral oil (such as canola or vegetable)",
+        "~1/2 tsp black peppercorns",
+        "~1 tsp kosher salt, plus more to taste",
+        "~1/3 cup fresh orange juice (from 1 orange)",
+        "~1/4 cup fresh lime juice (from 2 limes)"
+      ]
+    }
+  ],
+  "steps": [
+    "Peel the onion and cut it into large chunks.",
+    "Heat a dry comal or cast-iron skillet over medium-high heat and char the habaneros, turning occasionally, until blistered in spots, about 3 to 5 minutes.",
+    "Place the onion, garlic and peppercorns in a small saucepan and cover with the oil.",
+    "Season with salt and cook over low to medium-low heat, stirring occasionally, until the onion and garlic are soft and lightly golden, about 15 minutes.",
+    "Add the charred habaneros to the pot and stir to combine; let cool slightly.",
+    "Transfer the onion, garlic and habaneros to a blender, reserving the oil separately.",
+    "Add the orange juice and lime juice to the blender.",
+    "Blend on high, slowly streaming in the reserved oil, until thick, creamy and emulsified.",
+    "Taste and adjust with salt and lime juice as needed.",
+    "Transfer to a container and serve with chips, tacos or grilled meats."
+  ],
+  "tips": [],
+  "creator": "Jonathan Zaragoza (@goatboyintl)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFVTctLRJut/",
+  "source_url_normalized": "https://instagram.com/reel/DFVTctLRJut",
+  "submitted_url": "https://www.instagram.com/reel/DFVTctLRJut/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:42:26+00:00",
+  "cover": "media/0033-creamy-habanero-salsa-salsa-cremosa-de-habanero.jpg",
+  "qr": "media/0033-creamy-habanero-salsa-salsa-cremosa-de-habanero-qr.svg"
+}

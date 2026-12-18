@@ -1,0 +1,76 @@
+{
+  "id": "0037-one-pot-creamy-tuscan-chicken-orzo",
+  "seq": 37,
+  "title": "One-Pot Creamy Tuscan Chicken Orzo",
+  "description": "Spiced chicken, blistered tomatoes, sun-dried tomatoes and spinach come together with orzo in a silky coconut milk sauce, all in one pot. It's cozy, colorful weeknight comfort food that tastes like it took far longer than it did.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~1.5 lb boneless skinless chicken breast, cut into thin strips",
+        "~2 tbsp olive oil",
+        "~3 cloves garlic, minced",
+        "~1 tsp dried oregano",
+        "~1 tsp smoked paprika",
+        "~1/2 tsp red pepper flakes",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Orzo",
+      "items": [
+        "~1 tbsp olive oil",
+        "1 large shallot, finely diced",
+        "~2 cloves garlic, minced",
+        "~1/4 tsp red pepper flakes",
+        "~1 cup cherry or grape tomatoes",
+        "~1/3 cup sun-dried tomatoes, chopped",
+        "~1 1/2 cups dry orzo",
+        "~3 cups chicken broth",
+        "~1 cup coconut milk (or heavy cream)",
+        "~2 cups fresh baby spinach",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~2 tbsp fresh parsley, chopped",
+        "Red pepper flakes, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "In a large deep skillet, combine olive oil, minced garlic, oregano, paprika, red pepper flakes, salt and pepper to make a spiced oil.",
+    "Add the chicken strips and toss to coat in the spiced oil.",
+    "Cook the chicken over medium-high heat for 5–7 minutes until browned and cooked through, then remove to a plate.",
+    "In the same pan, heat a little more olive oil over medium heat and add the diced shallot, garlic and red pepper flakes; sauté 2–3 minutes until softened.",
+    "Add the cherry tomatoes and cook 4–5 minutes, then splash in a little broth and cook until they burst.",
+    "Mash the tomatoes into a rough sauce with a wooden spoon and season with salt and pepper.",
+    "Stir in the dry orzo and sun-dried tomatoes and toast for 1 minute.",
+    "Pour in the broth, bring to a simmer and cook 10–12 minutes, stirring often, until the orzo is nearly tender and most liquid is absorbed.",
+    "Stir in the coconut milk and simmer 2–3 minutes until creamy.",
+    "Return the chicken to the pan and stir to combine.",
+    "Add the spinach and stir until just wilted.",
+    "Serve topped with chopped parsley and a sprinkle of red pepper flakes."
+  ],
+  "tips": [
+    "This works with other pasta shapes like rigatoni or farfalle, but orzo cooked in the sauce from the start gets extra creamy.",
+    "Coconut milk keeps it dairy-free; swap in heavy cream and add grated Parmesan if you prefer.",
+    "Stir the orzo frequently while it simmers so it doesn't stick, adding a splash more broth if it gets too thick."
+  ],
+  "creator": "yarindanieli",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7461761385655979295/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7461761385655979295",
+  "submitted_url": "https://www.tiktokv.com/share/video/7461761385655979295/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:43:50+00:00",
+  "cover": "media/0037-one-pot-creamy-tuscan-chicken-orzo.jpg",
+  "qr": "media/0037-one-pot-creamy-tuscan-chicken-orzo-qr.svg"
+}

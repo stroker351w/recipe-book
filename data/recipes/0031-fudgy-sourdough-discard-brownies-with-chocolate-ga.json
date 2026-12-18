@@ -1,0 +1,62 @@
+{
+  "id": "0031-fudgy-sourdough-discard-brownies-with-chocolate-ga",
+  "seq": 31,
+  "title": "Fudgy Sourdough Discard Brownies with Chocolate Ganache",
+  "description": "Rich, fudgy brownies that put your sourdough discard to delicious use, with a subtle tang that deepens the chocolate flavor. A glossy layer of chocolate frosting on top makes them extra indulgent.",
+  "category": "Desserts",
+  "servings": "16",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Brownies",
+      "items": [
+        "~1/2 cup unsalted butter, melted",
+        "~1 cup semisweet chocolate chips, melted",
+        "~1 cup granulated sugar",
+        "~1/4 cup packed brown sugar",
+        "~2 large eggs",
+        "~1 tsp vanilla extract",
+        "~1/2 cup sourdough discard",
+        "~1/2 cup all-purpose flour",
+        "~1/3 cup unsweetened cocoa powder",
+        "~1/2 tsp salt"
+      ]
+    },
+    {
+      "section": "Chocolate Topping",
+      "items": [
+        "~1 cup semisweet chocolate chips",
+        "~1/2 cup heavy cream"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to ~350°F and line an 8x8-inch pan with parchment paper, leaving an overhang on the sides.",
+    "Whisk together the flour, cocoa powder and salt in a bowl and set aside.",
+    "In a large bowl, beat the melted butter, melted chocolate, granulated sugar and brown sugar with a hand mixer until combined.",
+    "Beat in the eggs and vanilla until the batter is glossy.",
+    "Add the sourdough discard and mix until incorporated.",
+    "Add the dry ingredients and mix on low just until no streaks of flour remain.",
+    "Spread the batter evenly into the prepared pan.",
+    "Bake ~25-30 minutes, until the edges are set and a toothpick in the center comes out with moist crumbs.",
+    "Cool the brownies completely in the pan.",
+    "For the topping, heat the cream until steaming, pour over the chocolate chips, let sit 2 minutes, then stir until smooth.",
+    "Lift the brownies out using the parchment and spread the chocolate topping over the top.",
+    "Let the topping set slightly, then cut into squares."
+  ],
+  "tips": [
+    "Use either unfed sourdough discard or active starter; discard adds a subtle tang that enhances the chocolate.",
+    "Let the brownies cool fully before cutting for clean, fudgy squares.",
+    "Full measurements are on the creator's website at amybakesbread.com; amounts here are estimates."
+  ],
+  "creator": "Amy Coyne (amybakesbread)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFWGz__h0oj/",
+  "source_url_normalized": "https://instagram.com/reel/DFWGz__h0oj",
+  "submitted_url": "https://www.instagram.com/reel/DFWGz__h0oj/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:41:45+00:00",
+  "cover": "media/0031-fudgy-sourdough-discard-brownies-with-chocolate-ga.jpg",
+  "qr": "media/0031-fudgy-sourdough-discard-brownies-with-chocolate-ga-qr.svg"
+}
