@@ -1,0 +1,94 @@
+{
+  "id": "0192-chicken-pot-pie-with-cheddar-bay-biscuits",
+  "seq": 192,
+  "title": "Chicken Pot Pie with Cheddar Bay Biscuits",
+  "description": "A creamy, veggie-packed chicken pot pie crowned with fluffy, garlicky cheddar biscuits and brushed with herb butter. It's a cozy, comforting dinner made for chilly fall nights.",
+  "category": "Chicken & Poultry",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "1 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "2 chicken breasts",
+        "~1 tbsp olive oil",
+        "~3 tbsp unsalted butter",
+        "~3 cloves garlic, minced",
+        "2-3 carrots, diced",
+        "1 stalk celery, diced (or more)",
+        "2 green onions, chopped",
+        "1/2 white onion, diced",
+        "1/4 cup all-purpose flour",
+        "1 cup chicken broth",
+        "2 cups heavy cream",
+        "1 cup frozen peas",
+        "1 cup frozen corn",
+        "~1 tsp complete seasoning",
+        "~1 tsp chicken bouillon powder",
+        "~1 tsp Italian seasoning",
+        "~1 tsp onion powder",
+        "~1 tsp garlic powder",
+        "~1 tsp paprika"
+      ]
+    },
+    {
+      "section": "Cheddar Biscuit Dough",
+      "items": [
+        "1 1/3 cups all-purpose flour",
+        "1/2 tbsp sugar",
+        "2 tsp baking powder",
+        "salt to taste",
+        "1 tsp garlic powder",
+        "1 tsp dried oregano",
+        "1 tsp dried parsley",
+        "1 pinch cayenne",
+        "1/3 cup unsalted butter, melted",
+        "2/3 cup buttermilk",
+        "1 cup sharp cheddar, shredded"
+      ]
+    },
+    {
+      "section": "Garlic & Herb Butter",
+      "items": [
+        "3 tbsp unsalted butter, melted",
+        "1/2 tbsp fresh parsley, finely chopped",
+        "minced garlic to taste",
+        "1 pinch black pepper",
+        "1 pinch salt",
+        "2 tsp grated parmesan"
+      ]
+    }
+  ],
+  "steps": [
+    "Dice the carrots, celery, green onions and white onion into small pieces and set aside.",
+    "Season the chicken breasts generously with the seasonings and cook in an oiled skillet over medium heat until fully cooked through.",
+    "Shred or chop the cooked chicken into small pieces and set aside.",
+    "In a large saucepan over medium-low heat, sauté the butter and minced garlic for about 8 minutes.",
+    "Add the diced vegetables and cook for about 15 minutes until softened.",
+    "Sprinkle in 1/4 cup flour and stir well to coat the vegetables.",
+    "Pour in the chicken broth and heavy cream and stir in the seasonings.",
+    "Cook on low heat until the sauce begins to thicken, then add the frozen peas and corn.",
+    "Stir in the chicken and cook about 10 minutes more.",
+    "Preheat the oven to 400°F.",
+    "For the biscuits, whisk together the flour, sugar, baking powder, salt, garlic powder, oregano, parsley and cayenne.",
+    "Stir in the cheddar, then add the melted butter and buttermilk and mix just until a thick dough forms.",
+    "Transfer the filling to an oven-safe baking dish and scoop the biscuit dough on top.",
+    "Bake at 400°F for 35-45 minutes, until the biscuits are golden brown on top.",
+    "Mix the melted butter, parsley, garlic, pepper, salt and parmesan, then brush over the hot biscuits and serve."
+  ],
+  "tips": [
+    "For a shortcut, use a Red Lobster Cheddar Bay biscuit box mix instead of homemade dough.",
+    "Sprinkle extra shredded cheddar over the filling before adding the biscuits for a cheesier pot pie.",
+    "The pot pie is done when the biscuits are deep golden brown on top."
+  ],
+  "creator": "laynekat",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7572320367897808183/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7572320367897808183",
+  "submitted_url": "https://www.tiktokv.com/share/video/7572320367897808183/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:56:47+00:00",
+  "cover": "media/0192-chicken-pot-pie-with-cheddar-bay-biscuits.jpg",
+  "qr": "media/0192-chicken-pot-pie-with-cheddar-bay-biscuits-qr.svg"
+}

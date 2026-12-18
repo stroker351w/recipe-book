@@ -1,0 +1,72 @@
+{
+  "id": "0190-hot-chocolate-poke-cake-with-ganache",
+  "seq": 190,
+  "title": "Hot Chocolate Poke Cake with Ganache",
+  "description": "A super moist, deeply chocolatey sheet cake soaked with a warm cocoa milk syrup and finished with a glossy chocolate ganache. It's the kind of gooey, spoonable cake that disappears straight from the dish.",
+  "category": "Desserts",
+  "servings": "12",
+  "prep_time": "20 min",
+  "cook_time": "50 min",
+  "ingredients": [
+    {
+      "section": "Cake",
+      "items": [
+        "3 large eggs",
+        "3/4 cup plus 1 tbsp vegetable oil (170 g)",
+        "1 cup granulated sugar (200 g)",
+        "1 cup warm water (240 g)",
+        "1 1/2 cups all-purpose flour (180 g)",
+        "3/4 cup plus 2 tbsp unsweetened cocoa powder (75 g)",
+        "1 tbsp plus 1/2 tsp baking powder (15 g)",
+        "1 tsp baking soda",
+        "~1 tbsp butter, for greasing the dish"
+      ]
+    },
+    {
+      "section": "Soaking Syrup",
+      "items": [
+        "2 cups whole milk (480 g)",
+        "1 cup granulated sugar (200 g)",
+        "1 1/3 cups unsweetened cocoa powder (120 g)",
+        "2 tbsp butter (30 g)"
+      ]
+    },
+    {
+      "section": "Ganache Topping",
+      "items": [
+        "7 oz semisweet chocolate, chopped (200 g)",
+        "3/4 cup plus 1 tbsp table cream or heavy cream (200 g)",
+        "~2 tbsp chocolate sprinkles, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 130°C (265°F) and grease a 9x13-inch baking dish.",
+    "In a large bowl, whisk together the eggs, sugar, oil and warm water until well combined.",
+    "Sift in the flour, cocoa powder, baking powder and baking soda.",
+    "Whisk until the batter is smooth and fully incorporated.",
+    "Pour the batter into the prepared dish.",
+    "Bake for about 40 minutes, until a toothpick inserted in the center comes out clean.",
+    "Meanwhile, combine the milk, cocoa powder, sugar and butter in a saucepan.",
+    "Cook over medium heat, stirring, until the syrup comes to a boil.",
+    "Poke holes all over the baked cake with the handle of a wooden spoon or a knife.",
+    "Pour all of the hot syrup evenly over the cake so it soaks into the holes.",
+    "Melt the chopped chocolate with the cream, in the microwave in short bursts or over a double boiler, stirring until smooth and glossy.",
+    "Spread the ganache over the soaked cake and scatter chocolate sprinkles on top.",
+    "Serve warm, scooped straight from the dish."
+  ],
+  "tips": [
+    "The secret to the extra-moist texture is poking holes in the cake and pouring the hot syrup over it right away so it soaks all the way through.",
+    "The video says 130°C; if your oven runs cool or the center is still wet after 40 minutes, keep baking in 5-minute increments until a toothpick comes out clean (many cooks bake this at 180°C/350°F for 30–35 minutes).",
+    "Brazilian creme de leite (table cream) is used in the ganache; heavy cream works as a substitute."
+  ],
+  "creator": "Felipe D. Koiffman (@felipekoiff)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQ6524MjmCs/",
+  "source_url_normalized": "https://instagram.com/reel/DQ6524MjmCs",
+  "submitted_url": "https://www.instagram.com/reel/DQ6524MjmCs/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:56:12+00:00",
+  "cover": "media/0190-hot-chocolate-poke-cake-with-ganache.jpg",
+  "qr": "media/0190-hot-chocolate-poke-cake-with-ganache-qr.svg"
+}

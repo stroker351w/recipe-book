@@ -1,0 +1,102 @@
+{
+  "id": "0195-vegan-brownie-batter-lava-cake",
+  "seq": 195,
+  "title": "Vegan Brownie Batter Lava Cake",
+  "description": "A fluffy three-layer vegan chocolate cake filled with gooey brownie-batter lava, fudgy brownie dough squares, and silky chocolate buttercream. It brings every stage of a brownie together in one deeply chocolatey celebration cake.",
+  "category": "Desserts",
+  "servings": "12–16",
+  "prep_time": "1 hr 15 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Cake",
+      "items": [
+        "2 3/4 cups (330g) cake flour",
+        "3/4 cup (70g) Dutch-process cocoa",
+        "2 1/2 tsp baking powder",
+        "1/2 tsp baking soda",
+        "1 tsp fine sea salt",
+        "1 1/2 cups (360g) cane sugar",
+        "1 1/2 cups (360g) non-dairy milk",
+        "2 tsp apple cider vinegar",
+        "1/2 cup (120g) plain non-dairy yogurt",
+        "1 cup (240g) neutral oil",
+        "2 tsp vanilla extract"
+      ]
+    },
+    {
+      "section": "Lava Filling",
+      "items": [
+        "1/2 cup packed (100g) light brown sugar",
+        "1/4 cup (50g) cane sugar",
+        "5 tbsp (70g) non-dairy butter",
+        "1/2 cup (40g) Dutch-process cocoa",
+        "5 tbsp (40g) all-purpose flour",
+        "1/3 cup (80g) non-dairy cream",
+        "1 tsp vanilla bean paste",
+        "1/2 tsp fine sea salt",
+        "1/2 cup (70g) non-dairy chocolate, chopped",
+        "1/4–1/3 cup (60–90g) non-dairy milk"
+      ]
+    },
+    {
+      "section": "Brownie Squares",
+      "items": [
+        "1/2 cup packed (100g) light brown sugar",
+        "1/4 cup (50g) cane sugar",
+        "6 tbsp (90g) non-dairy butter, softened",
+        "1/2 cup (60g) Dutch-process cocoa",
+        "1 cup (120g) heat-treated all-purpose flour",
+        "2–3 tbsp non-dairy cream",
+        "1 tsp vanilla extract",
+        "1/2 tsp fine sea salt",
+        "1/2 cup (70g) non-dairy chocolate, chopped"
+      ]
+    },
+    {
+      "section": "Chocolate Buttercream",
+      "items": [
+        "1 1/2 cups (339g) non-dairy butter, softened",
+        "4 1/2 cups (510g) powdered sugar",
+        "1/2 cup + 1 tbsp (68g) Dutch-process cocoa",
+        "1 pinch salt",
+        "2 tsp vanilla extract",
+        "3–4 1/2 tbsp (45–68g) non-dairy cream"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line three 8-inch cake pans with parchment.",
+    "Whisk together the cake flour, cocoa, baking powder, baking soda and salt.",
+    "Stir the non-dairy milk and apple cider vinegar together and let sit 5 minutes.",
+    "Whisk the yogurt, oil, vanilla and cane sugar into the milk mixture.",
+    "Fold the dry ingredients into the wet until just combined, then divide among the pans.",
+    "Bake 22–25 minutes, until a toothpick comes out clean. Cool completely, then chill the layers.",
+    "For the lava, melt the butter with the brown sugar and cane sugar over low heat.",
+    "Whisk in the cocoa and flour, then slowly stream in the cream while whisking.",
+    "Stir in the vanilla bean paste and salt, then fold in the chopped chocolate.",
+    "Thin with non-dairy milk until it reaches a thick, pourable consistency; let come to room temperature.",
+    "For the brownie squares, cream the butter with both sugars until fluffy.",
+    "Mix in the cocoa, heat-treated flour and salt, then add the vanilla and cream until a dough forms.",
+    "Fold in the chopped chocolate, press the dough into a lined pan, chill 30 minutes and cut into cubes.",
+    "For the buttercream, whip the butter until pale and fluffy.",
+    "Beat in the powdered sugar, cocoa, salt and vanilla, then add cream until silky.",
+    "Place a cake layer on a board and pipe a buttercream dam around the edge.",
+    "Fill the center with room-temperature lava and scatter brownie squares on top.",
+    "Repeat with the remaining layers, then frost the outside and drizzle with remaining lava."
+  ],
+  "tips": [
+    "Use heat-treated flour in the brownie squares since they are eaten unbaked.",
+    "Bring the lava to room temperature before filling so it stays gooey but doesn't break the buttercream dam.",
+    "Chilling the cake layers makes stacking and frosting much easier."
+  ],
+  "creator": "Angela Heckler (@obsessedwithcashews)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DRDRujFElMX/",
+  "source_url_normalized": "https://instagram.com/reel/DRDRujFElMX",
+  "submitted_url": "https://www.instagram.com/reel/DRDRujFElMX/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:58:03+00:00",
+  "cover": "media/0195-vegan-brownie-batter-lava-cake.jpg",
+  "qr": "media/0195-vegan-brownie-batter-lava-cake-qr.svg"
+}

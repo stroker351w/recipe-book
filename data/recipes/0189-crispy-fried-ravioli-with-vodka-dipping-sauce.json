@@ -1,0 +1,73 @@
+{
+  "id": "0189-crispy-fried-ravioli-with-vodka-dipping-sauce",
+  "seq": 189,
+  "title": "Crispy Fried Ravioli with Vodka Dipping Sauce",
+  "description": "Golden, Parmesan-crusted fried ravioli served with a rich, creamy vodka sauce for dipping. A crowd-pleasing appetizer that works with any shape or filling of ravioli.",
+  "category": "Appetizers & Snacks",
+  "servings": "4-6",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Fried Ravioli",
+      "items": [
+        "~20 oz refrigerated cheese ravioli (any shape or filling)",
+        "~1 cup all-purpose flour",
+        "~3 large eggs, whisked",
+        "~1 cup Italian breadcrumbs",
+        "~1 cup grated Parmesan cheese",
+        "~1 tsp garlic powder",
+        "~1 tsp Greek seasoning",
+        "~1 tsp chicken bouillon powder",
+        "~1 tsp paprika",
+        "~2 cups vegetable oil, for frying",
+        "Grated Parmesan cheese, for finishing"
+      ]
+    },
+    {
+      "section": "Vodka Sauce",
+      "items": [
+        "2 tbsp olive oil",
+        "2 shallots, minced",
+        "4 cloves garlic, minced",
+        "~1/2 tsp chili pepper flakes",
+        "4 tbsp tomato paste",
+        "1/4 cup vodka",
+        "15 oz canned tomato purée",
+        "1 cup heavy cream",
+        "1/3 cup grated Parmesan cheese",
+        "4 tbsp butter",
+        "Salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Add flour to one plate.",
+    "On a second plate, combine equal parts Italian breadcrumbs and grated Parmesan.",
+    "Season both plates with garlic powder, Greek seasoning, chicken bouillon powder and paprika.",
+    "Whisk the eggs in a shallow bowl.",
+    "Dip each ravioli in the flour, then the egg, then press firmly into the breadcrumb mixture to coat.",
+    "Heat oil in a deep skillet to about 320°F.",
+    "Fry the ravioli in batches until golden brown, flipping once, about 2-3 minutes total.",
+    "Transfer to a cooling rack to rest.",
+    "For the sauce, heat olive oil in a pan over medium heat and add the shallots; cook until soft, about 3-4 minutes.",
+    "Add the garlic, chili flakes and tomato paste; cook about 2 minutes.",
+    "Stir in the vodka and tomato purée and simmer about 5 minutes.",
+    "Stir in the heavy cream, Parmesan and butter until smooth; season with salt to taste.",
+    "Serve the sauce as a dip alongside the ravioli and finish everything with grated Parmesan."
+  ],
+  "tips": [
+    "Any shape or filling of ravioli works here.",
+    "Season the flour and breadcrumbs with whatever spices you like.",
+    "Rest the fried ravioli on a cooling rack rather than paper towels to keep them crisp."
+  ],
+  "creator": "Alyssa Alonso (@eatwithalyssa)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQIT8nnkTaw/",
+  "source_url_normalized": "https://instagram.com/reel/DQIT8nnkTaw",
+  "submitted_url": "https://www.instagram.com/reel/DQIT8nnkTaw/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:55:35+00:00",
+  "cover": "media/0189-crispy-fried-ravioli-with-vodka-dipping-sauce.jpg",
+  "qr": "media/0189-crispy-fried-ravioli-with-vodka-dipping-sauce-qr.svg"
+}
