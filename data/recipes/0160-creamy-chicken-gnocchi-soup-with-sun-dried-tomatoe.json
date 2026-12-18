@@ -1,0 +1,71 @@
+{
+  "id": "0160-creamy-chicken-gnocchi-soup-with-sun-dried-tomatoe",
+  "seq": 160,
+  "title": "Creamy Chicken Gnocchi Soup with Sun-Dried Tomatoes",
+  "description": "A cozy one-pot soup of well-seasoned seared chicken, pillowy gnocchi, and spinach in a rich tomato-Parmesan cream broth. Perfect for chilly soup-season nights.",
+  "category": "Soups & Stews",
+  "servings": "4-6",
+  "prep_time": "15 min",
+  "cook_time": "1 hr",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~1.5 lb boneless skinless chicken breasts",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1 tsp garlic powder",
+        "~1 tsp paprika",
+        "~1/2 tsp red pepper flakes",
+        "~1 tsp dried thyme",
+        "~1 tsp dried oregano",
+        "~1 tsp dried basil",
+        "~2 tbsp olive oil, for searing"
+      ]
+    },
+    {
+      "section": "Soup",
+      "items": [
+        "~1 tbsp olive oil",
+        "1 large shallot, finely diced",
+        "~5 cloves garlic, crushed and roughly chopped",
+        "~2 tbsp tomato paste",
+        "~1/2 cup sun-dried tomatoes in oil, chopped",
+        "~6 cups chicken stock",
+        "~1 cup heavy cream",
+        "~1 cup Parmigiano-Reggiano, finely grated",
+        "~2 tbsp cold butter",
+        "1 lb potato gnocchi",
+        "~2 cups fresh spinach",
+        "salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Generously season the chicken on all sides with salt, pepper, garlic powder, paprika, red pepper flakes, thyme, oregano and basil until the chicken is well covered.",
+    "Finely dice the shallot and crush and roughly chop the garlic.",
+    "Heat a generous amount of olive oil in a heavy-bottomed pot over medium-high heat.",
+    "Lay in the chicken and sear until fully cooked through, working in batches if needed so you don't overcrowd the pot.",
+    "Remove the chicken and chop or shred it; set aside.",
+    "Add a little more olive oil to the pot, then the shallot and garlic, and cook until softened, ~2 minutes.",
+    "Stir in the tomato paste and sun-dried tomatoes and cook for a few minutes.",
+    "Pour in the chicken stock, scraping up the browned bits, and simmer for about 15 minutes.",
+    "Stir in the heavy cream and grated Parmesan.",
+    "Simmer for about 20 minutes, until thickened.",
+    "Season with salt to taste, then stir in the cold butter, chicken, gnocchi and spinach.",
+    "Cover and cook for about 5 minutes, until the gnocchi are tender and the spinach is wilted. Serve hot."
+  ],
+  "tips": [
+    "Season the chicken heavily; if you can still see bare chicken, add more seasoning.",
+    "Sear the chicken in batches if your pot is small so it browns instead of steaming."
+  ],
+  "creator": "Ian Fujimoto",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=25244484448476894&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1734SHNyVv",
+  "submitted_url": "https://www.facebook.com/share/r/1734SHNyVv/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:40:45+00:00",
+  "cover": "media/0160-creamy-chicken-gnocchi-soup-with-sun-dried-tomatoe.jpg",
+  "qr": "media/0160-creamy-chicken-gnocchi-soup-with-sun-dried-tomatoe-qr.svg"
+}

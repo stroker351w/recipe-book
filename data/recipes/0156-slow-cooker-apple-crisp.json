@@ -1,0 +1,61 @@
+{
+  "id": "0156-slow-cooker-apple-crisp",
+  "seq": 156,
+  "title": "Slow Cooker Apple Crisp",
+  "description": "Tender, cinnamon-spiced apples under a buttery brown sugar oat crumble, made entirely in the slow cooker without turning on the oven. Serve it warm or cold with a scoop of vanilla ice cream.",
+  "category": "Desserts",
+  "servings": "6",
+  "prep_time": "10 min",
+  "cook_time": "2 hr",
+  "ingredients": [
+    {
+      "section": "Apple Filling",
+      "items": [
+        "~nonstick cooking spray",
+        "6 cups tart apples (about 3 large Granny Smith), peeled and sliced about 1/2 inch thick",
+        "1/2 lemon, juiced",
+        "1/3 cup granulated sugar",
+        "2 tbsp all-purpose flour",
+        "1 tsp ground cinnamon"
+      ]
+    },
+    {
+      "section": "Oat Topping",
+      "items": [
+        "1/2 cup all-purpose flour",
+        "3/4 cup old-fashioned oats",
+        "1/2 cup brown sugar",
+        "1/4 tsp salt",
+        "1 tsp ground cinnamon",
+        "1/2 cup cold butter, cubed"
+      ]
+    }
+  ],
+  "steps": [
+    "Spray a 6-quart slow cooker with nonstick spray.",
+    "Add the sliced apples to the slow cooker, squeeze the lemon juice over them and stir to coat.",
+    "In a small bowl, stir together the granulated sugar, 2 tbsp flour and 1 tsp cinnamon.",
+    "Pour the sugar mixture over the apples and stir to coat evenly.",
+    "In another bowl, stir together the 1/2 cup flour, oats, brown sugar, salt and 1 tsp cinnamon.",
+    "Cut the cold cubed butter into the oat mixture with a pastry cutter or fork until crumbly.",
+    "Sprinkle the topping evenly over the apples.",
+    "Lay paper towels over the top of the slow cooker basin and set the lid on top to catch condensation.",
+    "Cook on HIGH for 1 1/2 hours.",
+    "Remove the lid and paper towels and cook uncovered for another 30 to 60 minutes until the topping crisps.",
+    "Serve warm or cold with vanilla ice cream or whipped cream."
+  ],
+  "tips": [
+    "Use crisp, tart apples like Granny Smith, Cortland, Fuji, Braeburn or Jonagold; soft, sweet apples turn mushy and overly sweet.",
+    "Use old-fashioned oats, not quick oats, for a properly crisp topping.",
+    "Store leftovers airtight in the fridge for up to 3 days; a careful low broil can re-crisp the topping."
+  ],
+  "creator": "Persnickety Plates",
+  "platform": "Web",
+  "source_url": "https://www.persnicketyplates.com/slow-cooker-apple-crisp/",
+  "source_url_normalized": "https://persnicketyplates.com/slow-cooker-apple-crisp",
+  "submitted_url": "https://www.persnicketyplates.com/slow-cooker-apple-crisp/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:38:30+00:00",
+  "cover": "media/0156-slow-cooker-apple-crisp.jpg",
+  "qr": "media/0156-slow-cooker-apple-crisp-qr.svg"
+}
