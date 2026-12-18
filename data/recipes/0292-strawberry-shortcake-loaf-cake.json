@@ -1,0 +1,60 @@
+{
+  "id": "0292-strawberry-shortcake-loaf-cake",
+  "seq": 292,
+  "title": "Strawberry Shortcake Loaf Cake",
+  "description": "A buttery vanilla loaf cake with a channel cut down the center, filled with strawberry jam and fresh strawberries, then finished with a snowy dusting of powdered sugar. It's an easy, summery take on strawberry shortcake that slices beautifully.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "50 min",
+  "ingredients": [
+    {
+      "section": "Loaf Cake",
+      "items": [
+        "1 1/2 cups all-purpose flour",
+        "1 cup granulated sugar",
+        "1 tsp baking powder",
+        "1/2 tsp salt",
+        "3/4 cup unsalted butter, softened",
+        "3 large eggs",
+        "1/2 cup whole milk",
+        "1 tsp vanilla extract"
+      ]
+    },
+    {
+      "section": "Filling and Topping",
+      "items": [
+        "1/2 cup strawberry jam or compote",
+        "1 cup fresh strawberries, quartered",
+        "~2 tbsp powdered sugar, for dusting"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (175°C) and grease a 9x5-inch loaf pan.",
+    "In a large bowl, cream the softened butter and sugar until light and fluffy.",
+    "Beat in the eggs one at a time, then stir in the vanilla.",
+    "In a separate bowl, whisk together the flour, baking powder and salt.",
+    "Gradually add the dry ingredients to the butter mixture, alternating with the milk, mixing until just combined.",
+    "Pour the batter into the prepared pan and bake for 45 to 55 minutes, until a toothpick inserted in the center comes out clean.",
+    "Let the loaf cool completely.",
+    "Using a sharp knife, cut a deep V-shaped channel lengthwise down the center of the loaf and remove the cut piece.",
+    "Spoon the strawberry jam or compote generously into the channel.",
+    "Press the quartered strawberries into the jam, packing them in snugly.",
+    "Dust the top of the loaf generously with powdered sugar and slice to serve."
+  ],
+  "tips": [
+    "Make sure the loaf is completely cool before carving, or it will crumble and the jam will soak in.",
+    "Save the carved-out piece of cake for snacking or crumble it over the top as an extra garnish.",
+    "Homemade strawberry compote can be used in place of jam for a fresher, less sweet filling."
+  ],
+  "creator": "Get Roasted AI",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DbwcWPRRCmT/",
+  "source_url_normalized": "https://instagram.com/reel/DbwcWPRRCmT",
+  "submitted_url": "https://www.instagram.com/reel/DbwcWPRRCmT/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:38:31+00:00",
+  "cover": "media/0292-strawberry-shortcake-loaf-cake.jpg",
+  "qr": "media/0292-strawberry-shortcake-loaf-cake-qr.svg"
+}

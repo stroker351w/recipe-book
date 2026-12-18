@@ -1,0 +1,89 @@
+{
+  "id": "0289-creamy-italian-sausage-rigatoni",
+  "seq": 289,
+  "title": "Creamy Italian Sausage Rigatoni",
+  "description": "A big-batch, high-protein rigatoni tossed in a silky blended cottage cheese and three-cheese sauce with homemade lean Italian-style sausage, garlic and fennel. It's perfect for meal prep, freezes beautifully, and tastes like pure comfort food.",
+  "category": "Pasta & Noodles",
+  "servings": "11",
+  "prep_time": "25 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Lean Italian Sausage",
+      "items": [
+        "3 lb (48 oz) 96% lean ground beef",
+        "2 tbsp Morton's kosher salt",
+        "1 tbsp black pepper",
+        "1 tbsp paprika",
+        "1 tbsp garlic powder",
+        "1 tbsp onion powder",
+        "1 tbsp Italian seasoning",
+        "1 tbsp sugar",
+        "2 tsp crushed fennel seeds",
+        "1 tsp red chili flakes",
+        "1 tsp baking soda",
+        "1 tbsp olive oil, for the pan"
+      ]
+    },
+    {
+      "section": "Blended Cream Sauce",
+      "items": [
+        "32 oz cottage cheese",
+        "1 can (12 oz) fat-free evaporated milk",
+        "1 cup grated Parmigiano Reggiano",
+        "1 cup shredded Fontina",
+        "1/2 cup grated Pecorino Romano"
+      ]
+    },
+    {
+      "section": "Aromatics",
+      "items": [
+        "3 yellow onions, diced",
+        "20 cloves garlic, minced or grated",
+        "2 tsp red chili flakes",
+        "1 tsp crushed fennel seeds",
+        "1/2 tsp black pepper",
+        "1 tsp oil"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "28 oz rigatoni",
+        "~1 tbsp salt, for the pasta water",
+        "1 handful fresh parsley, chopped",
+        "1 handful fresh chives, chopped",
+        "~1/4 cup milk or pasta water, as needed to thin"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix all the sausage seasonings together thoroughly.",
+    "Add the seasoning blend to the ground beef, mix well, and let rest at least 15 minutes.",
+    "Blend the cottage cheese, evaporated milk, Parmigiano, Fontina and Pecorino until completely smooth; set aside.",
+    "Heat the olive oil in a large pot over medium-high heat.",
+    "Add the beef in an even layer and cook undisturbed for 5 minutes, then break it apart.",
+    "Continue cooking until browned all the way through, then remove the meat from the pot.",
+    "In the same pot, cook the onions until browned, about 8–10 minutes.",
+    "Add the garlic, chili flakes, fennel, black pepper and oil; cook 2–3 minutes.",
+    "Return the beef to the pot, reduce the heat to the lowest setting, and stir in the cream sauce until combined.",
+    "Meanwhile, cook the rigatoni in salted boiling water until just shy of al dente; drain.",
+    "Add the pasta to the sauce and toss to coat.",
+    "Stir in the parsley and chives, thinning with milk or pasta water if needed.",
+    "Divide into 11 servings."
+  ],
+  "tips": [
+    "Keep the heat on the lowest setting once the cream sauce goes in so the cheese doesn't break.",
+    "For meal prep, freeze portions and reheat in the microwave 5–6 minutes, stirring once halfway; add a splash of milk or water if it seems dry.",
+    "Each of 11 servings is about 625 calories and 55g protein; divide into 10 or 12 portions to adjust."
+  ],
+  "creator": "stealth_health_life",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7669523217668672798/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7669523217668672798",
+  "submitted_url": "https://www.tiktokv.com/share/video/7669523217668672798/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:37:18+00:00",
+  "cover": "media/0289-creamy-italian-sausage-rigatoni.jpg",
+  "qr": "media/0289-creamy-italian-sausage-rigatoni-qr.svg"
+}

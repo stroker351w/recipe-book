@@ -1,0 +1,86 @@
+{
+  "id": "0290-shredded-beef-brisket-burrito-bowls",
+  "seq": 290,
+  "title": "Shredded Beef Brisket Burrito Bowls",
+  "description": "Tender, harissa-spiced brisket braised low and slow, then shredded and piled into bowls with spicy rice, charred corn, fresh salsa, guacamole and crispy cheesy garlic-butter wraps. A hearty, colorful dinner that's worth the wait.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "2",
+  "prep_time": "25 min",
+  "cook_time": "2 hr 45 min",
+  "ingredients": [
+    {
+      "section": "Braised Beef",
+      "items": [
+        "1 beef brisket joint (~2 lb; only half is used for 2 bowls)",
+        "~1 tbsp olive oil",
+        "1 onion, chopped",
+        "1 red chili, sliced",
+        "2 cups (500 ml) beef stock",
+        "2 bay leaves",
+        "1 tbsp harissa paste",
+        "1 tbsp chicken seasoning"
+      ]
+    },
+    {
+      "section": "Guacamole",
+      "items": [
+        "1 avocado",
+        "~1 tbsp fresh parsley, chopped",
+        "~1 tbsp lime juice",
+        "Salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "Salsa",
+      "items": [
+        "8 cherry tomatoes, quartered",
+        "1/4 red onion, finely diced",
+        "~1 tbsp fresh parsley, chopped",
+        "~1 tbsp lime juice",
+        "Salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "Bowls",
+      "items": [
+        "1 packet (~9 oz) microwavable spicy rice",
+        "1 small can (~7 oz) sweetcorn, drained",
+        "1 flour tortilla wrap",
+        "3/4 oz (20 g) cheddar cheese, grated",
+        "1 tbsp garlic butter, melted",
+        "Fresh parsley, chopped, for garnish",
+        "2 lime wedges"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 340°F (170°C).",
+    "Heat a little oil in a large Dutch oven over medium-high heat and sear the brisket on all sides until browned.",
+    "Add the chopped onion, chili and beef stock to the pot.",
+    "Stir in the harissa paste, chicken seasoning and bay leaves.",
+    "Cover and braise in the oven for 2 1/2 hours, turning the beef halfway and adding a splash of water if it looks dry.",
+    "Remove the beef, shred it with two forks, then return it to the sauce and set aside.",
+    "Mash the avocado with parsley, lime juice, salt and pepper to make the guacamole.",
+    "Mix the tomatoes, red onion, parsley, lime juice, salt and pepper to make the salsa.",
+    "Air fry the drained sweetcorn at 355°F (180°C) for 8 minutes until lightly charred.",
+    "Heat the spicy rice according to the packet.",
+    "Sprinkle cheese over half the wrap, fold it over and air fry at 385°F (195°C) for 8 minutes until crisp.",
+    "Brush the crisp wrap with garlic butter, sprinkle with parsley and cut into wedges.",
+    "Divide the rice, shredded beef, corn, salsa and guacamole between two bowls.",
+    "Add the wrap wedges and lime wedges, and garnish with fresh parsley."
+  ],
+  "tips": [
+    "Only half the brisket is needed for two bowls; save the rest in its sauce for another meal.",
+    "Check the pot halfway through braising and add a dash of water if the liquid is reducing too much.",
+    "The beef is ready when it pulls apart easily with a fork."
+  ],
+  "creator": "Hopecrosbyeats",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=27566263416379499&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1E8J2X746W",
+  "submitted_url": "https://www.facebook.com/share/r/1E8J2X746W/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:37:38+00:00",
+  "cover": "media/0290-shredded-beef-brisket-burrito-bowls.jpg",
+  "qr": "media/0290-shredded-beef-brisket-burrito-bowls-qr.svg"
+}
