@@ -1,0 +1,55 @@
+{
+  "id": "0137-philly-cheesesteak-mini-tacos",
+  "seq": 137,
+  "title": "Philly Cheesesteak Mini Tacos",
+  "description": "Crispy baked mini corn tortillas stuffed with savory lean beef, sweet caramelized peppers and onions, and melty provolone. A lighter, high-protein spin on the classic cheesesteak that's ready in about 15 minutes.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "2",
+  "prep_time": "5 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Tacos",
+      "items": [
+        "~1 lb extra-lean ground beef",
+        "~1 small onion, diced",
+        "~2 bell peppers (yellow and orange), thinly sliced",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "~12 mini (street taco) corn tortillas",
+        "~4 slices light provolone cheese, cut into 12 strips",
+        "~cooking spray"
+      ]
+    },
+    {
+      "section": "Toppings",
+      "items": [
+        "~1/4 cup plain Greek yogurt or light ranch, for drizzling",
+        "~2 tbsp hot sauce, for drizzling",
+        "~2 tbsp fresh cilantro, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to ~425°F and line a baking sheet with parchment paper.",
+    "Lightly spray a skillet and cook the onion and bell peppers over medium-high heat for ~4-5 minutes until softened and lightly caramelized.",
+    "Add the ground beef, season with salt and pepper, and cook ~5 minutes, breaking it up, until browned and crumbly.",
+    "Lay the tortillas on the baking sheet and spoon the beef and pepper filling onto one half of each.",
+    "Top the filling with a strip of provolone, then fold the tortillas over into half-moons.",
+    "Lightly spray the tops with cooking spray and bake ~8-10 minutes until the tortillas are crispy and the cheese is melted.",
+    "Drizzle with yogurt sauce and hot sauce, sprinkle with cilantro, and serve warm."
+  ],
+  "tips": [
+    "Each mini taco is about 80 calories and 2 g fat with nearly 10 g protein; half the batch is about 500 calories and 56 g protein.",
+    "Use extra-lean ground beef to keep the fat low while keeping the cheesesteak flavor."
+  ],
+  "creator": "Anastasia D’Amario (@fitfoodiestasia)",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1295924582153995&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/19Y8VidzHD",
+  "submitted_url": "https://www.facebook.com/share/r/19Y8VidzHD/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:28:15+00:00",
+  "cover": "media/0137-philly-cheesesteak-mini-tacos.jpg",
+  "qr": "media/0137-philly-cheesesteak-mini-tacos-qr.svg"
+}

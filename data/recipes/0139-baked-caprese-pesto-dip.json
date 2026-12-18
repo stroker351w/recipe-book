@@ -1,0 +1,44 @@
+{
+  "id": "0139-baked-caprese-pesto-dip",
+  "seq": 139,
+  "title": "Baked Caprese Pesto Dip",
+  "description": "Fresh mozzarella baked under a layer of basil pesto until gooey, then topped with blistered cherry tomatoes. It's a warm, three-ingredient dip that is perfect for scooping with crusty bread.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "5 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 (8 oz) package fresh mozzarella, sliced",
+        "~1/3 cup basil pesto, jarred or homemade",
+        "~1 cup cherry tomatoes",
+        "~1 tbsp olive oil, for frying the tomatoes",
+        "Toasted sourdough or crusty bread slices, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F.",
+    "Arrange the mozzarella slices in a small cast iron skillet.",
+    "Spread the pesto evenly over the mozzarella.",
+    "Bake for 10 to 15 minutes, until the cheese is gooey and melted.",
+    "Meanwhile, heat the olive oil in a skillet over medium-high heat and pan-fry the cherry tomatoes until blistered and softened, ~5 to 7 minutes.",
+    "Spoon the blistered tomatoes over the melted cheese.",
+    "Serve warm with toasted bread for dipping."
+  ],
+  "tips": [
+    "Use store-bought jarred pesto for speed, or make your own.",
+    "The dip is ready when the cheese is fully melted and stretchy."
+  ],
+  "creator": "Liz & Jeff",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2208513582927376&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1GjgGwGdgQ",
+  "submitted_url": "https://www.facebook.com/share/r/1GjgGwGdgQ/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:29:07+00:00",
+  "cover": "media/0139-baked-caprese-pesto-dip.jpg",
+  "qr": "media/0139-baked-caprese-pesto-dip-qr.svg"
+}
