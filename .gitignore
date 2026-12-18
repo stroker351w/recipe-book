@@ -8,3 +8,4 @@ venv/
 worker/node_modules/
 worker/.wrangler/
 cookies.txt
+samples/
