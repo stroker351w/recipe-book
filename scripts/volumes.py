@@ -1,4 +1,4 @@
-"""Volumes: every `volume_size` recipes (default 50) close into a frozen volume.
+"""Volumes: every `volume_size` recipes (default 100, set in config.json) close into a frozen volume.
 
 data/volumes.json holds only closed volumes. A closed volume keeps its exact recipe list,
 title, foreword and PDF forever, so later additions never change a book that was printed.

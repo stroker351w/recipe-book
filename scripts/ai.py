@@ -136,7 +136,7 @@ build together from cooking videos they send each other on social media.
 drawn from what is actually in it (dominant flavors, seasons, a standout dish, the mood). \
 Do not include the word "Volume" or a number; that is added separately. No emojis. \
 It must differ clearly from the earlier volume titles you are shown.
-- subtitle: one short line, e.g. "50 recipes from our kitchen, 2025 to 2026".
+- subtitle: one short line, e.g. "100 recipes from our kitchen, 2025 to 2026".
 - foreword: 250 to 350 words in the voice of {" and ".join(CONFIG["people"])} together ("we"), \
 in plain paragraphs separated by blank lines. Summarize what this volume holds: the mix of categories, \
 a few standout recipes by name, any themes you notice, and the habit of sending each other recipes. \
