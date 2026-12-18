@@ -1,0 +1,55 @@
+{
+  "id": "0022-lemon-and-vanilla-risotto",
+  "seq": 22,
+  "title": "Lemon and Vanilla Risotto",
+  "description": "A creamy, elegant Carnaroli risotto brightened with fresh lemon and perfumed with real vanilla bean, finished with butter and Parmesan. Refined enough for a special occasion, simple enough for a cozy night in.",
+  "category": "Vegetarian Mains",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "320 g (about 1 1/2 cups) Carnaroli rice",
+        "1 liter (about 4 1/4 cups) unsalted vegetable broth",
+        "1 small onion, finely chopped",
+        "1 glass (~2/3 cup) dry white wine",
+        "1 organic lemon, zested and juiced, plus extra zest for garnish",
+        "1 vanilla bean, split and seeds scraped",
+        "50 g (3 1/2 tbsp) butter, divided",
+        "50 g (about 1/2 cup) grated Parmesan cheese",
+        "Salt to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the vegetable broth in a pot and keep it hot over low heat.",
+    "Melt half the butter in a large saucepan over low heat.",
+    "Add the chopped onion and cook gently until soft and translucent.",
+    "Add the rice and a pinch of salt right away so the flavor reaches the center of the grain.",
+    "Toast the rice for about 2 minutes, stirring constantly, until the grains are very hot.",
+    "Pour in the white wine and stir until the alcohol evaporates and the liquid is absorbed.",
+    "Add the hot broth one ladle at a time, stirring often and waiting until each addition is mostly absorbed.",
+    "Zest and juice the lemon, and split the vanilla bean and scrape out the seeds.",
+    "When about 5 minutes of cooking remain, stir in the lemon zest, lemon juice and vanilla seeds.",
+    "Add a little more broth and continue cooking until the rice is al dente and creamy.",
+    "Turn off the heat, add the remaining butter and the Parmesan, cover and let rest for 2 minutes.",
+    "Stir vigorously to make it creamy, taste and adjust salt.",
+    "Plate and finish with freshly grated lemon zest."
+  ],
+  "tips": [
+    "Salt the rice as soon as it goes into the pan so the seasoning penetrates each grain; use unsalted broth to avoid over-salting.",
+    "The rice is toasted enough when the grains are too hot to hold in your hand.",
+    "Add the lemon and vanilla only in the last 5 minutes so their fresh aroma is preserved."
+  ],
+  "creator": "Sebastian Fitarau",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DChzGLaCuQO/",
+  "source_url_normalized": "https://instagram.com/reel/DChzGLaCuQO",
+  "submitted_url": "https://www.instagram.com/reel/DChzGLaCuQO/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:39:05+00:00",
+  "cover": "media/0022-lemon-and-vanilla-risotto.jpg",
+  "qr": "media/0022-lemon-and-vanilla-risotto-qr.svg"
+}

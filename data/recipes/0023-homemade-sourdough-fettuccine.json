@@ -1,0 +1,46 @@
+{
+  "id": "0023-homemade-sourdough-fettuccine",
+  "seq": 23,
+  "title": "Homemade Sourdough Fettuccine",
+  "description": "Silky, tender fresh pasta made with a scoop of sourdough starter for extra flavor. It comes together quickly with a pasta machine and cooks in just a couple of minutes.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "3 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "2 cups all-purpose flour, plus more for dusting",
+        "1/3 cup sourdough starter (active or discard)",
+        "2 large eggs",
+        "1/2 tsp salt",
+        "4-5 tbsp olive oil"
+      ]
+    }
+  ],
+  "steps": [
+    "Add the flour, sourdough starter, eggs and salt to a large bowl and mix together.",
+    "Add about 4 tbsp olive oil and mix until the dough comes together, adding a little more oil if it seems too dry.",
+    "Turn the dough onto a floured counter and knead by hand until it forms a smooth, firm ball.",
+    "Divide the dough into pieces and roll each into thin sheets with a pasta machine or rolling pin; when you think it's thin enough, go a little thinner.",
+    "Cut the sheets into your desired shape, such as fettuccine, and toss with flour to keep the strands from sticking.",
+    "Bring a large pot of salted water to a boil and add the pasta.",
+    "Cook for about 2-3 minutes, until the pasta floats to the top; do not overcook.",
+    "Drain and serve with your favorite sauce."
+  ],
+  "tips": [
+    "Active starter or discard both work equally well.",
+    "The dough is firm and tough to work at first; keep kneading until smooth.",
+    "No pasta machine? Roll the dough out thinly by hand and cut it with a knife."
+  ],
+  "creator": "Jocelyn Boggs",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/Cu2jd0Dt2iP/",
+  "source_url_normalized": "https://instagram.com/reel/Cu2jd0Dt2iP",
+  "submitted_url": "https://www.instagram.com/reel/Cu2jd0Dt2iP/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:39:20+00:00",
+  "cover": "media/0023-homemade-sourdough-fettuccine.jpg",
+  "qr": "media/0023-homemade-sourdough-fettuccine-qr.svg"
+}

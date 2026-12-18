@@ -1,0 +1,57 @@
+{
+  "id": "0026-creamy-mushroom-risotto",
+  "seq": 26,
+  "title": "Creamy Mushroom Risotto",
+  "description": "A silky, restaurant-style risotto made with arborio rice, sautéed baby bella and white mushrooms, white wine and plenty of Parmesan. A blended mushroom paste deepens the earthy flavor in every bite.",
+  "category": "Vegetarian Mains",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~8 oz baby bella mushrooms, sliced",
+        "~8 oz white mushrooms, sliced",
+        "~2 tbsp olive oil",
+        "~2 tbsp fresh parsley, chopped, divided",
+        "~1 shallot, diced",
+        "~3 cloves garlic, minced",
+        "~1 1/2 cups arborio rice",
+        "~1/2 cup dry white wine",
+        "~5-6 cups chicken stock, kept warm",
+        "~3/4 cup Parmesan cheese, freshly grated, plus more for serving",
+        "~2 tbsp butter",
+        "~2 tbsp fresh chives, chopped",
+        "Salt and pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Dice the shallot, mince the garlic, chop the chives, and slice the baby bella and white mushrooms.",
+    "Heat ~1 tbsp oil in a large skillet over medium-high heat and cook the mushrooms with some of the parsley until they release their liquid and it mostly cooks off, 8-10 minutes.",
+    "Remove the mushrooms, leaving a bit of their liquid. Blend a small portion of the mushrooms with their juices into a paste and set aside.",
+    "Add the remaining oil to the pan over medium heat and cook the shallot and garlic until translucent, 2-3 minutes.",
+    "Add the arborio rice and toast lightly, stirring, for 1-2 minutes.",
+    "Pour in the white wine and stir to deglaze until mostly absorbed.",
+    "Add the warm chicken stock one ladle at a time, stirring constantly and waiting until each addition is mostly absorbed, for about 30 minutes, until the rice is creamy and tender.",
+    "Stir in the mushroom paste partway through cooking to boost the flavor.",
+    "Remove from heat and stir in the grated Parmesan and butter; season with salt and pepper.",
+    "Fold in the remaining sautéed mushrooms and parsley.",
+    "Serve topped with extra Parmesan and chopped chives."
+  ],
+  "tips": [
+    "Arborio rice's high starch content is what makes risotto creamy, so add stock gradually and keep stirring.",
+    "The rice will thicken as it cooks; it's done when tender with a slight bite and a loose, creamy texture.",
+    "Blending some sautéed mushrooms with their juices into a paste adds deep mushroom flavor throughout the risotto."
+  ],
+  "creator": "eatsbymike",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7156740762338692394/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7156740762338692394",
+  "submitted_url": "https://www.tiktokv.com/share/video/7156740762338692394/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:40:09+00:00",
+  "cover": "media/0026-creamy-mushroom-risotto.jpg",
+  "qr": "media/0026-creamy-mushroom-risotto-qr.svg"
+}

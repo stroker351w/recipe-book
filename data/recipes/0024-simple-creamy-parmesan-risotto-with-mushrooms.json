@@ -1,0 +1,58 @@
+{
+  "id": "0024-simple-creamy-parmesan-risotto-with-mushrooms",
+  "seq": 24,
+  "title": "Simple Creamy Parmesan Risotto with Mushrooms",
+  "description": "A classic Italian risotto, slowly stirred with broth until silky, then finished with butter and Parmigiano. Top it with sautéed mushrooms and chives for an easy dinner that feels restaurant-worthy.",
+  "category": "Vegetarian Mains",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Risotto",
+      "items": [
+        "~1 tbsp olive oil",
+        "~1 tbsp butter",
+        "~1 small onion, finely diced",
+        "~2 cloves garlic, minced",
+        "~1/2 cup dry white wine",
+        "~1 1/2 cups Arborio rice",
+        "~1/2 tsp salt",
+        "~5 to 6 cups broth (chicken or vegetable), kept warm"
+      ]
+    },
+    {
+      "section": "To Finish",
+      "items": [
+        "~2 tbsp butter",
+        "~1/2 cup grated Parmigiano-Reggiano",
+        "~8 oz mushrooms, sliced and sautéed (optional)",
+        "~2 tbsp chives, chopped (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the olive oil and butter in a large pan over medium heat.",
+    "Add the onion and garlic and sauté until soft and translucent, about 3-4 minutes.",
+    "Pour in the white wine and let it cook off completely.",
+    "Add the Arborio rice and salt and toast, stirring, for 2-3 minutes.",
+    "Add a ladle of warm broth and stir until the rice absorbs it.",
+    "Keep adding broth one ladle at a time, stirring until absorbed, for about 18-20 minutes, until the rice is al dente.",
+    "Take the pan off the heat and stir in the butter and Parmigiano until creamy.",
+    "Top with sautéed mushrooms and chives, if using, and serve right away."
+  ],
+  "tips": [
+    "Add the broth gradually, one ladle at a time, waiting until it's absorbed before adding more. This is what makes the risotto creamy.",
+    "Pull the risotto off the heat as soon as the rice is al dente, then stir in the butter and cheese.",
+    "Sautéed mushrooms and chopped chives are an optional but delicious topping."
+  ],
+  "creator": "Snejana Andreeva (themodernnonna)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/C5drKGug6L7/",
+  "source_url_normalized": "https://instagram.com/reel/C5drKGug6L7",
+  "submitted_url": "https://www.instagram.com/reel/C5drKGug6L7/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:39:36+00:00",
+  "cover": "media/0024-simple-creamy-parmesan-risotto-with-mushrooms.jpg",
+  "qr": "media/0024-simple-creamy-parmesan-risotto-with-mushrooms-qr.svg"
+}

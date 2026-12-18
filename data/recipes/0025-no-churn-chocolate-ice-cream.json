@@ -1,0 +1,46 @@
+{
+  "id": "0025-no-churn-chocolate-ice-cream",
+  "seq": 25,
+  "title": "No-Churn Chocolate Ice Cream",
+  "description": "Rich, creamy chocolate ice cream made with just a stand mixer and a loaf pan. No ice cream maker needed, and it's scoopable straight from the freezer.",
+  "category": "Desserts",
+  "servings": "6",
+  "prep_time": "10 min",
+  "cook_time": "6 hr (freezing)",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~2 cups heavy whipping cream, cold",
+        "~1 (14 oz) can sweetened condensed milk",
+        "~1/2 cup unsweetened cocoa powder",
+        "~1 tsp vanilla extract",
+        "~1 pinch salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Pour the cold heavy cream into the bowl of a stand mixer fitted with the whisk attachment.",
+    "Whip on medium-high speed until stiff peaks form, about 3 to 4 minutes.",
+    "Add the cocoa powder, vanilla and salt to the whipped cream.",
+    "Pour in the sweetened condensed milk.",
+    "Mix on low speed just until evenly combined and smooth, scraping the bowl as needed.",
+    "Pour the mixture into a loaf pan and smooth the top with a spatula.",
+    "Cover and freeze until firm, at least 6 hours or overnight.",
+    "Let sit at room temperature for a few minutes, then scoop into bowls and serve."
+  ],
+  "tips": [
+    "Use very cold cream and a chilled bowl so the cream whips up quickly and holds its volume.",
+    "Mix gently after adding the condensed milk to keep the air in the whipped cream for a lighter texture.",
+    "The creator's full recipe is pinned in the post's comments if you want her exact measurements."
+  ],
+  "creator": "Anabelle Vangiller",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFD1zn7yIWu/",
+  "source_url_normalized": "https://instagram.com/reel/DFD1zn7yIWu",
+  "submitted_url": "https://www.instagram.com/reel/DFD1zn7yIWu/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:39:50+00:00",
+  "cover": "media/0025-no-churn-chocolate-ice-cream.jpg",
+  "qr": "media/0025-no-churn-chocolate-ice-cream-qr.svg"
+}
