@@ -1,0 +1,57 @@
+{
+  "id": "0042-cheesy-beef-lasagna-rolls",
+  "seq": 42,
+  "title": "Cheesy Beef Lasagna Rolls",
+  "description": "Low-carb tortillas rolled around a savory beef and passata filling, then topped with sauce and mozzarella and air-fried until bubbly and golden. They taste like lasagna, take about 15 minutes, and are high in protein.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "5",
+  "prep_time": "5 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "~1 lb extra-lean ground beef",
+        "~1/2 cup tomato passata",
+        "~1/4 cup light cream cheese or ricotta",
+        "~1 tsp Italian seasoning",
+        "~1/2 tsp garlic powder",
+        "Salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "5 low-carb tortillas",
+        "~1/2 cup tomato passata",
+        "~1 cup shredded light mozzarella cheese",
+        "~1 tbsp fresh parsley, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Add the ground beef to a nonstick skillet over medium-high heat and break it up.",
+    "Stir in the passata, cream cheese, Italian seasoning, garlic powder, salt and pepper.",
+    "Cook, stirring, for 5 to 7 minutes, until the beef is browned and cooked through.",
+    "Spoon the beef mixture down the center of each tortilla and roll it up tightly.",
+    "Place the rolls seam-side down on a parchment-lined air fryer basket.",
+    "Spread passata over the top of each roll.",
+    "Sprinkle shredded mozzarella evenly over the rolls.",
+    "Air fry at 375°F for about 5 to 7 minutes, until the cheese is melted, bubbly and golden.",
+    "Garnish with chopped parsley and serve warm."
+  ],
+  "tips": [
+    "The creator says the full recipe is on page 110 of her cookbook \"Fit Flavours.\" Amounts here are estimates based on the video.",
+    "Use extra-lean beef and light mozzarella to keep the rolls high in protein and lower in fat.",
+    "No air fryer? Bake at 400°F for about 10 minutes, until the cheese is golden."
+  ],
+  "creator": "Anastasia D’Amario (@fitfoodiestasia)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFTDqxrxIGm/",
+  "source_url_normalized": "https://instagram.com/reel/DFTDqxrxIGm",
+  "submitted_url": "https://www.instagram.com/reel/DFTDqxrxIGm/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:45:38+00:00",
+  "cover": "media/0042-cheesy-beef-lasagna-rolls.jpg",
+  "qr": "media/0042-cheesy-beef-lasagna-rolls-qr.svg"
+}

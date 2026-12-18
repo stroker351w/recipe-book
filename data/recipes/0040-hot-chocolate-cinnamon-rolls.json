@@ -1,0 +1,76 @@
+{
+  "id": "0040-hot-chocolate-cinnamon-rolls",
+  "seq": 40,
+  "title": "Hot Chocolate Cinnamon Rolls",
+  "description": "Soft cocoa dough swirled with a buttery chocolate-cinnamon filling, melty chocolate chips and gooey marshmallows, then slathered in thick chocolate frosting. They taste like a mug of hot cocoa in cinnamon roll form, and they're made without eggs or dairy.",
+  "category": "Breads & Baking",
+  "servings": "9",
+  "prep_time": "30 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Dough",
+      "items": [
+        "~1 cup plant-based milk, warmed",
+        "~1/4 cup dairy-free butter, melted",
+        "~1/4 cup granulated sugar",
+        "~2 1/4 tsp (1 packet) active dry yeast",
+        "~3 cups all-purpose flour, plus more for dusting",
+        "~1/3 cup unsweetened cocoa powder",
+        "~1/2 tsp salt"
+      ]
+    },
+    {
+      "section": "Filling",
+      "items": [
+        "~1/2 cup dairy-free butter, softened",
+        "~1/2 cup light brown sugar",
+        "~3 tbsp unsweetened cocoa powder",
+        "~1 tbsp ground cinnamon",
+        "~1/2 cup dairy-free chocolate chips",
+        "~1/2 cup vegan mini marshmallows"
+      ]
+    },
+    {
+      "section": "Chocolate Frosting",
+      "items": [
+        "~1/2 cup dairy-free butter, softened",
+        "~1 1/2 cups powdered sugar",
+        "~1/3 cup unsweetened cocoa powder",
+        "~2-3 tbsp plant-based milk",
+        "~1 tsp vanilla extract"
+      ]
+    }
+  ],
+  "steps": [
+    "Warm the milk with the melted butter and sugar until lukewarm, about 105-110°F.",
+    "Stir in the yeast and let it sit for 5-10 minutes until foamy.",
+    "In a large bowl, whisk together the flour, cocoa powder and salt.",
+    "Pour the yeast mixture into the cocoa-flour mixture and mix until a soft dough forms.",
+    "Knead for 5-8 minutes until smooth and elastic.",
+    "Cover and let the dough rise in a warm place for about 1 hour, until doubled.",
+    "For the filling, mix the softened butter, brown sugar, cocoa powder and cinnamon into a spreadable paste.",
+    "Gently knead the risen dough on a floured surface, then roll it into a rectangle about 1/4 inch thick.",
+    "Spread the chocolate cinnamon butter evenly over the dough.",
+    "Scatter the chocolate chips and marshmallows on top.",
+    "Roll the dough up tightly from the long side and cut it into 9 even rolls.",
+    "Place the rolls in a parchment-lined 9x9-inch pan, cover and let rise for 30-45 minutes until puffy.",
+    "Preheat the oven to 350°F.",
+    "Bake for 22-25 minutes until well risen.",
+    "While the rolls bake, beat the butter, powdered sugar, cocoa powder, vanilla and enough milk to make a thick, spreadable frosting.",
+    "Spread the frosting generously over the hot rolls so it melts into each swirl, then serve warm."
+  ],
+  "tips": [
+    "Frost the rolls while they're still hot so the chocolate seeps into every layer for the gooiest result.",
+    "To keep the recipe egg- and dairy-free, use plant-based milk and butter, dairy-free chocolate chips and vegan (gelatin-free) marshmallows."
+  ],
+  "creator": "Rosie Brown (@recipebyrosie)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DC1iqkioC7e/",
+  "source_url_normalized": "https://instagram.com/reel/DC1iqkioC7e",
+  "submitted_url": "https://www.instagram.com/reel/DC1iqkioC7e/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:44:57+00:00",
+  "cover": "media/0040-hot-chocolate-cinnamon-rolls.jpg",
+  "qr": "media/0040-hot-chocolate-cinnamon-rolls-qr.svg"
+}

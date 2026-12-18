@@ -1,0 +1,57 @@
+{
+  "id": "0046-air-fryer-pepperoni-pizza-egg-rolls-with-garlic-bu",
+  "seq": 46,
+  "title": "Air Fryer Pepperoni Pizza Egg Rolls with Garlic Butter",
+  "description": "Crispy egg roll wrappers stuffed with pepperoni, string cheese, bell pepper and jalapeño, then brushed with garlic butter and dunked in marinara. A fun, crowd-pleasing game day snack that's ready in minutes.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "6 min",
+  "ingredients": [
+    {
+      "section": "Egg Rolls",
+      "items": [
+        "8 egg roll wrappers",
+        "~32 slices pepperoni",
+        "~1 red bell pepper, cut into thin strips",
+        "~1 jalapeño, thinly sliced into rings",
+        "4 sticks string cheese, halved lengthwise",
+        "1 egg, beaten (for egg wash)",
+        "~1 cup marinara sauce, for dipping"
+      ]
+    },
+    {
+      "section": "Garlic Butter Sauce",
+      "items": [
+        "2-4 tbsp butter, melted",
+        "2 cloves garlic, minced",
+        "~1 tbsp fresh parsley, minced",
+        "1 pinch salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Lay an egg roll wrapper on a cutting board in a diamond shape.",
+    "Layer about 4 slices of pepperoni near the bottom corner, then top with a few bell pepper strips, a piece of string cheese and a few jalapeño rings.",
+    "Fold the bottom corner up over the filling and roll tightly, folding in both sides as you go.",
+    "Brush the top corner with egg wash and roll to seal. Repeat with the remaining wrappers.",
+    "Arrange the egg rolls in a single layer in the air fryer basket.",
+    "Air fry at 400°F for 4-6 minutes, until golden and crispy.",
+    "Meanwhile, stir the melted butter with the garlic, parsley and salt.",
+    "Brush the hot egg rolls with the garlic butter sauce and serve with marinara for dipping."
+  ],
+  "tips": [
+    "Roll tightly and seal the ends well so the cheese doesn't leak out while air frying.",
+    "Use more or less jalapeño depending on how much heat you like.",
+    "Cook in batches if needed so the egg rolls aren't crowded and crisp evenly."
+  ],
+  "creator": "Trang Nguyen | NYC Food Content Creator (@trangskitchentable)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DFmKdvZRSfR/",
+  "source_url_normalized": "https://instagram.com/reel/DFmKdvZRSfR",
+  "submitted_url": "https://www.instagram.com/reel/DFmKdvZRSfR/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:46:46+00:00",
+  "cover": "media/0046-air-fryer-pepperoni-pizza-egg-rolls-with-garlic-bu.jpg",
+  "qr": "media/0046-air-fryer-pepperoni-pizza-egg-rolls-with-garlic-bu-qr.svg"
+}

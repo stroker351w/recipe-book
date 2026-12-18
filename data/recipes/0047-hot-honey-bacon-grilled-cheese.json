@@ -1,0 +1,54 @@
+{
+  "id": "0047-hot-honey-bacon-grilled-cheese",
+  "seq": 47,
+  "title": "Hot Honey Bacon Grilled Cheese",
+  "description": "Crispy garlic-butter sourdough filled with melty mozzarella and crumbled bacon, finished with a sweet-spicy drizzle of hot honey. A quick, indulgent lunch or dinner with an irresistible cheese pull.",
+  "category": "Appetizers & Snacks",
+  "servings": "1",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Garlic Butter",
+      "items": [
+        "~2 tbsp butter, softened",
+        "~1 clove garlic, minced",
+        "~1 tsp fresh parsley, finely chopped"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "2 slices sourdough bread",
+        "~3 slices fresh mozzarella (about 2 oz)",
+        "~3 slices bacon, cooked crisp and crumbled",
+        "~1 tbsp hot honey"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the bacon until crisp, then drain and crumble.",
+    "Mix the softened butter with the garlic and parsley.",
+    "Spread garlic butter on one side of each bread slice.",
+    "Toast one slice butter-side down in a skillet over medium heat until golden, about 2 minutes, then transfer it toasted-side down to a plate.",
+    "Layer the mozzarella slices over the untoasted side of the bread.",
+    "Top the cheese with crumbled bacon and drizzle with hot honey.",
+    "Place the second slice on top, garlic-butter side facing out.",
+    "Return the sandwich to the skillet over medium-low heat and cook, pressing gently with a spatula, until the bottom is golden, about 3 minutes.",
+    "Flip and cook the other side until golden and the cheese is fully melted, about 3 minutes more.",
+    "Slice and serve hot."
+  ],
+  "tips": [
+    "Medium-low heat lets the mozzarella melt fully before the bread over-browns.",
+    "Pre-toasting the inside of one slice keeps the sandwich crisp under the cheese and honey."
+  ],
+  "creator": "Sheila Williams (@shewillevolve)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/C--wlMBP4Fq/",
+  "source_url_normalized": "https://instagram.com/reel/C--wlMBP4Fq",
+  "submitted_url": "https://www.instagram.com/reel/C--wlMBP4Fq/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:47:01+00:00",
+  "cover": "media/0047-hot-honey-bacon-grilled-cheese.jpg",
+  "qr": "media/0047-hot-honey-bacon-grilled-cheese-qr.svg"
+}

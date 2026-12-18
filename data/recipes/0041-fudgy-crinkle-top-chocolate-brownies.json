@@ -1,0 +1,53 @@
+{
+  "id": "0041-fudgy-crinkle-top-chocolate-brownies",
+  "seq": 41,
+  "title": "Fudgy Crinkle-Top Chocolate Brownies",
+  "description": "Rich, dense brownies made with real melted chocolate and a well-whipped egg and sugar base for that glossy, crackly top. They're simple to make, and the corner pieces are the best part.",
+  "category": "Desserts",
+  "servings": "16",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1/2 cup (110g) butter",
+        "190g (~6.7 oz) chocolate (50% cocoa), chopped",
+        "1/4 cup + 3 tbsp (84g) cane sugar",
+        "1/4 cup + 3 tbsp (84g) brown sugar",
+        "3 large eggs",
+        "1/4 tsp salt",
+        "1 1/2 tsp vanilla extract",
+        "1/4 cup (20g) cocoa powder, sifted",
+        "1/2 cup (60g) all-purpose flour, sifted"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line a ~8x8-inch or similar baking dish with parchment paper.",
+    "Melt the butter and chocolate together in a saucepan over low heat, stirring until silky smooth.",
+    "Set the chocolate mixture aside to cool slightly while you make the rest of the batter.",
+    "Crack the eggs into a large bowl and add the cane sugar and brown sugar.",
+    "Beat with a hand mixer on medium-high speed until pale, fluffy and roughly doubled in volume.",
+    "Beat in the vanilla and salt.",
+    "Pour the melted chocolate in gently and fold it in.",
+    "Sift in the flour and cocoa powder and fold until just combined.",
+    "Spread the batter into the prepared pan.",
+    "Bake for 25-30 minutes, until a toothpick comes out with wet crumbs.",
+    "Let cool, then lift out and cut into squares."
+  ],
+  "tips": [
+    "Beating the eggs and sugars until pale and doubled in size is what creates the shiny crackly top.",
+    "Use chocolate around 50% cocoa for deep chocolate flavor that is still a little sweet.",
+    "Pull the brownies when a toothpick shows moist crumbs, not clean, to keep them fudgy."
+  ],
+  "creator": "dailyemma",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7456252048594586885/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7456252048594586885",
+  "submitted_url": "https://www.tiktokv.com/share/video/7456252048594586885/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:45:22+00:00",
+  "cover": "media/0041-fudgy-crinkle-top-chocolate-brownies.jpg",
+  "qr": "media/0041-fudgy-crinkle-top-chocolate-brownies-qr.svg"
+}

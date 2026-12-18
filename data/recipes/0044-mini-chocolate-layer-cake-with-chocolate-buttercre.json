@@ -1,0 +1,77 @@
+{
+  "id": "0044-mini-chocolate-layer-cake-with-chocolate-buttercre",
+  "seq": 44,
+  "title": "Mini Chocolate Layer Cake with Chocolate Buttercream and Ganache",
+  "description": "A small, deeply chocolatey two-layer cake filled and frosted with silky chocolate buttercream, finished with a glossy ganache drip, fresh raspberries and mint. Perfect for Valentine's Day or any small celebration.",
+  "category": "Desserts",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Cake",
+      "items": [
+        "~1 cup all-purpose flour",
+        "~1 cup granulated sugar",
+        "~1/3 cup unsweetened cocoa powder",
+        "~3/4 tsp baking soda",
+        "~1/2 tsp baking powder",
+        "~1/2 tsp salt",
+        "~1 large egg",
+        "~1/2 cup buttermilk",
+        "~1/4 cup vegetable oil",
+        "~1 tsp vanilla extract",
+        "~1/2 cup hot coffee or hot water"
+      ]
+    },
+    {
+      "section": "Chocolate Buttercream",
+      "items": [
+        "~1/2 cup unsalted butter, softened",
+        "~1 1/2 cups powdered sugar",
+        "~1/3 cup unsweetened cocoa powder",
+        "~2 oz semisweet chocolate, melted and cooled",
+        "~2 tbsp heavy cream",
+        "~1 tsp vanilla extract",
+        "~1 pinch salt"
+      ]
+    },
+    {
+      "section": "Ganache and Garnish",
+      "items": [
+        "~2 oz semisweet chocolate, chopped",
+        "~1/4 cup heavy cream",
+        "~1/2 cup fresh raspberries",
+        "~4 sprigs fresh mint",
+        "~1 tbsp chocolate shavings"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and grease and line two 6-inch round cake pans.",
+    "Whisk the flour, sugar, cocoa powder, baking soda, baking powder and salt in a large bowl.",
+    "Add the egg, buttermilk, oil and vanilla and whisk until combined.",
+    "Whisk in the hot coffee until the batter is smooth and glossy.",
+    "Divide the batter between the pans and bake 25 to 30 minutes, until a toothpick comes out clean.",
+    "Cool the cakes completely, then level the tops if needed.",
+    "Beat the butter until creamy, then beat in the powdered sugar, cocoa, melted chocolate, cream, vanilla and salt until fluffy.",
+    "Place one cake layer on a plate, spread a thick layer of buttercream on top, and set the second layer over it.",
+    "Frost the top and sides of the cake with buttercream, smoothing with an offset spatula, and chill 15 minutes.",
+    "Heat the cream until steaming, pour over the chopped chocolate, rest 2 minutes, then stir until smooth.",
+    "Spoon the slightly cooled ganache over the top of the cake, letting it drip down the sides.",
+    "Pipe buttercream rosettes around the top and decorate with raspberries, mint and chocolate shavings."
+  ],
+  "tips": [
+    "Let the ganache cool until slightly thickened before pouring so the drips hold their shape.",
+    "Chill the frosted cake before adding the ganache for cleaner drips."
+  ],
+  "creator": "bluebowlrecipes",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7466962329813388587/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7466962329813388587",
+  "submitted_url": "https://www.tiktokv.com/share/video/7466962329813388587/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:46:08+00:00",
+  "cover": "media/0044-mini-chocolate-layer-cake-with-chocolate-buttercre.jpg",
+  "qr": "media/0044-mini-chocolate-layer-cake-with-chocolate-buttercre-qr.svg"
+}
