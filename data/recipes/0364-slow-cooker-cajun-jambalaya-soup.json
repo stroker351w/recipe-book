@@ -1,0 +1,56 @@
+{
+  "id": "0364-slow-cooker-cajun-jambalaya-soup",
+  "seq": 364,
+  "title": "Slow Cooker Cajun Jambalaya Soup",
+  "description": "A hearty, smoky Cajun soup loaded with tender chicken, andouille sausage, shrimp, peppers and rice, all simmered low and slow in a rich, velvety tomato broth. It is comfort in a bowl with a gentle kick.",
+  "category": "Soups & Stews",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "6 hr 30 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 lb boneless, skinless chicken breasts, diced",
+        "12 oz smoked turkey or chicken andouille sausage, sliced",
+        "1/2 lb raw medium shrimp, peeled and deveined",
+        "~1 medium yellow onion, diced",
+        "~1 green bell pepper, diced",
+        "~2 stalks celery, diced",
+        "~3 cloves garlic, minced",
+        "~1 (14.5 oz) can diced tomatoes",
+        "~6 cups low-sodium chicken broth",
+        "~2 tbsp Cajun seasoning",
+        "~1 tsp smoked paprika",
+        "~1/2 tsp dried thyme",
+        "~2 bay leaves",
+        "~3/4 cup long-grain white rice, uncooked",
+        "Salt and black pepper, to taste",
+        "~2 tbsp fresh parsley, chopped, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Add the chicken, sausage, onion, bell pepper, celery and garlic to a slow cooker.",
+    "Stir in the diced tomatoes, chicken broth, Cajun seasoning, smoked paprika, thyme and bay leaves.",
+    "Cover and cook on LOW for 6 hours or HIGH for 3 hours, until the chicken is very tender.",
+    "Shred the chicken lightly with two forks right in the pot, if desired.",
+    "Stir in the rice, cover and cook on HIGH for about 20 minutes, until the rice is nearly tender.",
+    "Add the shrimp, cover and cook on HIGH for 10 to 15 minutes, until the shrimp are pink and opaque.",
+    "Remove the bay leaves, season with salt and pepper to taste, and garnish with parsley before serving."
+  ],
+  "tips": [
+    "Add the shrimp at the very end so it stays tender and does not turn rubbery.",
+    "Cajun seasoning blends vary in salt, so taste before adding extra salt.",
+    "The rice keeps absorbing liquid as it sits; add a splash of broth when reheating leftovers."
+  ],
+  "creator": "Crockpot Cherry Crumble",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=906910619082377&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1FFHsugXUe",
+  "submitted_url": "https://www.facebook.com/share/r/1FFHsugXUe/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:14:12+00:00",
+  "cover": "media/0364-slow-cooker-cajun-jambalaya-soup.jpg",
+  "qr": "media/0364-slow-cooker-cajun-jambalaya-soup-qr.svg"
+}

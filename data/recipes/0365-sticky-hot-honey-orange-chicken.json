@@ -1,0 +1,71 @@
+{
+  "id": "0365-sticky-hot-honey-orange-chicken",
+  "seq": 365,
+  "title": "Sticky Hot Honey Orange Chicken",
+  "description": "Crispy air-fried chicken thigh bites tossed in a sticky, spicy glaze of honey, fresh orange, garlic, ginger and chili. Piled over sticky rice with green onion and sesame seeds, it's a takeout-style favorite you can easily make at home.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Hot Honey Sauce",
+      "items": [
+        "2 red chili peppers, thinly sliced",
+        "~1 (2-inch) piece ginger, minced",
+        "~2 tbsp butter",
+        "10 cloves garlic, sliced",
+        "1 cup honey",
+        "1 orange, juiced",
+        "1 tbsp rice vinegar",
+        "1 tbsp soy sauce",
+        "~4 green onions, sliced"
+      ]
+    },
+    {
+      "section": "Chicken",
+      "items": [
+        "~2 lb boneless skinless chicken thighs, cut into small cubes",
+        "~1 tsp salt",
+        "~1/2 cup cornstarch",
+        "~2 tbsp neutral oil or cooking spray"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~2 green onions, sliced",
+        "~1 tbsp sesame seeds",
+        "~4 cups cooked sticky rice"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter in a pan over low-medium heat.",
+    "Add the chili peppers and ginger and cook for about 2 minutes until fragrant.",
+    "Add the sliced garlic and stir briefly.",
+    "Add the honey, orange juice, rice vinegar and soy sauce.",
+    "Stir in the sliced green onion.",
+    "Simmer on low heat for about 10 minutes until the sauce thickens.",
+    "Meanwhile, season the chicken cubes with salt and toss to coat completely in cornstarch.",
+    "Coat the chicken with oil and arrange in an air fryer basket or on a baking sheet.",
+    "Air fry or bake at 425°F for about 15 minutes until crispy and cooked through.",
+    "Add the crispy chicken to the sauce and toss to coat.",
+    "Add more green onion and sesame seeds and toss again.",
+    "Serve the chicken over sticky rice."
+  ],
+  "tips": [
+    "You can cook the chicken in either the oven or the air fryer at 425°F.",
+    "The sauce is ready when it has thickened to a sticky glaze after about 10 minutes on low heat.",
+    "Toss the chicken in the sauce right before serving so it stays crispy."
+  ],
+  "creator": "Arya Hamedani (@aryahungry_)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/Daif7dYhQLL/",
+  "source_url_normalized": "https://instagram.com/reel/Daif7dYhQLL",
+  "submitted_url": "https://www.instagram.com/reel/Daif7dYhQLL/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:14:38+00:00",
+  "cover": "media/0365-sticky-hot-honey-orange-chicken.jpg",
+  "qr": "media/0365-sticky-hot-honey-orange-chicken-qr.svg"
+}

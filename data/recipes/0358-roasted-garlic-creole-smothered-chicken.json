@@ -1,0 +1,73 @@
+{
+  "id": "0358-roasted-garlic-creole-smothered-chicken",
+  "seq": 358,
+  "title": "Roasted Garlic Creole Smothered Chicken",
+  "description": "Juicy chicken thighs marinated in Jamaican green seasoning and Creole spices, grilled until charred, then simmered in a rich, creamy roux-based gravy with sweet peppers and roasted garlic. Pure comfort food over mashed potatoes.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Chicken & Marinade",
+      "items": [
+        "~2 lb boneless, skinless chicken thighs (about 6)",
+        "~2 tbsp Walkerswood Jamaican green seasoning",
+        "~1 tbsp olive oil",
+        "~2 tsp Creole seasoning",
+        "~1 tsp smoked paprika",
+        "~1 tsp garlic powder",
+        "~1 tsp onion powder",
+        "~1 tsp dried thyme",
+        "~1/2 tsp red pepper flakes",
+        "~1/2 tsp salt",
+        "~1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Gravy",
+      "items": [
+        "~2 tbsp butter",
+        "~1 head garlic, cloves peeled and roughly chopped",
+        "~1 small onion, diced",
+        "~3 green onions, sliced",
+        "~1/2 red bell pepper, sliced into strips",
+        "~1/2 yellow bell pepper, sliced into strips",
+        "~1/2 green bell pepper, sliced into strips",
+        "~3 tbsp all-purpose flour",
+        "~2 cups chicken broth",
+        "~1/2 cup heavy cream",
+        "~1 tsp Creole seasoning",
+        "salt and pepper, to taste",
+        "~2 tbsp fresh parsley, chopped, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Place the chicken thighs in a bowl and add the green seasoning, olive oil, Creole seasoning, paprika, garlic powder, onion powder, thyme, red pepper flakes, salt and pepper.",
+    "Massage the seasonings into the chicken and marinate for at least 30 minutes, or overnight in the fridge.",
+    "Heat a grill pan over medium-high heat and grill the chicken for about 4 to 5 minutes per side until well charred.",
+    "Set the grilled chicken aside.",
+    "In a large skillet over medium heat, melt the butter and cook the garlic and onion for 4 to 5 minutes until soft and golden.",
+    "Add the green onions and bell pepper strips and cook for 2 to 3 minutes.",
+    "Sprinkle in the flour and stir for 1 to 2 minutes to make a roux.",
+    "Gradually whisk in the chicken broth until smooth, then stir in the cream and Creole seasoning.",
+    "Return the chicken to the pan, cover, and simmer on low for 20 to 25 minutes until the chicken is tender and the gravy has thickened.",
+    "Season with salt and pepper, garnish with parsley, and spoon the gravy over the chicken.",
+    "Serve with mashed potatoes and steamed broccolini."
+  ],
+  "tips": [
+    "Marinate the chicken overnight for the deepest flavor.",
+    "Serve over creamy mashed potatoes to soak up the gravy.",
+    "If the gravy gets too thick, loosen it with a splash of broth."
+  ],
+  "creator": "Ksnicenspice",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2238813313371254&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1HamVBrNBK",
+  "submitted_url": "https://www.facebook.com/share/r/1HamVBrNBK/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:11:34+00:00",
+  "cover": "media/0358-roasted-garlic-creole-smothered-chicken.jpg",
+  "qr": "media/0358-roasted-garlic-creole-smothered-chicken-qr.svg"
+}

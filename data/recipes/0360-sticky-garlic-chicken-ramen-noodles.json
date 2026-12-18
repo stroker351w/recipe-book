@@ -1,0 +1,76 @@
+{
+  "id": "0360-sticky-garlic-chicken-ramen-noodles",
+  "seq": 360,
+  "title": "Sticky Garlic Chicken Ramen Noodles",
+  "description": "Juicy seasoned chicken thighs, bell peppers and onion tossed with ramen noodles in a sweet, savory soy-honey garlic sauce. A quick 20-minute weeknight dinner the whole family will love.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chicken and Vegetables",
+      "items": [
+        "1 1/2 lbs boneless, skinless chicken thighs, diced",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "1/2 tsp black pepper",
+        "1 tbsp chili crunch (optional)",
+        "1 tsp sesame oil",
+        "2 tbsp oil, for cooking",
+        "2 bell peppers, sliced",
+        "1 onion, sliced"
+      ]
+    },
+    {
+      "section": "Sticky Garlic Sauce",
+      "items": [
+        "1/2 cup soy sauce (reduced-sodium if preferred)",
+        "2 tbsp minced garlic",
+        "1/4 cup honey",
+        "3 tbsp hoisin sauce",
+        "2 tbsp cornstarch"
+      ]
+    },
+    {
+      "section": "Noodles",
+      "items": [
+        "12 oz spaghetti or 4-5 packs ramen noodles, seasoning packets discarded",
+        "1/2 to 1 cup reserved noodle cooking water"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~2 tbsp sweet and sour sauce, for drizzling",
+        "~1 tsp sesame seeds",
+        "~2 green onions, sliced"
+      ]
+    }
+  ],
+  "steps": [
+    "Toss the diced chicken with the garlic powder, onion powder, black pepper, sesame oil and chili crunch. Set aside.",
+    "Bring a large pot of water to a boil for the noodles.",
+    "Heat the oil in a large skillet over medium-high heat. Add the chicken and sear, stirring occasionally.",
+    "While the chicken cooks, whisk the soy sauce, minced garlic, honey, hoisin and cornstarch until smooth.",
+    "When the chicken is nearly done, add the peppers and onion and cook until they begin to soften and the chicken is cooked through, 4-5 minutes.",
+    "Whisk the sauce again, pour it into the skillet and stir until it bubbles and thickens, 1-2 minutes. Turn off the heat.",
+    "Cook the noodles according to the package directions. Reserve about 1 cup of cooking water, then drain.",
+    "Add about 1/2 cup of the reserved water and the noodles to the skillet. Toss until everything is coated, adding more water a splash at a time if needed.",
+    "Drizzle with sweet and sour sauce, sprinkle with sesame seeds and green onion, and serve warm."
+  ],
+  "tips": [
+    "The sauce thickens quickly, so turn off the heat once it bubbles and loosen it with noodle water as needed.",
+    "For a saucier dish, use fewer noodles, or swap the ramen for spaghetti.",
+    "Skip the chili crunch for a milder, kid-friendly version."
+  ],
+  "creator": "Caitlyn Sullivan (@cookingwithcaitlynskitchen)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DfqXwcuACY2/",
+  "source_url_normalized": "https://instagram.com/reel/DfqXwcuACY2",
+  "submitted_url": "https://www.instagram.com/reel/DfqXwcuACY2/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:12:37+00:00",
+  "cover": "media/0360-sticky-garlic-chicken-ramen-noodles.jpg",
+  "qr": "media/0360-sticky-garlic-chicken-ramen-noodles-qr.svg"
+}
