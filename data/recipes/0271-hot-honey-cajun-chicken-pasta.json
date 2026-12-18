@@ -1,0 +1,63 @@
+{
+  "id": "0271-hot-honey-cajun-chicken-pasta",
+  "seq": 271,
+  "title": "Hot Honey Cajun Chicken Pasta",
+  "description": "A quick, creamy one-pan pasta with Cajun-spiced chicken, sweet red pepper and a sticky kick of hot honey. Ready in about 30 minutes and perfect with garlic bread on the side.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "14 oz (400g) chicken breast, diced",
+        "3 tsp Cajun seasoning",
+        "1 tsp onion granules",
+        "1 tsp paprika",
+        "1 tsp garlic granules",
+        "Salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "Pasta & Sauce",
+      "items": [
+        "5.3 oz (150g) dried pasta, such as mezze rigatoni",
+        "~1 tbsp olive oil",
+        "1 brown onion, diced",
+        "1 red bell pepper, diced",
+        "1 tbsp tomato paste",
+        "2 cloves garlic, minced",
+        "3/4 cup (180ml) chicken stock",
+        "2.8 oz (80g) light cream cheese",
+        "2 tbsp hot honey",
+        "~1 pinch red pepper flakes and dried parsley, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Toss the diced chicken with the Cajun seasoning, onion granules, paprika, garlic granules, salt and pepper.",
+    "Heat the oil in a large skillet over medium heat and fry the onion and red pepper for 5-6 minutes until softened.",
+    "Stir in the tomato paste and cook for 2 minutes more.",
+    "Add the seasoned chicken and fry for 5-6 minutes until browned.",
+    "Add the garlic and cook for 1-2 minutes until fragrant.",
+    "Pour in the chicken stock, stir in the cream cheese and simmer for 10 minutes.",
+    "Meanwhile, boil the pasta in salted water until al dente, then drain.",
+    "Stir in the hot honey and simmer for another 5 minutes until the sauce thickens.",
+    "Add the cooked pasta, toss to coat, and serve topped with red pepper flakes and parsley."
+  ],
+  "tips": [
+    "Season the chicken with all the dry spices before it goes into the pan so the flavor coats every piece.",
+    "The sauce is ready when it has thickened enough to cling to the pasta after the honey simmers.",
+    "Serve with cheesy garlic bread for a full meal."
+  ],
+  "creator": "Chrisinthekitchen",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1320333576314348&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/19DruiYp63",
+  "submitted_url": "https://www.facebook.com/share/r/19DruiYp63/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:30:17+00:00",
+  "cover": "media/0271-hot-honey-cajun-chicken-pasta.jpg",
+  "qr": "media/0271-hot-honey-cajun-chicken-pasta-qr.svg"
+}
