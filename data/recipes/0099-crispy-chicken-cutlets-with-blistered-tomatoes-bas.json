@@ -1,0 +1,72 @@
+{
+  "id": "0099-crispy-chicken-cutlets-with-blistered-tomatoes-bas",
+  "seq": 99,
+  "title": "Crispy Chicken Cutlets with Blistered Tomatoes, Basil and Burrata",
+  "description": "Golden, crunchy panko-crusted chicken cutlets crowned with garlicky blistered cherry tomatoes, fresh basil, creamy burrata and a drizzle of balsamic glaze. It's elegant enough for company and easy enough for a weeknight.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken Cutlets",
+      "items": [
+        "4 chicken breasts, pounded thin",
+        "3 eggs, whisked",
+        "1/2 cup all-purpose flour",
+        "1 1/2 cups Italian-style panko breadcrumbs",
+        "Salt and freshly ground black pepper, to taste",
+        "~1 cup neutral oil (vegetable or canola), for shallow frying"
+      ]
+    },
+    {
+      "section": "Tomato Basil Topping",
+      "items": [
+        "2 cups cherry tomatoes",
+        "2 tbsp extra virgin olive oil",
+        "3 cloves garlic, minced",
+        "1/2 tsp kosher salt",
+        "1/4 cup dry white wine",
+        "1 1/2 cups fresh basil leaves, sliced into thin strips",
+        "1 tsp lemon juice",
+        "1 tsp lemon zest"
+      ]
+    },
+    {
+      "section": "For Serving",
+      "items": [
+        "1 ball burrata, torn into pieces",
+        "2 tbsp balsamic glaze"
+      ]
+    }
+  ],
+  "steps": [
+    "Place each chicken breast between sheets of plastic wrap and pound with a meat mallet to an even thickness.",
+    "Season both sides of the chicken with salt and pepper.",
+    "Set up three bowls: one with flour, one with beaten eggs and one with panko breadcrumbs.",
+    "Dredge each cutlet in flour and shake off the excess, dip in egg, then press firmly into the breadcrumbs to coat.",
+    "Heat the oil in a cast-iron skillet to 325°F.",
+    "Fry the cutlets 2-3 minutes per side until golden and crispy, then drain on paper towels.",
+    "Wipe out excess frying oil, then heat the olive oil in the same skillet over medium heat.",
+    "Add the cherry tomatoes and cook about 5 minutes, until they begin to blister and soften.",
+    "Add the garlic and kosher salt and cook 1 minute, until fragrant but not browned.",
+    "Pour in the white wine, scrape up the browned bits and simmer 1-2 minutes to reduce slightly.",
+    "Transfer the tomatoes to a bowl and stir in the basil, lemon juice and lemon zest.",
+    "Arrange the cutlets on a platter and spoon the tomato basil topping over them.",
+    "Top with torn burrata and drizzle with balsamic glaze before serving."
+  ],
+  "tips": [
+    "To bake instead of fry, place the breaded cutlets on a wire rack over a baking sheet and bake at 400°F for 20-25 minutes until golden and cooked through.",
+    "Fresh mozzarella or ricotta can stand in for burrata.",
+    "Bread the cutlets up to 24 hours ahead and refrigerate. The tomato topping can also be made ahead and reheated."
+  ],
+  "creator": "Miarecipes",
+  "platform": "Web",
+  "source_url": "https://miarecipes.com/italian-basil-chicken-cutlets/",
+  "source_url_normalized": "https://miarecipes.com/italian-basil-chicken-cutlets",
+  "submitted_url": "https://miarecipes.com/italian-basil-chicken-cutlets/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:08:36+00:00",
+  "cover": "media/0099-crispy-chicken-cutlets-with-blistered-tomatoes-bas.jpg",
+  "qr": "media/0099-crispy-chicken-cutlets-with-blistered-tomatoes-bas-qr.svg"
+}

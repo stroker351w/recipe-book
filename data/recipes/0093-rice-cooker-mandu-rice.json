@@ -1,0 +1,50 @@
+{
+  "id": "0093-rice-cooker-mandu-rice",
+  "seq": 93,
+  "title": "Rice Cooker Mandu Rice",
+  "description": "A cozy one-pot meal where frozen bulgogi dumplings steam right on top of soy- and sesame-seasoned rice, then get mashed together into a savory, fried-rice-style bowl. It's so easy a kid can make it.",
+  "category": "Vegetarian Mains",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "2 cups short-grain white rice, uncooked",
+        "Water, to the rice cooker's 2-cup line",
+        "2 tbsp soy sauce",
+        "1 tbsp sesame oil",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "1-2 cloves garlic, minced",
+        "2-3 stalks green onion, sliced, plus extra for garnish",
+        "~10 large frozen bulgogi mandu (Korean dumplings)"
+      ]
+    }
+  ],
+  "steps": [
+    "Rinse the rice in the rice cooker bowl, changing the water until it runs clear.",
+    "Add water to the 2-cup line for white rice.",
+    "Stir in the soy sauce and sesame oil.",
+    "Season with salt and pepper.",
+    "Add the green onions and garlic.",
+    "Arrange the frozen mandu in a single layer on top of the rice.",
+    "Close the lid and cook on the regular white rice setting.",
+    "When finished, break up the mandu with a rice paddle and mix them into the rice.",
+    "Scoop onto plates and garnish with extra sliced green onion."
+  ],
+  "tips": [
+    "Use the frozen mandu straight from the freezer; they steam through while the rice cooks.",
+    "Pack the mixed rice into a bowl and invert it onto a plate for a neat dome presentation."
+  ],
+  "creator": "Easy Peasy Jordan",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/Cu0eaiwpWiW/",
+  "source_url_normalized": "https://instagram.com/reel/Cu0eaiwpWiW",
+  "submitted_url": "https://www.instagram.com/reel/Cu0eaiwpWiW/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:06:10+00:00",
+  "cover": "media/0093-rice-cooker-mandu-rice.jpg",
+  "qr": "media/0093-rice-cooker-mandu-rice-qr.svg"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "0094-vodka-chicken-parm-grilled-cheese",
+  "seq": 94,
+  "title": "Vodka Chicken Parm Grilled Cheese",
+  "description": "Garlic-buttered sourdough toasted golden and stuffed with rotisserie chicken, creamy vodka sauce and melty mozzarella, then finished with Parmesan and parsley. An easy, crowd-pleasing lunch or weeknight dinner with all the comfort of chicken parm.",
+  "category": "Chicken & Poultry",
+  "servings": "1",
+  "prep_time": "5 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Garlic Butter",
+      "items": [
+        "~2 tbsp unsalted butter, softened",
+        "~1 clove garlic, minced (or 1/4 tsp garlic powder)"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "2 slices sourdough bread",
+        "~1/2 cup rotisserie chicken, sliced or shredded",
+        "~1/4 cup vodka sauce, plus more for dipping",
+        "~3 slices fresh mozzarella",
+        "~2 tbsp grated Parmesan cheese",
+        "~1 tbsp fresh parsley, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix the softened butter with the garlic.",
+    "Spread garlic butter on one side of each bread slice.",
+    "Toast the bread buttered-side down in a skillet over medium heat for 2–3 minutes until golden, then remove to a plate.",
+    "On the untoasted side of one slice, layer the rotisserie chicken.",
+    "Spoon vodka sauce over the chicken.",
+    "Top with mozzarella slices and close with the second slice, toasted side out.",
+    "Return the sandwich to the skillet over medium-low heat and cook 2–3 minutes per side, pressing gently, until the cheese is melted.",
+    "Transfer to a cutting board and immediately sprinkle with Parmesan and parsley.",
+    "Slice in half and serve with extra vodka sauce for dipping."
+  ],
+  "tips": [
+    "Store-bought vodka sauce (such as Rao's) keeps this quick and easy.",
+    "Add the Parmesan while the bread is still hot so it sticks and melts slightly.",
+    "Toasting the inner sides first keeps the bread from getting soggy from the sauce."
+  ],
+  "creator": "Sheila Williams (@shewillevolve)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DG_K6UbvEsy/",
+  "source_url_normalized": "https://instagram.com/reel/DG_K6UbvEsy",
+  "submitted_url": "https://www.instagram.com/reel/DG_K6UbvEsy/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:06:25+00:00",
+  "cover": "media/0094-vodka-chicken-parm-grilled-cheese.jpg",
+  "qr": "media/0094-vodka-chicken-parm-grilled-cheese-qr.svg"
+}

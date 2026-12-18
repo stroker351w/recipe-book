@@ -1,0 +1,59 @@
+{
+  "id": "0098-roasted-garlic-butter-spaghetti-with-chili-crisp",
+  "seq": 98,
+  "title": "Roasted Garlic Butter Spaghetti with Chili Crisp",
+  "description": "Whole garlic cloves are slowly confited in olive oil until sweet and golden, then blended into a rich Parmesan-basil butter that coats spaghetti in a silky sauce. A spoonful of chili crisp adds a crunchy, spicy finish.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Roasted Garlic Butter",
+      "items": [
+        "2 bulbs garlic, cloves peeled",
+        "~1 cup extra virgin olive oil, enough to cover the garlic",
+        "1/2 cup unsalted butter, softened",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "4 tbsp grated Parmesan cheese",
+        "1 heaping tbsp ricotta cheese",
+        "~4 leaves fresh basil"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~1 lb spaghetti",
+        "~1/2 cup reserved pasta water",
+        "1 tbsp chili crisp, optional",
+        "~2 tbsp grated Parmesan cheese, for finishing"
+      ]
+    }
+  ],
+  "steps": [
+    "Place the peeled garlic cloves in a small pot and pour in enough olive oil to fully cover the tops of the cloves.",
+    "Cook over low heat for about 20 minutes, until the garlic is soft and golden brown.",
+    "While the garlic cooks, boil the spaghetti in salted water until al dente, reserving some pasta water before draining.",
+    "Spoon the garlic cloves and a little of the oil into a jar or blender cup.",
+    "Add the butter, salt and pepper and blend with an immersion blender until smooth.",
+    "Add the Parmesan, ricotta and basil leaves and blend again until creamy.",
+    "In a large pan over low heat, add the cooked pasta, 4 tablespoons of the garlic butter and a good scoop of pasta water.",
+    "Toss until the butter melts into a glossy sauce that coats the noodles.",
+    "Top with chili crisp and more Parmesan, toss and serve."
+  ],
+  "tips": [
+    "Make sure the garlic is fully submerged in oil so it cooks evenly and gently.",
+    "You'll only use about 4 tablespoons of the garlic butter for one batch of pasta; store the rest in the fridge for later.",
+    "The chili crisp is optional but adds heat and crunch."
+  ],
+  "creator": "Corey B (@iamcoreyb)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DJ98gwmyI8g/",
+  "source_url_normalized": "https://instagram.com/reel/DJ98gwmyI8g",
+  "submitted_url": "https://www.instagram.com/reel/DJ98gwmyI8g/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:08:23+00:00",
+  "cover": "media/0098-roasted-garlic-butter-spaghetti-with-chili-crisp.jpg",
+  "qr": "media/0098-roasted-garlic-butter-spaghetti-with-chili-crisp-qr.svg"
+}

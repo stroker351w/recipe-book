@@ -1,0 +1,72 @@
+{
+  "id": "0101-backyard-discada-mexican-mixed-meat-plow-disc-stew",
+  "seq": 101,
+  "title": "Backyard Discada (Mexican Mixed-Meat Plow Disc Stew)",
+  "description": "A smoky, hearty pile of bacon, chorizo, pork, steak and smoked sausage simmered with peppers, onions, tomatoes, chipotle and Corona until juicy and rich. Cooked outdoors on a plow disc and scooped into warm tortillas, it's made for feeding a crowd.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "10",
+  "prep_time": "30 min",
+  "cook_time": "1 hr 15 min",
+  "ingredients": [
+    {
+      "section": "Meats",
+      "items": [
+        "~1 lb bacon, chopped",
+        "~12 oz Mexican chorizo, casings removed",
+        "~2 lb boneless pork, cut into small cubes",
+        "~2 lb steak (such as sirloin), cut into small cubes",
+        "~1 lb smoked sausage, diced"
+      ]
+    },
+    {
+      "section": "Vegetables and Seasoning",
+      "items": [
+        "~2 red bell peppers, diced",
+        "~1 green bell pepper, diced",
+        "~2 large onions, diced",
+        "~3 chipotle peppers in adobo, with some sauce",
+        "~4 tomatoes, cut into chunks",
+        "~1 tbsp paprika",
+        "~1 tbsp garlic powder",
+        "~1 tbsp onion powder",
+        "~2 tsp salt",
+        "~1 tsp black pepper",
+        "~2 bottles (12 oz each) Corona beer"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~20 flour tortillas, warmed"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat a discada, large wok or wide heavy pan over a high-heat outdoor burner.",
+    "Add the bacon and cook until super crispy and rendered, about 8-10 minutes.",
+    "Add the chorizo and cook, stirring, until well cooked down and crispy, about 5 minutes.",
+    "Add the pork and cook until no longer pink, about 8 minutes.",
+    "Add the steak and cook until browned, about 5 minutes.",
+    "Add the smoked sausage and stir to combine; the meat should be about halfway cooked.",
+    "Push the meat aside to make a well in the center and add the red and green peppers.",
+    "Add the onions to the center and cook until softening, then stir everything together.",
+    "Stir in the chipotle peppers in adobo.",
+    "Add the tomatoes and sprinkle in the paprika, garlic powder, onion powder, salt and pepper; stir well.",
+    "Pour in the Corona, reduce heat to a simmer and cook about 45 minutes, stirring occasionally and adding more beer if it gets dry so it doesn't burn.",
+    "Cook until the meat is tender and the mixture is juicy, then scoop into warm tortillas to serve."
+  ],
+  "tips": [
+    "Get the bacon and chorizo truly crispy before adding the other meats so they aren't soft in the final dish.",
+    "Keep the mixture juicy during the long simmer; add a splash more beer if it starts to stick or burn.",
+    "No plow disc? A large wok or wide cast-iron pan on an outdoor burner works."
+  ],
+  "creator": "Ethan Gibson (eag_create)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DK54nSeNAOj/",
+  "source_url_normalized": "https://instagram.com/reel/DK54nSeNAOj",
+  "submitted_url": "https://www.instagram.com/reel/DK54nSeNAOj/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:10:08+00:00",
+  "cover": "media/0101-backyard-discada-mexican-mixed-meat-plow-disc-stew.jpg",
+  "qr": "media/0101-backyard-discada-mexican-mixed-meat-plow-disc-stew-qr.svg"
+}

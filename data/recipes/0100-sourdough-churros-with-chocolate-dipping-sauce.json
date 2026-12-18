@@ -1,0 +1,78 @@
+{
+  "id": "0100-sourdough-churros-with-chocolate-dipping-sauce",
+  "seq": 100,
+  "title": "Sourdough Churros with Chocolate Dipping Sauce",
+  "description": "Crisp, golden churros with soft, tender centers and a gentle tang from sourdough discard, rolled in cinnamon sugar. They are served warm with a silky milk and dark chocolate sauce for dipping.",
+  "category": "Desserts",
+  "servings": "18-20 churros",
+  "prep_time": "30 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Churro Dough",
+      "items": [
+        "3/4 cup water",
+        "5 tbsp salted butter",
+        "2 tbsp granulated sugar",
+        "1 tsp vanilla extract",
+        "1/2 tsp salt",
+        "1 cup all-purpose flour",
+        "1/2 cup sourdough discard, at room temperature",
+        "2 large eggs, at room temperature",
+        "~6 cups high-heat oil (olive or avocado), for frying"
+      ]
+    },
+    {
+      "section": "Cinnamon Sugar Coating",
+      "items": [
+        "1/2 cup granulated sugar",
+        "1 tbsp ground cinnamon"
+      ]
+    },
+    {
+      "section": "Chocolate Sauce",
+      "items": [
+        "1/2 cup milk chocolate chips or chopped chocolate",
+        "1/2 cup dark chocolate chips or chopped chocolate",
+        "1/2 cup heavy cream",
+        "1/4 cup milk of choice"
+      ]
+    }
+  ],
+  "steps": [
+    "In a medium saucepan over medium-high heat, combine the water, butter, sugar, vanilla and salt, stirring occasionally until the butter melts and the mixture reaches a small rolling boil.",
+    "Reduce the heat to low and add the flour and sourdough discard.",
+    "Stir constantly with a spatula or wooden spoon for 1-2 minutes, until it forms a thick, smooth paste that leaves a slight film on the bottom of the pan.",
+    "Scrape the dough into a large bowl and let it cool for 5-10 minutes so it won't cook the eggs.",
+    "Meanwhile, mix the sugar and cinnamon in a small bowl and set aside.",
+    "Beat in one egg until completely incorporated, scraping down the bowl as needed.",
+    "Beat in the second egg until the dough is smooth, glossy and sticky.",
+    "Transfer the dough to a piping bag fitted with a large star tip.",
+    "Pour about 2 inches of oil into a large, heavy-bottomed pot or Dutch oven and heat over medium-high to 350-370°F.",
+    "Line a wire rack with a thick layer of paper towels.",
+    "Cut small rectangles of parchment paper and pipe a 3-4 inch churro onto each one.",
+    "Carefully lower 5-6 parchment pieces, churro side down, into the hot oil.",
+    "After 30 seconds, pull the parchment away from the churros with metal tongs and discard it.",
+    "Fry for 3-5 minutes total, about 2 minutes per side, until crispy and golden brown.",
+    "Lift the churros out with a slotted spoon and drain briefly on the paper towels.",
+    "While they are still hot, toss the churros in the cinnamon sugar to coat.",
+    "Repeat with the remaining dough.",
+    "For the sauce, combine both chocolates, the heavy cream and the milk in a small saucepan over medium heat.",
+    "Stir continuously until the chocolate is completely melted and the sauce is smooth.",
+    "Serve the churros warm with the chocolate sauce for dipping."
+  ],
+  "tips": [
+    "Piping onto small parchment squares makes it easy to slide the churros into the oil without losing their shape. The paper peels off after about 30 seconds.",
+    "Let the cooked dough cool for 5-10 minutes before adding the eggs so they don't scramble.",
+    "Coat the churros in cinnamon sugar while they are still hot so the sugar sticks."
+  ],
+  "creator": "wellmadebykiley",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7492057617271999786/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7492057617271999786",
+  "submitted_url": "https://www.tiktokv.com/share/video/7492057617271999786/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:09:14+00:00",
+  "cover": "media/0100-sourdough-churros-with-chocolate-dipping-sauce.jpg",
+  "qr": "media/0100-sourdough-churros-with-chocolate-dipping-sauce-qr.svg"
+}
