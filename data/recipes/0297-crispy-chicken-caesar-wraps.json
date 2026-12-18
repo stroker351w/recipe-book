@@ -1,0 +1,95 @@
+{
+  "id": "0297-crispy-chicken-caesar-wraps",
+  "seq": 297,
+  "title": "Crispy Chicken Caesar Wraps",
+  "description": "Golden panko-crusted chicken cutlets tucked into toasted tortillas with romaine tossed in a creamy homemade Caesar dressing and plenty of parmesan. A satisfying handheld lunch or dinner that tastes like your favorite cafe wrap.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "4 chicken breasts, butterflied or pounded thin",
+        "1 cup (120g) all-purpose flour",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "Garlic powder, to taste",
+        "Onion powder, to taste",
+        "Smoked paprika, to taste",
+        "Italian seasoning, to taste",
+        "Chili powder, to taste",
+        "Kinder Bold chicken seasoning blend, to taste",
+        "Oil for frying, ~1/2 inch in the pan"
+      ]
+    },
+    {
+      "section": "Wet Mixture",
+      "items": [
+        "2 eggs",
+        "2-3 tbsp heavy cream",
+        "1-2 tbsp pickle juice"
+      ]
+    },
+    {
+      "section": "Panko Coating",
+      "items": [
+        "1 1/2 cups (90g) panko breadcrumbs",
+        "2-3 tbsp grated parmesan (optional)"
+      ]
+    },
+    {
+      "section": "Caesar Dressing",
+      "items": [
+        "1 cup (240g) mayonnaise",
+        "1/2 cup (50g) finely grated parmesan",
+        "2-3 cloves garlic, minced",
+        "2 tbsp lemon juice",
+        "1 tbsp dijon mustard",
+        "1 tsp worcestershire sauce",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper",
+        "1/4 cup olive oil",
+        "2-4 tbsp water, as needed to thin"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "~1 large head romaine lettuce, chopped",
+        "4 large flour tortillas",
+        "~1/4 cup extra grated parmesan"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the chicken generously with the spices.",
+    "In a shallow bowl, mix the flour with any remaining seasoning.",
+    "In a second bowl, whisk the eggs, heavy cream, and pickle juice.",
+    "In a third bowl, combine the panko and parmesan.",
+    "Coat each piece of chicken in flour, dip in the egg mixture, then press into the panko until fully coated.",
+    "Let the breaded chicken rest for 5-10 minutes so the coating sticks.",
+    "Fry in oil over medium heat until golden and cooked through, about 4-5 minutes per side, then drain and slice.",
+    "For the dressing, whisk together the mayo, parmesan, garlic, lemon juice, dijon, worcestershire, salt, and pepper.",
+    "Slowly whisk in the olive oil, then add water as needed until smooth and pourable.",
+    "Toss the chopped romaine with some of the dressing.",
+    "Warm the tortillas in a dry skillet until lightly charred in spots.",
+    "Layer each tortilla with dressing, dressed romaine, crispy chicken, more dressing, and extra parmesan.",
+    "Wrap tightly, wrap in parchment if desired, and serve."
+  ],
+  "tips": [
+    "Letting the breaded chicken rest 5-10 minutes before frying helps the coating stay on.",
+    "The parmesan in the panko is optional but adds extra flavor and crunch.",
+    "Wrapping the finished wraps in parchment paper keeps them tight and easy to eat."
+  ],
+  "creator": "sugarspiceddreamss",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DbqslCpSBTq/",
+  "source_url_normalized": "https://instagram.com/reel/DbqslCpSBTq",
+  "submitted_url": "https://www.instagram.com/reel/DbqslCpSBTq/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:40:28+00:00",
+  "cover": "media/0297-crispy-chicken-caesar-wraps.jpg",
+  "qr": "media/0297-crispy-chicken-caesar-wraps-qr.svg"
+}

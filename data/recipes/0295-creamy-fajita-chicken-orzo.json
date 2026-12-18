@@ -1,0 +1,68 @@
+{
+  "id": "0295-creamy-fajita-chicken-orzo",
+  "seq": 295,
+  "title": "Creamy Fajita Chicken Orzo",
+  "description": "Smoky, slightly spicy orzo simmered in milk until silky and creamy, tossed with charred peppers and cilantro and topped with grilled fajita-spiced chicken. A cozy one-pan-style weeknight dinner packed with protein.",
+  "category": "Pasta & Noodles",
+  "servings": "3",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Fajita Spice Mix",
+      "items": [
+        "~2 tsp ground cumin",
+        "~1/2 tsp cayenne pepper",
+        "~1 tsp chili powder",
+        "~1 tsp garlic granules",
+        "~1 tsp onion granules",
+        "~2 tsp smoked paprika",
+        "~1 tsp salt"
+      ]
+    },
+    {
+      "section": "Orzo",
+      "items": [
+        "~1 tbsp olive oil",
+        "1 medium onion, thinly sliced",
+        "~1 1/4 cups dry orzo",
+        "~3 cups milk",
+        "~1/4 cup fresh cilantro, chopped, plus more for garnish"
+      ]
+    },
+    {
+      "section": "Chicken & Peppers",
+      "items": [
+        "~2 chicken breasts (about 1 lb), sliced into strips",
+        "~1 tbsp olive oil",
+        "1 red bell pepper, sliced",
+        "1 green bell pepper, sliced"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the olive oil in a large skillet over medium-low heat and fry the onion slowly for about 10 minutes, until soft and golden.",
+    "Meanwhile, mix the cumin, cayenne, chili powder, garlic granules, onion granules, smoked paprika and salt in a small bowl.",
+    "Add about half of the spice mix and the orzo to the onions and toast for about 2 minutes, stirring.",
+    "Pour in the milk and bring to a very low simmer; cook for about 10 minutes, stirring often, until the orzo is tender and creamy. Add a splash more milk if it gets too thick.",
+    "Coat the chicken strips in the olive oil and the remaining fajita seasoning.",
+    "Heat a cast iron grill pan over medium-high heat and cook the chicken for 3–4 minutes per side, until charred and cooked through. Remove and set aside.",
+    "Add the sliced peppers to the same grill pan and cook for 4–5 minutes until softened and lightly charred.",
+    "Stir the cooked peppers and chopped cilantro into the creamy orzo.",
+    "Serve the orzo topped with the fajita chicken and extra cilantro."
+  ],
+  "tips": [
+    "Cook the onions slowly over lower heat for a full 10 minutes to build sweet flavor before adding the orzo.",
+    "Keep the orzo at a very low simmer so the milk doesn't scorch or split; stir regularly.",
+    "Adjust the cayenne to control the heat level—the finished sauce should be just slightly spicy."
+  ],
+  "creator": "thegoodbite",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7059009208632593669/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7059009208632593669",
+  "submitted_url": "https://www.tiktokv.com/share/video/7059009208632593669/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:39:52+00:00",
+  "cover": "media/0295-creamy-fajita-chicken-orzo.jpg",
+  "qr": "media/0295-creamy-fajita-chicken-orzo-qr.svg"
+}
