@@ -1,0 +1,62 @@
+{
+  "id": "0071-creamy-lemon-chicken-orzo-soup-with-artichokes-and",
+  "seq": 71,
+  "title": "Creamy Lemon Chicken Orzo Soup with Artichokes and Dill",
+  "description": "A bright, silky avgolemono-style soup where eggs and lemon juice create a creamy broth without any dairy. Loaded with orzo, chicken, artichokes, spinach and fresh dill, it's comforting yet fresh.",
+  "category": "Soups & Stews",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Soup",
+      "items": [
+        "2 tbsp olive oil",
+        "1 tbsp minced garlic",
+        "3/4 cup yellow onion, diced",
+        "1/4 cup red onion, diced",
+        "1/2 cup carrots, chopped",
+        "4 cups chicken or vegetable broth",
+        "1 cup orzo",
+        "1 cup cooked chicken, shredded",
+        "1 can (~14 oz) artichoke hearts, drained and chopped",
+        "1 handful fresh spinach",
+        "3 tbsp fresh dill, chopped",
+        "salt, to taste",
+        "black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Lemon-Egg Mixture",
+      "items": [
+        "1 lemon, juiced",
+        "3 large eggs"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat 2 tbsp olive oil in a large pot over medium heat.",
+    "Add the garlic, onions and carrots and sauté until soft and fragrant, about 5 minutes.",
+    "Pour in the broth and bring to a boil.",
+    "Stir in the orzo, reduce to a simmer, and cook uncovered for 10 minutes until al dente.",
+    "In a small bowl, whisk together the lemon juice and eggs.",
+    "Slowly pour about 1 cup of hot broth from the pot into the egg mixture while whisking continuously.",
+    "Slowly pour the tempered egg mixture back into the soup, stirring constantly to incorporate.",
+    "Add the chicken, artichoke hearts, spinach and dill and stir until the spinach wilts.",
+    "Season with salt and pepper to taste and serve."
+  ],
+  "tips": [
+    "Add the hot broth to the eggs very slowly while whisking so the eggs don't scramble.",
+    "The creaminess comes only from eggs and lemon, so the soup is dairy-free.",
+    "Use vegetable broth and skip the chicken for a vegetarian version."
+  ],
+  "creator": "Meagan MS RD LDN (@nutrition_by_meagan)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DDmmFeHOLDl/",
+  "source_url_normalized": "https://instagram.com/reel/DDmmFeHOLDl",
+  "submitted_url": "https://www.instagram.com/reel/DDmmFeHOLDl/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:56:59+00:00",
+  "cover": "media/0071-creamy-lemon-chicken-orzo-soup-with-artichokes-and.jpg",
+  "qr": "media/0071-creamy-lemon-chicken-orzo-soup-with-artichokes-and-qr.svg"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp",
+  "seq": 73,
+  "title": "Steak, Bacon and Mac and Cheese Sandwich with Crispy Fried Shallots",
+  "description": "An over-the-top griddle sandwich piled with creamy gouda-cheddar truffle mac and cheese, juicy sliced steak, crispy bacon and battered fried shallots on a toasted brioche loaf. It's a big, indulgent showstopper made for sharing.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "25 min",
+  "cook_time": "40 min",
+  "ingredients": [
+    {
+      "section": "Steak and Bacon",
+      "items": [
+        "~1.5 lb ribeye or strip steak",
+        "~1 tsp kosher salt",
+        "~1 tsp black pepper",
+        "~1 tbsp beef tallow (spray or melted)",
+        "~12 oz thick-cut bacon"
+      ]
+    },
+    {
+      "section": "Mac and Cheese",
+      "items": [
+        "~8 oz short pasta, such as casarecce or strozzapreti",
+        "~1 tbsp salt, for the pasta water",
+        "~8 oz gouda, cubed",
+        "~8 oz cheddar, cubed",
+        "~1 cup whole milk",
+        "~1/2 tsp white truffle salt",
+        "~1/2 tsp black pepper",
+        "~1/2 tsp red pepper flakes",
+        "~1 tbsp fresh parsley, chopped"
+      ]
+    },
+    {
+      "section": "Fried Shallots",
+      "items": [
+        "~3 shallots, thinly sliced",
+        "~1/2 cup all-purpose flour",
+        "~2 tbsp cornstarch",
+        "~1/2 tsp baking powder",
+        "~1 pinch salt",
+        "~1/2 cup cold water",
+        "~4 cups vegetable oil, for frying"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "1 large brioche or challah loaf, halved horizontally",
+        "~2 tbsp olive oil"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the steak generously on all sides with salt and pepper.",
+    "Spray or brush the steak with beef tallow.",
+    "Cook the bacon on a griddle or skillet over medium heat until crisp, 8-10 minutes; set aside.",
+    "Sear the steak on a hot griddle over high heat for 4-5 minutes per side for medium-rare; rest 10 minutes, then slice.",
+    "Bring a large pot of water to a boil, salt it, and cook the pasta until al dente; drain.",
+    "In a skillet over medium-low heat, melt the gouda and cheddar with the milk, stirring until smooth.",
+    "Season the cheese sauce with truffle salt, black pepper, red pepper flakes and parsley.",
+    "Toss the cooked pasta in the cheese sauce.",
+    "Whisk the flour, cornstarch, baking powder, salt and cold water into a smooth batter.",
+    "Heat the vegetable oil to 350°F in a deep pot.",
+    "Coat the shallots in the batter and fry until golden and crisp, 3-4 minutes; drain on paper towels.",
+    "Drizzle the cut sides of the loaf with olive oil and toast on the griddle until golden, 1-2 minutes.",
+    "Spread the mac and cheese on the bottom half of the loaf.",
+    "Layer on the sliced steak, then the bacon.",
+    "Roughly chop the fried shallots and pile them on top.",
+    "Close with the top half of the loaf and cut down the middle to serve."
+  ],
+  "tips": [
+    "Use cold water in the shallot batter for the crispiest coating.",
+    "Rest the steak before slicing so the juices stay in the meat and not on the bread."
+  ],
+  "creator": "QCP (itsqcp)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHYyu5bpr5p/",
+  "source_url_normalized": "https://instagram.com/reel/DHYyu5bpr5p",
+  "submitted_url": "https://www.instagram.com/reel/DHYyu5bpr5p/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:57:47+00:00",
+  "cover": "media/0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp.jpg",
+  "qr": "media/0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp-qr.svg"
+}

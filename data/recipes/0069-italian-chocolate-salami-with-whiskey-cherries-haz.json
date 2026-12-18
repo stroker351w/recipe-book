@@ -1,0 +1,66 @@
+{
+  "id": "0069-italian-chocolate-salami-with-whiskey-cherries-haz",
+  "seq": 69,
+  "title": "Italian Chocolate Salami with Whiskey Cherries, Hazelnuts and Pistachios",
+  "description": "A traditional no-bake Italian dessert of crumbled biscuits, toasted nuts and whiskey-soaked cherries bound in brown butter chocolate, rolled into a salami and dusted with powdered sugar. Sliced, it shows a beautiful mosaic of nuts and cookies.",
+  "category": "Desserts",
+  "servings": "12",
+  "prep_time": "30 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "~8 oz plain biscuit cookies (such as Petit Beurre or Maria), broken into pieces",
+        "~1/2 cup dried cherries",
+        "~1/4 cup good-quality whiskey",
+        "~3/4 cup hazelnuts, toasted",
+        "~3/4 cup shelled pistachios",
+        "1 large egg yolk"
+      ]
+    },
+    {
+      "section": "Chocolate Binder",
+      "items": [
+        "~1/2 cup (1 stick) unsalted butter",
+        "~1/2 cup unsweetened cocoa powder",
+        "~1/2 tsp sea salt",
+        "~1/2 cup powdered sugar",
+        "~1 tsp instant espresso powder"
+      ]
+    },
+    {
+      "section": "Coating",
+      "items": [
+        "~1 cup powdered sugar, for rolling",
+        "Kitchen twine, for tying (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Soak the dried cherries in the whiskey for at least 15 minutes.",
+    "Add the broken biscuits, toasted hazelnuts, pistachios and soaked cherries with their whiskey to a large bowl.",
+    "Add the egg yolk to the bowl.",
+    "Melt the butter in a small saucepan over medium heat and cook, swirling, until golden brown and nutty, 4 to 6 minutes.",
+    "Remove from heat and whisk in the cocoa powder, sea salt, powdered sugar and instant espresso until smooth and glossy.",
+    "Pour the chocolate mixture over the biscuit mixture and stir until everything is evenly coated.",
+    "Turn the mixture out onto a sheet of plastic wrap and roll it up tightly like a roulade into a salami-shaped log, twisting the ends to compact it.",
+    "Refrigerate until firm and set, at least 4 hours or overnight.",
+    "Unwrap the log and roll it in powdered sugar until fully coated.",
+    "Tie it with kitchen twine like a salami if desired, then slice into rounds to serve."
+  ],
+  "tips": [
+    "Don't be discouraged if the log isn't perfect on the first try; unwrap and re-roll it in the plastic wrap to tighten the shape.",
+    "Make sure the log is fully set before coating and slicing so the mosaic of nuts and cookies stays clean.",
+    "The egg yolk is used raw, so use a very fresh or pasteurized egg."
+  ],
+  "creator": "christian petroni",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DF3IcJvutDH/",
+  "source_url_normalized": "https://instagram.com/reel/DF3IcJvutDH",
+  "submitted_url": "https://www.instagram.com/reel/DF3IcJvutDH/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:55:57+00:00",
+  "cover": "media/0069-italian-chocolate-salami-with-whiskey-cherries-haz.jpg",
+  "qr": "media/0069-italian-chocolate-salami-with-whiskey-cherries-haz-qr.svg"
+}

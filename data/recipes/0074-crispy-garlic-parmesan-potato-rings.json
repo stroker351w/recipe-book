@@ -1,0 +1,68 @@
+{
+  "id": "0074-crispy-garlic-parmesan-potato-rings",
+  "seq": 74,
+  "title": "Crispy Garlic Parmesan Potato Rings",
+  "description": "Golden, crunchy potato rings with fluffy mashed-potato centers, seasoned with garlic and herbs and showered with Parmesan. A fun, addictive snack that disappears as fast as you can fry them.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Potato Dough",
+      "items": [
+        "~1.5 lb russet potatoes, peeled and cut into chunks",
+        "~2 tbsp fresh parsley, finely chopped",
+        "~1/3 cup cornstarch",
+        "~1 tsp salt",
+        "~1 tsp garlic powder",
+        "~1/2 tsp paprika",
+        "~1 tsp chicken bouillon powder",
+        "~1/4 cup grated Parmesan cheese"
+      ]
+    },
+    {
+      "section": "Garlic Butter Base",
+      "items": [
+        "~2 tbsp butter",
+        "~3 cloves garlic, minced",
+        "~1/2 cup milk",
+        "~1/2 cup all-purpose flour"
+      ]
+    },
+    {
+      "section": "Frying & Topping",
+      "items": [
+        "~4 cups neutral oil, for frying",
+        "~1/4 cup finely grated Parmesan cheese",
+        "~1 tbsp fresh parsley, finely chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Boil the potato chunks in salted water for 15 to 20 minutes, until fork-tender.",
+    "Drain well and mash the potatoes until smooth.",
+    "Mix in the parsley, cornstarch, salt, garlic powder, paprika, chicken bouillon powder and Parmesan.",
+    "Melt the butter in a nonstick pan over medium-low heat and cook the garlic for about 1 minute until fragrant.",
+    "Pour in the milk, then add the flour and stir constantly for 1 to 2 minutes until it forms a smooth, thick dough that pulls away from the pan.",
+    "Combine the garlic dough with the potato mixture and knead until uniform.",
+    "Roll the mixture into balls about the size of a walnut, flatten slightly, and poke a hole through the center of each to form rings.",
+    "Heat the oil to 350°F in a deep pot.",
+    "Fry the rings in batches for 4 to 6 minutes, turning, until deep golden and crispy.",
+    "Drain on paper towels and immediately sprinkle with Parmesan and parsley. Serve hot."
+  ],
+  "tips": [
+    "Toss the cheese and parsley on while the rings are still hot so the Parmesan clings.",
+    "Fry in small batches so the oil temperature stays steady and the rings get evenly crunchy.",
+    "Lightly oil your hands when shaping the rings to keep the dough from sticking."
+  ],
+  "creator": "erin (@erinscozykitchen)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DGN7xyXp455/",
+  "source_url_normalized": "https://instagram.com/reel/DGN7xyXp455",
+  "submitted_url": "https://www.instagram.com/reel/DGN7xyXp455/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:58:08+00:00",
+  "cover": "media/0074-crispy-garlic-parmesan-potato-rings.jpg",
+  "qr": "media/0074-crispy-garlic-parmesan-potato-rings-qr.svg"
+}

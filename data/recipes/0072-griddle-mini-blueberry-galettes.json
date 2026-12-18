@@ -1,0 +1,65 @@
+{
+  "id": "0072-griddle-mini-blueberry-galettes",
+  "seq": 72,
+  "title": "Griddle Mini Blueberry Galettes",
+  "description": "Rustic little blueberry galettes with jammy, citrus-bright filling and golden crusts, baked right on the griddle under a dome. Dusted with powdered sugar and topped with vanilla ice cream, they make an easy summer dessert.",
+  "category": "Desserts",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "2 cups blueberries",
+        "1 lemon, zested and juiced",
+        "1/4 cup granulated sugar",
+        "2 tbsp cornstarch"
+      ]
+    },
+    {
+      "section": "Crust",
+      "items": [
+        "1 refrigerated pie crust",
+        "~1/4 cup all-purpose flour, for dusting",
+        "1 egg",
+        "1 tbsp water",
+        "~1 tbsp coarse sugar, optional"
+      ]
+    },
+    {
+      "section": "For Serving",
+      "items": [
+        "~1 tbsp powdered sugar, for dusting",
+        "Vanilla ice cream, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "In a small bowl, combine the blueberries, lemon zest and juice, granulated sugar, and cornstarch. Set aside.",
+    "Divide the pie crust into 6 equal pieces and roll each into a ball.",
+    "On a floured counter, roll each ball into a small circle.",
+    "Spoon about 1/4 cup of the blueberry mixture into the center of each circle, leaving a 1-inch border.",
+    "Gently fold the dough edges over the filling, overlapping as needed, and press lightly to seal.",
+    "Whisk the egg with 1 tbsp water and brush the crust edges generously with the egg wash.",
+    "Sprinkle the crusts with coarse sugar, if desired.",
+    "Preheat the griddle to medium-low heat, about 350-375°F.",
+    "Place the galettes on the griddle, cover with a basting dome, and cook for 25-30 minutes without lifting the cover.",
+    "Remove from the griddle. Optionally broil in the oven for 1-2 minutes to crisp the tops.",
+    "Dust with powdered sugar and serve with vanilla ice cream."
+  ],
+  "tips": [
+    "A lime works in place of the lemon.",
+    "Use an infrared thermometer to keep the griddle surface around 350-375°F, and avoid lifting the dome so the galettes bake evenly.",
+    "No griddle? A quick 1-2 minute broil at the end helps crisp the tops."
+  ],
+  "creator": "Kayla Zenner | The Farmstyle",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHHP0OWptZQ/",
+  "source_url_normalized": "https://instagram.com/reel/DHHP0OWptZQ",
+  "submitted_url": "https://www.instagram.com/reel/DHHP0OWptZQ/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:57:14+00:00",
+  "cover": "media/0072-griddle-mini-blueberry-galettes.jpg",
+  "qr": "media/0072-griddle-mini-blueberry-galettes-qr.svg"
+}

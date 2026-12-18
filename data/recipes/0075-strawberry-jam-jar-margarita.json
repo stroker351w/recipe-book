@@ -1,0 +1,39 @@
+{
+  "id": "0075-strawberry-jam-jar-margarita",
+  "seq": 75,
+  "title": "Strawberry Jam Jar Margarita",
+  "description": "A clever, no-waste margarita shaken right in a nearly empty jam jar, where the last bits of fruity preserves sweeten the tequila and lime. Finished with a salted rim and a fresh strawberry, it's a cheerful single-serve cocktail.",
+  "category": "Drinks",
+  "servings": "1",
+  "prep_time": "5 min",
+  "cook_time": "0 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 1/4 oz silver tequila",
+        "1/2 oz orange liqueur",
+        "1-2 tbsp strawberry preserves (the leftovers in a nearly empty jar)",
+        "1 lime, juiced",
+        "~1 cup ice, plus more for serving",
+        "Flaky salt, for the rim (optional)",
+        "1 fresh strawberry, for garnish (optional)"
+      ]
+    }
+  ],
+  "steps": [],
+  "tips": [
+    "Any flavor of jam or preserves works, so the flavor combinations are endless.",
+    "If your jam jar has no lid, combine everything in a cocktail shaker instead.",
+    "No extra sweetener is needed; the leftover jam provides just enough fruit and sweetness to balance the cocktail."
+  ],
+  "creator": "Allrecipes",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHMoZZnuF7-/",
+  "source_url_normalized": "https://instagram.com/reel/DHMoZZnuF7-",
+  "submitted_url": "https://www.instagram.com/reel/DHMoZZnuF7-/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:58:22+00:00",
+  "cover": "media/0075-strawberry-jam-jar-margarita.jpg",
+  "qr": "media/0075-strawberry-jam-jar-margarita-qr.svg"
+}
