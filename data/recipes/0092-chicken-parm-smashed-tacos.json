@@ -1,0 +1,63 @@
+{
+  "id": "0092-chicken-parm-smashed-tacos",
+  "seq": 92,
+  "title": "Chicken Parm Smashed Tacos",
+  "description": "All the cozy flavors of chicken parmesan pressed onto mini tortillas and pan-crisped until golden, then topped with tomato sauce, melty mozzarella, arugula and parmesan. A quick, handheld weeknight dinner the whole family will love.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chicken Smash",
+      "items": [
+        "1 lb ground chicken",
+        "~1/2 cup grated parmesan cheese",
+        "~1/3 cup breadcrumbs",
+        "1 large egg",
+        "~1 tsp dried Italian herbs (oregano/basil)",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "8 mini flour tortillas (street-taco size)",
+        "~1 tbsp olive oil, for the pan"
+      ]
+    },
+    {
+      "section": "Toppings",
+      "items": [
+        "~1 cup tomato sauce or marinara",
+        "~8 oz fresh mozzarella, sliced",
+        "~2 cups arugula",
+        "~1/4 cup grated parmesan cheese, for sprinkling",
+        "Fresh basil leaves, to taste",
+        "~1/2 lemon, for squeezing over the arugula (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "In a bowl, combine the ground chicken, parmesan, breadcrumbs, egg, Italian herbs, garlic powder, salt and pepper; mix until just combined.",
+    "Spread a thin, even layer of the chicken mixture onto one side of each mini tortilla, pressing it right to the edges.",
+    "Heat the olive oil in a large skillet over medium-high heat.",
+    "Place the tortillas chicken-side down in the pan and cook 4-5 minutes until the chicken is golden, crisp and cooked through.",
+    "Flip and cook the tortilla side 1-2 minutes until lightly charred.",
+    "Spoon tomato sauce over the chicken side and top with slices of fresh mozzarella.",
+    "Cover the pan and cook 2-3 minutes over medium-low heat until the mozzarella is melted.",
+    "Transfer to a board and top with arugula, a squeeze of lemon, fresh basil and a sprinkle of parmesan.",
+    "Fold like a taco and serve hot."
+  ],
+  "tips": [
+    "Spread the chicken thinly so it cooks through by the time the underside is crisp and golden.",
+    "Covering the pan briefly helps the mozzarella melt without overcooking the chicken.",
+    "Ground turkey works as a swap for ground chicken."
+  ],
+  "creator": "Holly Dingwall (@foodieholly)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DIronSbIWgh/",
+  "source_url_normalized": "https://instagram.com/reel/DIronSbIWgh",
+  "submitted_url": "https://www.instagram.com/reel/DIronSbIWgh/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:05:23+00:00",
+  "cover": "media/0092-chicken-parm-smashed-tacos.jpg",
+  "qr": "media/0092-chicken-parm-smashed-tacos-qr.svg"
+}

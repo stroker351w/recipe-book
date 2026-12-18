@@ -1,0 +1,54 @@
+{
+  "id": "0086-old-fashioned-mallow-plant-marshmallows-no-gelatin",
+  "seq": 86,
+  "title": "Old-Fashioned Mallow Plant Marshmallows (No Gelatin)",
+  "description": "Fluffy, chewy marshmallows made the old way, using the pectin-rich seed pods of the wild mallow plant instead of gelatin. They're perfect for homemade s'mores season.",
+  "category": "Desserts",
+  "servings": "~12 marshmallows",
+  "prep_time": "20 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Mallow Syrup",
+      "items": [
+        "~1/2 cup fresh mallow seed pods (\"peas\"), foraged and rinsed",
+        "~1 cup water",
+        "~1 cup granulated sugar"
+      ]
+    },
+    {
+      "section": "Marshmallow",
+      "items": [
+        "~2 large egg whites",
+        "~1 tbsp cornstarch",
+        "~1/4 tsp cream of tartar"
+      ]
+    }
+  ],
+  "steps": [
+    "Pick the small green seed pods from the mallow plant, rinse them, and add them to a saucepan.",
+    "Add the water and sugar to the pan.",
+    "Bring to a simmer over medium heat, stirring occasionally.",
+    "Simmer until the syrup thickens and turns light golden, about 10 to 15 minutes.",
+    "Strain the syrup to remove the pods.",
+    "Add the egg whites, cornstarch, and cream of tartar to a large mixing bowl.",
+    "Beat on medium speed while slowly pouring in the hot strained syrup.",
+    "Increase to high speed and whip for 10 to 15 minutes, until thick, glossy, and stiff.",
+    "Spoon or pipe mounds onto a parchment-lined baking sheet.",
+    "Let the marshmallows set at room temperature until they hold their shape and are chewy, then enjoy or use for s'mores."
+  ],
+  "tips": [
+    "The mallow pods are packed with natural pectin, which is what gives these marshmallows their stretch without gelatin.",
+    "Only forage mallow you can positively identify, from areas that have not been sprayed with chemicals.",
+    "Keep whipping until the mixture forms thick, stretchy ribbons. It needs a full 10 to 15 minutes to hold its shape."
+  ],
+  "creator": "diaripitari",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DIouSaqPfPa/",
+  "source_url_normalized": "https://instagram.com/reel/DIouSaqPfPa",
+  "submitted_url": "https://www.instagram.com/reel/DIouSaqPfPa/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:03:10+00:00",
+  "cover": "media/0086-old-fashioned-mallow-plant-marshmallows-no-gelatin.jpg",
+  "qr": "media/0086-old-fashioned-mallow-plant-marshmallows-no-gelatin-qr.svg"
+}

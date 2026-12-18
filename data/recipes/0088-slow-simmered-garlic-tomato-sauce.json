@@ -1,0 +1,53 @@
+{
+  "id": "0088-slow-simmered-garlic-tomato-sauce",
+  "seq": 88,
+  "title": "Slow-Simmered Garlic Tomato Sauce",
+  "description": "A simple, deeply flavorful tomato sauce made with finely grated garlic, olive oil and San Marzano tomatoes, simmered low and slow until rich and concentrated. It fills the kitchen with a wonderful aroma and is perfect tossed with pasta, parmesan and a drizzle of fresh olive oil.",
+  "category": "Sauces, Dips & Dressings",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "1 hr 10 min",
+  "ingredients": [
+    {
+      "section": "Sauce",
+      "items": [
+        "1 can (28 oz) San Marzano tomatoes or tomato sauce",
+        "4-5 cloves garlic, very finely grated",
+        "1 tbsp olive oil",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~1 lb cooked pasta, such as fusilli",
+        "~1/2 cup grated parmesan cheese",
+        "Black pepper, to taste",
+        "Extra-virgin olive oil, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Grate the peeled garlic cloves into a fine paste using a sharkskin grater or the finest grater you have.",
+    "Heat 1 tbsp olive oil in an earthenware pot or heavy saucepan over low heat.",
+    "Add the grated garlic and sweat over low heat, stirring constantly, until translucent, about 5 to 7 minutes. Do not let it brown.",
+    "Add the tomatoes a little at a time, stirring between additions, to avoid shocking the pot.",
+    "Season with a pinch of salt.",
+    "Simmer over low heat for about 1 hour, stirring from time to time and scraping the bottom so the garlic doesn't burn, until thick and concentrated.",
+    "Toss with cooked pasta and finish with parmesan, black pepper and a drizzle of fresh olive oil."
+  ],
+  "tips": [
+    "Grating the garlic into a fine paste helps it cook evenly and melt seamlessly into the sauce; a microplane works but gives a coarser result.",
+    "Stir regularly during the long simmer, scraping the bottom of the pot, so the garlic doesn't scorch.",
+    "An earthenware pot such as a donabe is recommended for gentle, even heat; add tomatoes gradually to protect the pot from thermal shock."
+  ],
+  "creator": "madebymusashi",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7491864722422156575/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7491864722422156575",
+  "submitted_url": "https://www.tiktokv.com/share/video/7491864722422156575/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:03:57+00:00",
+  "cover": "media/0088-slow-simmered-garlic-tomato-sauce.jpg",
+  "qr": "media/0088-slow-simmered-garlic-tomato-sauce-qr.svg"
+}

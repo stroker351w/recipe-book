@@ -1,0 +1,67 @@
+{
+  "id": "0087-giant-bolognese-ravioli-burger-with-parmigiano-cre",
+  "seq": 87,
+  "title": "Giant Bolognese Ravioli Burger with Parmigiano Cream and Truffle",
+  "description": "Two oversized ravioli, each filled with rich ragù alla Bolognese and a whole egg yolk, are stacked on a toasted brioche bun with silky Parmigiano cream and shaved black truffle. It's an over-the-top pasta-meets-burger showstopper for a special night.",
+  "category": "Pasta & Noodles",
+  "servings": "1",
+  "prep_time": "30 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Ravioli",
+      "items": [
+        "~8 oz fresh egg pasta dough, rolled into thin sheets",
+        "~1 1/2 cups ragù alla Bolognese, cooled and thick",
+        "2 egg yolks",
+        "~2 tbsp semolina or flour, for dusting"
+      ]
+    },
+    {
+      "section": "Parmigiano Cream",
+      "items": [
+        "~1/2 cup heavy cream",
+        "~1/2 cup Parmigiano Reggiano, finely grated",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "1 brioche burger bun, halved",
+        "~1 tbsp butter, for toasting",
+        "~2 tbsp Parmigiano Reggiano, finely grated",
+        "~1 small black truffle, thinly shaved"
+      ]
+    }
+  ],
+  "steps": [
+    "Roll the pasta dough into long, thin sheets and lay one on a lightly floured surface.",
+    "Transfer the cooled ragù to a piping bag and pipe a thick ring, about 4 inches wide, onto the pasta sheet, building it up two layers high.",
+    "Gently place an egg yolk in the center of each ragù ring.",
+    "Lay a second pasta sheet over the filling and press around it to seal, pushing out any air.",
+    "Cut out each ravioli with a large round cutter, about 5 inches wide, leaving a border around the filling.",
+    "For the Parmigiano cream, warm the cream in a small saucepan over low heat, then whisk in the grated Parmigiano until smooth and thick; season with salt.",
+    "Toast the cut sides of the bun in butter in a skillet over medium heat for 1 to 2 minutes until golden.",
+    "Cook the ravioli in a large pot of gently boiling salted water for about 3 to 4 minutes, until the pasta is tender but the yolk is still runny.",
+    "Spoon Parmigiano cream onto the bottom bun.",
+    "Lift the ravioli out with a slotted spatula and place one on the bun, then sprinkle with grated Parmigiano.",
+    "Stack the second ravioli on top and add more grated Parmigiano.",
+    "Top with shaved black truffle, spread Parmigiano cream on the top bun and close the burger.",
+    "Slice through the center and serve immediately."
+  ],
+  "tips": [
+    "Use a thick, well-reduced and cooled ragù so it pipes easily and holds a ring shape around the yolk.",
+    "Handle the large ravioli gently with a wide slotted spatula when cooking so they don't tear.",
+    "Keep the cooking time short so the egg yolk stays runny inside."
+  ],
+  "creator": "ari (@aripastaclub)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DIq4b03oS1n/",
+  "source_url_normalized": "https://instagram.com/reel/DIq4b03oS1n",
+  "submitted_url": "https://www.instagram.com/reel/DIq4b03oS1n/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:03:30+00:00",
+  "cover": "media/0087-giant-bolognese-ravioli-burger-with-parmigiano-cre.jpg",
+  "qr": "media/0087-giant-bolognese-ravioli-burger-with-parmigiano-cre-qr.svg"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "0090-fudgy-espresso-chocolate-chunk-brownies",
+  "seq": 90,
+  "title": "Fudgy Espresso Chocolate Chunk Brownies",
+  "description": "Rich, glossy-topped brownies deepened with a touch of espresso and studded with melty chunks of semi-sweet chocolate. A simple one-pan treat that bakes up dense and fudgy every time.",
+  "category": "Desserts",
+  "servings": "16",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Egg Mixture",
+      "items": [
+        "2 large eggs",
+        "1/2 cup (42g) cocoa powder",
+        "1/2 tsp (3g) salt",
+        "1/2 tsp (3g) baking powder",
+        "2 tsp (4g) instant espresso powder",
+        "1 1/2 tsp (6g) vanilla extract"
+      ]
+    },
+    {
+      "section": "Butter Mixture",
+      "items": [
+        "1/2 cup (113g) unsalted butter, melted",
+        "1 cup (200g) sugar"
+      ]
+    },
+    {
+      "section": "To Finish",
+      "items": [
+        "3/4 cup (90g) all-purpose flour",
+        "1 cup (170g) semi-sweet chocolate chips or chopped chocolate bar, plus ~2 tbsp extra for topping"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line a 9x9-inch pan with parchment paper.",
+    "In a bowl, mix the eggs, cocoa powder, salt, baking powder, espresso powder, and vanilla into a thick paste.",
+    "In a separate bowl, cream the melted butter and sugar together.",
+    "Microwave the butter mixture in 15-second bursts, stirring between each, until the sugar dissolves and the mixture looks shiny.",
+    "Combine the egg mixture and butter mixture, stirring well until smooth and glossy.",
+    "Add the flour and mix gently just until combined; do not overmix.",
+    "Fold in the chocolate chips or chopped chocolate.",
+    "Pour the batter into the prepared pan, spread evenly, and scatter extra chopped chocolate on top.",
+    "Bake at 350°F for 28-30 minutes.",
+    "Let cool in the pan, then lift out with the parchment and cut into squares."
+  ],
+  "tips": [
+    "Heating the butter and sugar until the sugar dissolves and looks shiny helps create the crackly, glossy top.",
+    "A chopped semi-sweet chocolate bar (like Ghirardelli) gives bigger melty pockets than chips.",
+    "Mix gently after adding the flour; overmixing makes brownies cakey instead of fudgy."
+  ],
+  "creator": "emijuju",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7489583110531616043/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7489583110531616043",
+  "submitted_url": "https://www.tiktokv.com/share/video/7489583110531616043/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:04:33+00:00",
+  "cover": "media/0090-fudgy-espresso-chocolate-chunk-brownies.jpg",
+  "qr": "media/0090-fudgy-espresso-chocolate-chunk-brownies-qr.svg"
+}

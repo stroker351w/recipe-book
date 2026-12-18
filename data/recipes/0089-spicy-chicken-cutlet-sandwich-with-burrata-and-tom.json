@@ -1,0 +1,78 @@
+{
+  "id": "0089-spicy-chicken-cutlet-sandwich-with-burrata-and-tom",
+  "seq": 89,
+  "title": "Spicy Chicken Cutlet Sandwich with Burrata and Tomato Garlic Confit",
+  "description": "A crispy chicken cutlet piled onto focaccia with creamy burrata, spicy Fresno chili oil, crisped prosciutto and sweet roasted tomato garlic confit. Finished with Parmesan and a brush of garlic-herb butter, it's a showstopper of a sandwich.",
+  "category": "Chicken & Poultry",
+  "servings": "2",
+  "prep_time": "25 min",
+  "cook_time": "50 min",
+  "ingredients": [
+    {
+      "section": "Tomato Garlic Confit",
+      "items": [
+        "~2 pints cherry tomatoes, mixed colors",
+        "2 heads garlic, tops trimmed",
+        "~1/2 cup olive oil",
+        "~2 tbsp spicy Fresno chili oil",
+        "~4 sprigs fresh basil or herbs",
+        "~1/2 tsp kosher salt"
+      ]
+    },
+    {
+      "section": "Chicken Cutlets",
+      "items": [
+        "2 boneless skinless chicken breasts, butterflied and pounded thin",
+        "~1/2 cup all-purpose flour",
+        "2 large eggs, beaten",
+        "~1 1/2 cups breadcrumbs",
+        "~1/4 cup grated Parmesan",
+        "~1 tbsp dried parsley",
+        "~1/2 tsp kosher salt",
+        "~1/2 tsp black pepper",
+        "~1 cup neutral oil, for frying"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "2 mini focaccia, split",
+        "2 balls (4 oz each) burrata",
+        "~2 tbsp spicy Fresno chili oil",
+        "~4 slices prosciutto",
+        "~1/4 cup Parmesan, finely grated",
+        "~2 tbsp butter, melted",
+        "~1 tbsp fresh parsley, chopped",
+        "Flaky salt and black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Add the cherry tomatoes and garlic heads to an oven-safe pan, then drizzle with olive oil and Fresno chili oil and season with salt.",
+    "Roast for about 35–40 minutes, until the tomatoes blister and the garlic is soft; add herbs near the end.",
+    "Squeeze the roasted garlic cloves from their skins into the tomatoes and stir gently.",
+    "Lay prosciutto on a sheet pan and bake at 400°F for about 8–10 minutes until crisp.",
+    "Mix breadcrumbs with Parmesan, parsley, salt and pepper.",
+    "Dredge each chicken cutlet in flour, dip in beaten egg, then press into the breadcrumb mixture to coat.",
+    "Fry the cutlets in hot oil over medium-high heat for 3–4 minutes per side until golden and cooked through; drain on a rack.",
+    "Toast the focaccia halves.",
+    "Spread burrata over the bottom halves, drizzle with Fresno chili oil and season with salt and pepper.",
+    "Top with crisped prosciutto, a chicken cutlet and a spoonful of tomato garlic confit.",
+    "Grate Parmesan generously over the top and close with the top focaccia half.",
+    "Mix the melted butter with parsley and brush over the top of the sandwich before serving."
+  ],
+  "tips": [
+    "Make the tomato garlic confit ahead; it keeps refrigerated for several days and is great on pasta too.",
+    "Pound the chicken to an even thickness so it cooks quickly and stays juicy."
+  ],
+  "creator": "Owen Han",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DIwULCzv4Ww/",
+  "source_url_normalized": "https://instagram.com/reel/DIwULCzv4Ww",
+  "submitted_url": "https://www.instagram.com/reel/DIwULCzv4Ww/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:04:15+00:00",
+  "cover": "media/0089-spicy-chicken-cutlet-sandwich-with-burrata-and-tom.jpg",
+  "qr": "media/0089-spicy-chicken-cutlet-sandwich-with-burrata-and-tom-qr.svg"
+}
