@@ -1,0 +1,51 @@
+{
+  "id": "0258-creamy-burrata-tomato-spaghetti",
+  "seq": 258,
+  "title": "Creamy Burrata Tomato Spaghetti",
+  "description": "Blistered cherry tomatoes and garlic are blended with a whole ball of burrata into a silky, glossy sauce that coats spaghetti without any cream. A quick, elegant weeknight pasta ready in about 15 minutes.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "5 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1/2 lb spaghetti",
+        "1 pint cherry tomatoes",
+        "4 cloves garlic, peeled",
+        "1/4 cup extra virgin olive oil",
+        "1 ball (8 oz) fresh burrata cheese",
+        "~1/2 cup starchy pasta water, reserved",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "~1/4 cup Parmesan, grated",
+        "Red pepper flakes, optional, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the spaghetti in well-salted boiling water until al dente, about 9 to 10 minutes. Reserve about 1/2 cup pasta water, then drain.",
+    "Meanwhile, heat the olive oil in a skillet over medium heat and add the cherry tomatoes and garlic cloves.",
+    "Cook, stirring occasionally, until the tomatoes are blistered and soft and the garlic is golden, about 8 to 10 minutes.",
+    "Transfer the tomatoes, garlic and oil to a blender and add the whole ball of burrata.",
+    "Blend on high until a thick, smooth orange sauce forms.",
+    "Pour the sauce into a warm skillet over low heat and add the cooked spaghetti.",
+    "Toss vigorously with a splash of pasta water until the sauce is glossy and clings to the noodles.",
+    "Season with salt, black pepper and red pepper flakes if using, and toss in the Parmesan.",
+    "Twirl into mounds with a fork and serve immediately."
+  ],
+  "tips": [
+    "Add the pasta water a little at a time; it helps the burrata sauce emulsify into a glossy coating.",
+    "Serve right away while the sauce is velvety, as it thickens as it cools."
+  ],
+  "creator": "Everyday Pasta Recipes",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1421034376706019&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1CidGbCy19",
+  "submitted_url": "https://www.facebook.com/share/r/1CidGbCy19/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:25:43+00:00",
+  "cover": "media/0258-creamy-burrata-tomato-spaghetti.jpg",
+  "qr": "media/0258-creamy-burrata-tomato-spaghetti-qr.svg"
+}

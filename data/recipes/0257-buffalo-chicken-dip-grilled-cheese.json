@@ -1,0 +1,53 @@
+{
+  "id": "0257-buffalo-chicken-dip-grilled-cheese",
+  "seq": 257,
+  "title": "Buffalo Chicken Dip Grilled Cheese",
+  "description": "Creamy, tangy buffalo chicken dip loaded with jack and blue cheese is sandwiched between a whole slab of sweet Hawaiian rolls and griddled until deeply golden. It's a pull-apart, crowd-pleasing twist on grilled cheese that's perfect for game day.",
+  "category": "Chicken & Poultry",
+  "servings": "6",
+  "prep_time": "15 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Buffalo Chicken Dip",
+      "items": [
+        "2 cups shredded cooked chicken",
+        "8 oz cream cheese, softened",
+        "1/2 cup Frank's RedHot Original hot sauce",
+        "3/4 cup shredded Monterey Jack cheese",
+        "1/2 cup blue cheese crumbles",
+        "1/2 cup green onions, chopped"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "1 package (12 count) King's Hawaiian Original Hawaiian Sweet Rolls, kept connected",
+        "2 tbsp butter (or mayonnaise), softened"
+      ]
+    }
+  ],
+  "steps": [
+    "In a large bowl, mix the chicken, cream cheese, hot sauce, jack cheese, blue cheese and green onions until well combined.",
+    "Keeping the rolls connected as one slab, slice them in half horizontally.",
+    "Spread the butter (or mayo) on the outside of both the top and bottom halves.",
+    "Spread the buffalo chicken dip evenly over the cut side of the bottom half and cover with the top half, buttered side out.",
+    "Heat a griddle or large skillet over medium-low heat.",
+    "Cook the sandwich buttered side down for ~3 to 5 minutes, until deep golden brown and the filling starts to warm.",
+    "Carefully flip with a large spatula and cook another ~3 to 5 minutes until the second side is golden and the filling is hot and melty.",
+    "Transfer to a cutting board, slice into pieces and serve warm."
+  ],
+  "tips": [
+    "Mayonnaise can be used instead of butter on the outside of the rolls for an even, crispy golden crust.",
+    "Use medium-low heat so the filling heats through before the sweet rolls burn."
+  ],
+  "creator": "King's Hawaiian",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1299691358941053&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1BHHBbTwgF",
+  "submitted_url": "https://www.facebook.com/share/r/1BHHBbTwgF/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:25:29+00:00",
+  "cover": "media/0257-buffalo-chicken-dip-grilled-cheese.jpg",
+  "qr": "media/0257-buffalo-chicken-dip-grilled-cheese-qr.svg"
+}

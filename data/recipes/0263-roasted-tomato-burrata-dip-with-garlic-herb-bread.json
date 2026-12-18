@@ -1,0 +1,62 @@
+{
+  "id": "0263-roasted-tomato-burrata-dip-with-garlic-herb-bread",
+  "seq": 263,
+  "title": "Roasted Tomato Burrata Dip with Garlic Herb Bread",
+  "description": "Sweet roasted cherry tomatoes, garlic and herbs melt together with creamy burrata and parmesan into a warm, bubbly dip. Serve it with crisp garlic-butter toast for scooping.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Dip",
+      "items": [
+        "~2 cups cherry or grape tomatoes",
+        "~3 tbsp olive oil",
+        "~4 cloves garlic, minced",
+        "~1 tsp dried oregano",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "~1/2 cup shredded mozzarella",
+        "~1/4 cup grated parmesan",
+        "1 ball (~8 oz) burrata",
+        "~1 tsp dried parsley, for garnish",
+        "Fresh basil, for garnish (optional)"
+      ]
+    },
+    {
+      "section": "Garlic Herb Bread",
+      "items": [
+        "1 loaf crusty bread, sliced",
+        "~4 tbsp butter, melted",
+        "~2 cloves garlic, minced",
+        "~2 tbsp fresh parsley, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Place the tomatoes in a small oval baking dish.",
+    "Drizzle with olive oil, add the garlic and oregano, and season with salt and pepper.",
+    "Roast for about 20 minutes, until the tomatoes are blistered and soft.",
+    "Meanwhile, stir the garlic into the melted butter, then mix in the chopped parsley.",
+    "Brush the garlic butter over the bread slices.",
+    "Sprinkle the mozzarella and parmesan over the roasted tomatoes and add the burrata on top.",
+    "Return the dish to the oven for about 10 minutes, toasting the bread on a sheet pan at the same time, until the cheese is melted and the bread is golden.",
+    "Stir the burrata into the tomatoes until creamy.",
+    "Sprinkle with dried parsley or fresh basil and serve warm with the garlic bread."
+  ],
+  "tips": [
+    "Crackers also work for dipping instead of bread.",
+    "Lightly press the roasted tomatoes so they burst and blend into the creamy cheese."
+  ],
+  "creator": "Blc Copper",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DZVzetASiZK/",
+  "source_url_normalized": "https://instagram.com/reel/DZVzetASiZK",
+  "submitted_url": "https://www.instagram.com/reel/DZVzetASiZK/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:27:30+00:00",
+  "cover": "media/0263-roasted-tomato-burrata-dip-with-garlic-herb-bread.jpg",
+  "qr": "media/0263-roasted-tomato-burrata-dip-with-garlic-herb-bread-qr.svg"
+}

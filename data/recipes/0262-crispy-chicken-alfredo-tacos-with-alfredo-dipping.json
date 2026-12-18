@@ -1,0 +1,62 @@
+{
+  "id": "0262-crispy-chicken-alfredo-tacos-with-alfredo-dipping",
+  "seq": 262,
+  "title": "Crispy Chicken Alfredo Tacos with Alfredo Dipping Sauce",
+  "description": "Golden, pan-crisped tortillas stuffed with cheesy shredded chicken Alfredo and served with a creamy, paprika-tinged Alfredo sauce for dipping. A fun mash-up of pasta night and taco night that's perfect for sharing.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Alfredo Sauce",
+      "items": [
+        "~2 tbsp butter",
+        "~2 cloves garlic, minced",
+        "~1 1/2 cups heavy cream",
+        "~1 cup grated Parmesan cheese",
+        "~1/2 tsp smoked paprika",
+        "~1/2 tsp garlic powder",
+        "~1/4 tsp black pepper",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "section": "Tacos",
+      "items": [
+        "~2 cups cooked chicken, shredded",
+        "~1 cup shredded mozzarella cheese",
+        "~1/2 tsp Italian seasoning",
+        "~1/2 tsp paprika",
+        "~8 small flour tortillas",
+        "~1/2 cup grated Parmesan cheese, for crisping",
+        "~1 tbsp butter or oil, for the pan",
+        "~1 tbsp fresh chives, finely chopped, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter in a saucepan over medium heat and sauté the garlic for about 1 minute until fragrant.",
+    "Pour in the cream and simmer gently for 3 to 4 minutes.",
+    "Stir in the Parmesan, smoked paprika, garlic powder, pepper and salt until smooth and slightly thickened, then remove from heat.",
+    "In a bowl, combine the shredded chicken, mozzarella, Italian seasoning, paprika and about half of the Alfredo sauce; reserve the rest for dipping.",
+    "Spoon the chicken mixture onto one half of each tortilla and fold over.",
+    "Heat a skillet over medium heat with a little butter or oil and sprinkle some Parmesan where each taco will go.",
+    "Place the folded tacos on the Parmesan and cook for 2 to 3 minutes per side until golden, crispy and the cheese inside is melted.",
+    "Garnish with chopped chives and serve hot with the remaining Alfredo sauce for dipping."
+  ],
+  "tips": [
+    "Rotisserie chicken works well for a quick filling.",
+    "Letting the Parmesan form a crust in the pan gives the tacos their extra-crispy shell.",
+    "The full original recipe is on the creator's website, delicate-kitchen.com."
+  ],
+  "creator": "delicatekiitchen",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DSnQc-2iAb-/",
+  "source_url_normalized": "https://instagram.com/reel/DSnQc-2iAb-",
+  "submitted_url": "https://www.instagram.com/reel/DSnQc-2iAb-/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:27:14+00:00",
+  "cover": "media/0262-crispy-chicken-alfredo-tacos-with-alfredo-dipping.jpg",
+  "qr": "media/0262-crispy-chicken-alfredo-tacos-with-alfredo-dipping-qr.svg"
+}

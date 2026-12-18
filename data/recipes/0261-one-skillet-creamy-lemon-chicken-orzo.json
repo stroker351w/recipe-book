@@ -1,0 +1,61 @@
+{
+  "id": "0261-one-skillet-creamy-lemon-chicken-orzo",
+  "seq": 261,
+  "title": "One-Skillet Creamy Lemon Chicken Orzo",
+  "description": "Seared, boldly seasoned chicken simmered with orzo in a buttery, Dijon-kissed broth, then finished with cream, Parmesan and a squeeze of fresh lemon. A cozy one-pan weeknight dinner that comes together in about 30 minutes.",
+  "category": "Pasta & Noodles",
+  "servings": "6",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "2 lbs boneless chicken thighs or breasts",
+        "~1 tbsp olive oil",
+        "~1 tsp garlic and herb seasoning",
+        "~1 tsp smoked paprika",
+        "~1 tsp lemon pepper seasoning",
+        "4 tbsp butter",
+        "1 small onion, diced",
+        "~2 cloves garlic, minced",
+        "2 cups dry orzo",
+        "3 1/2 cups chicken stock",
+        "1-2 tbsp Dijon mustard",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "1/4 cup heavy cream",
+        "1/2 cup freshly grated Parmesan, plus more for topping",
+        "Juice of 1/2 lemon",
+        "~2 tbsp fresh parsley, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Toss the chicken with olive oil, then season generously with equal parts garlic and herb seasoning, smoked paprika, and lemon pepper.",
+    "Heat a large deep skillet over medium-high heat and sear the chicken on both sides until browned, about 3-4 minutes per side; it does not need to be cooked through.",
+    "Remove the chicken to a plate and set aside.",
+    "Reduce heat to medium, add the butter to the skillet, and let it melt.",
+    "Add the diced onion and garlic and cook until the onion softens and starts to take on color, scraping up the browned bits, about 3-4 minutes.",
+    "Stir in the orzo, chicken stock, and Dijon mustard, season with salt and pepper, cover, and bring to a boil.",
+    "Meanwhile, cut the seared chicken into bite-sized pieces.",
+    "Add the chicken back to the skillet and stir to combine.",
+    "Reduce heat to low, cover, and simmer for 10-12 minutes, stirring occasionally, until the orzo is tender and the chicken is cooked through.",
+    "Remove from heat and stir in the heavy cream, Parmesan, and lemon juice.",
+    "Top with more Parmesan and fresh parsley and serve."
+  ],
+  "tips": [
+    "Chicken thighs stay juicier, but chicken breasts work too.",
+    "The chicken only needs a good sear at first; it finishes cooking with the orzo.",
+    "Scrape up the browned bits from searing when you cook the onion for extra flavor."
+  ],
+  "creator": "Caitlyn Sullivan (@cookingwithcaitlynskitchen)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DZStW18JcuS/",
+  "source_url_normalized": "https://instagram.com/reel/DZStW18JcuS",
+  "submitted_url": "https://www.instagram.com/reel/DZStW18JcuS/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:26:55+00:00",
+  "cover": "media/0261-one-skillet-creamy-lemon-chicken-orzo.jpg",
+  "qr": "media/0261-one-skillet-creamy-lemon-chicken-orzo-qr.svg"
+}
