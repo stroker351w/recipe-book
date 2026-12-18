@@ -18,6 +18,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # lets a long import start its own next run
 
 # One run at a time. A run picks up every open link, so a queued run never loses one.
 concurrency:
@@ -58,7 +59,13 @@ jobs:
             echo "YTDLP_COOKIES_FILE=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"
           fi
 
+      - name: Git identity (the agent commits in chunks during long imports)
+        run: |
+          git config user.name "recipe-book-bot"
+          git config user.email "actions@users.noreply.github.com"
+
       - name: Run the recipe agent
+        id: agent
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -67,15 +74,15 @@ jobs:
         run: |
           if [ -n "$INPUT_URLS" ]; then
             printf '%s\n' "$INPUT_URLS" > "$RUNNER_TEMP/links.txt"
-            python scripts/agent.py --file "$RUNNER_TEMP/links.txt" --added-by "$INPUT_ADDED_BY"
+            python scripts/agent.py --file "$RUNNER_TEMP/links.txt" --added-by "$INPUT_ADDED_BY" --commit-every 10
           else
-            python scripts/agent.py
+            # New links from the form first, then up to ~45 minutes of the bulk import list.
+            python scripts/agent.py --import-queue --time-budget 2700 --commit-every 10
           fi
 
       - name: Commit and push
+        if: always()
         run: |
-          git config user.name "recipe-book-bot"
-          git config user.email "actions@users.noreply.github.com"
           git add data/ docs/
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
           git commit -m "Add recipes ($(date -u +'%Y-%m-%d %H:%M UTC'))"
@@ -85,3 +92,9 @@ jobs:
             sleep $((RANDOM % 5 + 1))
           done
           exit 1
+
+      - name: Continue the import in a fresh run
+        if: steps.agent.outputs.import_remaining != '' && steps.agent.outputs.import_remaining != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run recipes.yml --repo "$GITHUB_REPOSITORY"

@@ -138,3 +138,58 @@ def transcribe(video):
     except Exception as e:  # no audio track, corrupt audio, etc.
         print(f"  transcription skipped: {e}")
         return ""
+
+
+def fetch_webpage(url, workdir):
+    """Recipe blogs and other web pages: pull the recipe text (JSON-LD when present) and main photo."""
+    import html as htmlmod
+    import re
+    import requests
+    workdir = Path(workdir)
+    workdir.mkdir(parents=True, exist_ok=True)
+    try:
+        r = requests.get(url, timeout=30, headers={
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 "
+                          "(KHTML, like Gecko) Version/17.0 Safari/605.1.15"})
+        r.raise_for_status()
+    except Exception as e:
+        raise MediaError(f"Couldn't open the page: {e}") from e
+    page = r.text
+
+    def og(prop):
+        m = re.search(rf'<meta[^>]+(?:property|name)=["\']{prop}["\'][^>]+content=["\']([^"\']+)', page, re.I) \
+            or re.search(rf'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']{prop}["\']', page, re.I)
+        return htmlmod.unescape(m.group(1)) if m else ""
+
+    recipe_ld = ""
+    for block in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page, re.S | re.I):
+        if '"Recipe"' in block:
+            recipe_ld = block.strip()[:15000]
+            break
+    text = re.sub(r"<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", page, flags=re.S | re.I)
+    text = htmlmod.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", text))).strip()
+
+    thumb = None
+    img_url = og("og:image")
+    if img_url:
+        try:
+            img = requests.get(requests.compat.urljoin(url, img_url), timeout=30)
+            img.raise_for_status()
+            thumb = workdir / "page_image"
+            thumb.write_bytes(img.content)
+        except Exception:
+            thumb = None
+    if not thumb:
+        raise MediaError("The page had no photo to use as a cover.")
+    title = og("og:title") or (re.search(r"<title>(.*?)</title>", page, re.S | re.I) or [None, ""])[1]
+    meta = {
+        "title": htmlmod.unescape(title).strip(),
+        "description": (f"Structured recipe data from the page:\n{recipe_ld}\n\n" if recipe_ld else "")
+                       + f"Page text:\n{text[:12000]}",
+        "uploader": og("og:site_name") or requests.utils.urlparse(url).netloc,
+        "uploader_url": "",
+        "duration": 0,
+        "webpage_url": r.url,
+        "platform": "Web",
+    }
+    return {"meta": meta, "video": None, "thumbnail": thumb, "subtitles": ""}

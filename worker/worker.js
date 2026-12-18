@@ -5,9 +5,6 @@
 // Secrets (set with `wrangler secret put`): PASSCODE, GITHUB_TOKEN
 // Vars (wrangler.toml): REPO, ALLOWED_ORIGIN
 
-const HOSTS = ["tiktok.com", "tiktokv.com", "instagram.com", "facebook.com", "fb.watch", "fb.com",
-               "youtube.com", "youtu.be", "pinterest.com", "pin.it"];
-
 function cors(env) {
   return {
     "Access-Control-Allow-Origin": env.ALLOWED_ORIGIN || "*",
@@ -36,9 +33,8 @@ export default {
 
     let url;
     try { url = new URL((data.url || "").trim()); } catch { return reply(env, 400, { error: "That doesn't look like a link." }); }
-    const host = url.hostname.toLowerCase();
-    if (!HOSTS.some(h => host === h || host.endsWith("." + h))) {
-      return reply(env, 400, { error: "Paste a TikTok, Instagram, Facebook or YouTube link." });
+    if (!["http:", "https:"].includes(url.protocol)) {
+      return reply(env, 400, { error: "That doesn't look like a link." });
     }
     const who = String(data.added_by || "").slice(0, 40).replace(/[^\w .'-]/g, "");
 

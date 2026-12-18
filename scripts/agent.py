@@ -74,6 +74,10 @@ def flag_issue(number, comment):
 
 # ---------- one link -> one recipe ----------
 
+class NotARecipe(Exception):
+    pass
+
+
 def next_seq(recipes):
     return max((r["seq"] for r in recipes), default=0) + 1
 
@@ -98,8 +102,13 @@ def process(url, added_by, recipes):
     work.mkdir(parents=True)
 
     print(f"  downloading {url}")
-    dl = media.download(url, work)
+    dl = media.download(url, work) if host_allowed(url) else media.fetch_webpage(url, work)
     meta = dl["meta"]
+    resolved = normalize_url(meta["webpage_url"]) if meta.get("webpage_url") else norm
+    for r in recipes:
+        if resolved in (r["source_url_normalized"], normalize_url(r["source_url"])):
+            shutil.rmtree(work, ignore_errors=True)
+            return "duplicate", r
     if dl["video"]:
         frames = media.extract_frames(dl["video"], work)
         print(f"  {len(frames)} frames, transcribing")
@@ -107,13 +116,15 @@ def process(url, added_by, recipes):
     else:  # photo post: use the picture as the only frame
         thumb = work / "thumb.jpg"
         from PIL import Image
-        Image.open(dl["thumbnail"]).convert("RGB").save(thumb, quality=90)
+        im = Image.open(dl["thumbnail"]).convert("RGB")
+        im.thumbnail((1600, 1600))
+        im.save(thumb, quality=90)
         frames, transcript = [(0.0, thumb)], ""
 
     print("  asking Claude for the recipe")
     rec = ai.extract_recipe(meta, transcript, dl["subtitles"], frames)
     if not rec["is_recipe"]:
-        raise ValueError(f"This doesn't look like a recipe: {rec['not_recipe_reason']}")
+        raise NotARecipe(rec["not_recipe_reason"])
 
     seq = next_seq(recipes)
     rid = f"{seq:04d}-{slugify(rec['title'], 50)}"
@@ -167,54 +178,149 @@ def clear_failure(url):
     save_json(FAILED_FILE, [f for f in failed if f["url"] != url])
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("urls", nargs="*")
-    ap.add_argument("--file")
-    ap.add_argument("--added-by", default="")
-    ap.add_argument("--no-build", action="store_true")
-    args = ap.parse_args()
+IMPORT_QUEUE = ROOT / "data" / "import" / "queue.tsv"      # url<TAB>added_by, oldest first
+IMPORT_LOG = ROOT / "data" / "import" / "attempted.tsv"    # url<TAB>result<TAB>detail
 
-    queue = [{"url": u, "added_by": args.added_by, "issue": None} for u in args.urls]
-    if args.file:
-        queue += [{"url": l.strip(), "added_by": args.added_by, "issue": None}
-                  for l in Path(args.file).read_text().splitlines() if l.strip().startswith("http")]
-    if not queue:
-        queue = issue_queue()
-    print(f"{len(queue)} link(s) to process")
 
-    site = CONFIG["site_url"].rstrip("/")
-    recipes = load_recipes()
-    for item in queue:
-        url, who, issue = item["url"], item["added_by"], item["issue"]
-        print(f"- {url or '(no link found)'}")
-        if not url or not host_allowed(url):
-            flag_issue(issue, "I couldn't find a TikTok, Instagram, Facebook or YouTube link in this.")
-            continue
-        try:
-            status, recipe = process(url, who, recipes)
-            if status == "duplicate":
-                print(f"  already in the book as {recipe['id']}")
-                close_issue(issue, f"Already in the book: [{recipe['title']}]({site}/recipe/{recipe['id']}.html)")
-            else:
-                recipes.append(recipe)
-                clear_failure(url)
-                print(f"  added {recipe['id']} ({recipe['category']})")
-                close_issue(issue, f"Added: [{recipe['title']}]({site}/recipe/{recipe['id']}.html) in {recipe['category']}")
-        except Exception as e:
-            traceback.print_exc()
-            reason = str(e).splitlines()[0] if str(e) else e.__class__.__name__
-            record_failure(url, who, reason)
-            flag_issue(issue, f"I couldn't turn this into a recipe.\n\n> {reason}")
+def import_pending():
+    if not IMPORT_QUEUE.exists():
+        return []
+    done = set()
+    if IMPORT_LOG.exists():
+        done = {l.split("\t")[0] for l in IMPORT_LOG.read_text().splitlines() if l.strip()}
+    out = []
+    for line in IMPORT_QUEUE.read_text().splitlines():
+        parts = line.split("\t")
+        if parts and parts[0].startswith("http") and parts[0] not in done:
+            out.append({"url": parts[0], "added_by": parts[1] if len(parts) > 1 else "",
+                        "issue": None, "import": True})
+    return out
 
-    if args.no_build:
-        return
+
+def log_import(url, result, detail=""):
+    IMPORT_LOG.parent.mkdir(parents=True, exist_ok=True)
+    with IMPORT_LOG.open("a") as f:
+        f.write(f"{url}\t{result}\t{detail.replace(chr(9), ' ').replace(chr(10), ' ')[:300]}\n")
+
+
+def rebuild():
     import volumes
     import build_site
     import build_pdf
     volumes.update()
     build_pdf.build_all()   # PDFs first so the volumes page can link them
     build_site.build()
+
+
+def commit_push(message):
+    """Used by the GitHub Action so long imports save their work in chunks."""
+    import subprocess
+    def git(*a, check=True):
+        return subprocess.run(["git", *a], cwd=ROOT, check=check, capture_output=True, text=True)
+    git("add", "data/", "docs/")
+    if git("diff", "--cached", "--quiet", check=False).returncode == 0:
+        return
+    git("commit", "-m", message)
+    for _ in range(5):
+        if git("push", check=False).returncode == 0:
+            print(f"  pushed: {message}")
+            return
+        git("pull", "--rebase", "-X", "theirs", "origin", "main", check=False)
+    raise RuntimeError("Couldn't push to GitHub")
+
+
+def handle(item, recipes, site):
+    url, who, issue = item["url"], item["added_by"], item["issue"]
+    is_import = item.get("import")
+    print(f"- {url or '(no link found)'}")
+    if not url:
+        flag_issue(issue, "I couldn't find a link in this.")
+        return False
+    try:
+        status, recipe = process(url, who, recipes)
+        if status == "duplicate":
+            print(f"  already in the book as {recipe['id']}")
+            close_issue(issue, f"Already in the book: [{recipe['title']}]({site}/recipe/{recipe['id']}.html)")
+            if is_import:
+                log_import(url, "duplicate", recipe["id"])
+            return False
+        recipes.append(recipe)
+        clear_failure(url)
+        print(f"  added {recipe['id']} ({recipe['category']})")
+        close_issue(issue, f"Added: [{recipe['title']}]({site}/recipe/{recipe['id']}.html) in {recipe['category']}")
+        if is_import:
+            log_import(url, "added", recipe["id"])
+        return True
+    except NotARecipe as e:
+        print(f"  skipped, not a recipe: {e}")
+        if is_import:
+            log_import(url, "not_recipe", str(e))
+        else:
+            record_failure(url, who, f"This doesn't look like a recipe: {e}")
+            flag_issue(issue, f"This doesn't look like a recipe.\n\n> {e}")
+    except Exception as e:
+        traceback.print_exc()
+        reason = str(e).splitlines()[0] if str(e) else e.__class__.__name__
+        if is_import:
+            log_import(url, "failed", reason)
+        else:
+            record_failure(url, who, reason)
+            flag_issue(issue, f"I couldn't turn this into a recipe.\n\n> {reason}")
+    return False
+
+
+def main():
+    import time
+    ap = argparse.ArgumentParser()
+    ap.add_argument("urls", nargs="*")
+    ap.add_argument("--file")
+    ap.add_argument("--added-by", default="")
+    ap.add_argument("--no-build", action="store_true")
+    ap.add_argument("--import-queue", action="store_true",
+                    help="also work through data/import/queue.tsv")
+    ap.add_argument("--time-budget", type=int, default=0, help="seconds; stop starting new links after this")
+    ap.add_argument("--commit-every", type=int, default=0, help="rebuild, commit and push every N new recipes")
+    args = ap.parse_args()
+    started = time.time()
+
+    queue = [{"url": u, "added_by": args.added_by, "issue": None} for u in args.urls]
+    if args.file:
+        queue += [{"url": l.strip(), "added_by": args.added_by, "issue": None}
+                  for l in Path(args.file).read_text().splitlines() if l.strip().startswith("http")]
+    if not args.urls and not args.file:
+        queue = issue_queue()
+    live = len(queue)
+    if args.import_queue:
+        queue += import_pending()
+    print(f"{len(queue)} link(s) to process ({live} new, {len(queue) - live} from the import list)")
+
+    site = CONFIG["site_url"].rstrip("/")
+    recipes = load_recipes()
+    since_commit = 0
+    for n, item in enumerate(queue):
+        if args.time_budget and time.time() - started > args.time_budget and item.get("import"):
+            print("Time budget used up; the rest continues in the next run.")
+            break
+        if handle(item, recipes, site):
+            since_commit += 1
+        if item.get("import"):
+            time.sleep(3)  # be gentle with Instagram/Facebook
+        if args.commit_every and (since_commit >= args.commit_every or
+                                  (item.get("import") and (n + 1) % (args.commit_every * 3) == 0)):
+            rebuild()
+            commit_push(f"Add recipes ({len(recipes)} total)")
+            since_commit = 0
+
+    if args.no_build:
+        return
+    rebuild()
+    if args.commit_every:
+        commit_push(f"Add recipes ({len(recipes)} total)")
+    remaining = len(import_pending()) if args.import_queue else 0
+    print(f"IMPORT_REMAINING={remaining}")
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"import_remaining={remaining}\n")
 
 
 if __name__ == "__main__":
