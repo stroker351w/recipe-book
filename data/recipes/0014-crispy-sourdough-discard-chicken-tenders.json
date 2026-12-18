@@ -1,0 +1,57 @@
+{
+  "id": "0014-crispy-sourdough-discard-chicken-tenders",
+  "seq": 14,
+  "title": "Crispy Sourdough Discard Chicken Tenders",
+  "description": "Golden, crispy pan-fried chicken tenders coated in a savory, herb-flecked sourdough discard batter. A kid-friendly favorite that puts leftover starter to delicious use.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Batter",
+      "items": [
+        "1 cup sourdough discard",
+        "1 cup milk, plus more as needed to thin",
+        "1 cup all-purpose flour",
+        "1 tsp baking powder",
+        "2 tsp garlic powder",
+        "1 tsp onion powder",
+        "1 tsp cayenne pepper",
+        "2 tsp dried parsley",
+        "2 tsp salt",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Chicken & Frying",
+      "items": [
+        "~1 1/2 lb boneless skinless chicken breasts, cut into 1-inch strips",
+        "1 1/2 cups avocado oil or beef tallow, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "In a large bowl, whisk together the sourdough discard, milk, flour, baking powder, garlic powder, onion powder, cayenne, parsley, salt and pepper until smooth.",
+    "Add a splash more milk if the batter is too thick to coat evenly.",
+    "Heat the avocado oil or tallow in a cast iron skillet over medium-high heat until shimmering.",
+    "Dip the chicken strips into the batter, letting excess drip off.",
+    "Fry the chicken in batches for about 3 minutes per side, until golden brown and the internal temperature reaches 165°F.",
+    "Transfer to a paper towel-lined plate to drain.",
+    "Serve hot with ranch or ketchup."
+  ],
+  "tips": [
+    "The same batter works for zucchini sticks or mozzarella sticks; fry until golden on both sides.",
+    "Make a big batch and freeze the cooked tenders, then reheat in the air fryer as needed.",
+    "Don't crowd the pan so the coating stays crispy."
+  ],
+  "creator": "Abbie Flake (@theflakehomestead)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DDuUt5PPKIx/",
+  "source_url_normalized": "https://instagram.com/reel/DDuUt5PPKIx",
+  "submitted_url": "https://www.instagram.com/reel/DDuUt5PPKIx/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:36:18+00:00",
+  "cover": "media/0014-crispy-sourdough-discard-chicken-tenders.jpg",
+  "qr": "media/0014-crispy-sourdough-discard-chicken-tenders-qr.svg"
+}

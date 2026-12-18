@@ -1,0 +1,73 @@
+{
+  "id": "0018-mozzarella-stuffed-arancini-with-vodka-sauce",
+  "seq": 18,
+  "title": "Mozzarella-Stuffed Arancini with Vodka Sauce",
+  "description": "Crispy, golden risotto balls with a melty fresh mozzarella center, served over a creamy tomato vodka sauce with fresh basil. A showstopping Italian appetizer that's easier than it looks.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "1 hr 15 min",
+  "ingredients": [
+    {
+      "section": "Vodka Sauce",
+      "items": [
+        "~2 tbsp olive oil",
+        "~1/2 yellow onion, finely diced",
+        "~4 cloves garlic, finely minced",
+        "~1/2 tsp red chili flakes",
+        "~1/4 cup vodka",
+        "~1 (28 oz) can crushed tomatoes",
+        "Salt and pepper, to taste",
+        "~1/2 cup heavy cream",
+        "~4 leaves fresh basil, chopped"
+      ]
+    },
+    {
+      "section": "Arancini",
+      "items": [
+        "~1 tbsp olive oil",
+        "~1 1/2 cups Arborio (Italian) rice",
+        "~4 cups water, added gradually",
+        "~1/2 cup grated Parmigiano-Reggiano",
+        "Salt and pepper, to taste",
+        "~4 oz fresh mozzarella, cut into small cubes",
+        "~2 large eggs, beaten",
+        "~1 1/2 cups breadcrumbs",
+        "~4 cups neutral oil, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat olive oil in a large skillet over medium heat.",
+    "Add the onion and cook until softened, about 4 minutes.",
+    "Add the garlic and cook until fragrant, about 1 minute.",
+    "Stir in the chili flakes, then pour in the vodka and let it cook off for 1 to 2 minutes.",
+    "Add the crushed tomatoes and season with salt and pepper; simmer about 10 minutes.",
+    "Stir in the heavy cream and a little fresh basil, then keep warm on low.",
+    "For the rice, heat olive oil in a saucepan over medium heat and toast the rice for 1 to 2 minutes.",
+    "Add water a ladle at a time, stirring often, until the rice is creamy and tender, about 20 minutes.",
+    "Season with salt and pepper and stir in the Parmigiano.",
+    "Spread the rice on a sheet pan and refrigerate overnight.",
+    "Place the chilled rice in the freezer for 45 minutes to firm up.",
+    "Scoop a handful of rice, press a few cubes of mozzarella into the center, and roll into a tight ball.",
+    "Dip each ball in beaten egg, then roll in breadcrumbs to coat.",
+    "Heat frying oil to 350°F in a deep pot.",
+    "Fry the arancini 2 to 3 minutes, flip, and fry another 2 to 3 minutes until deep golden brown.",
+    "Drain on a wire rack.",
+    "Spoon vodka sauce onto plates and set the arancini on top to serve."
+  ],
+  "tips": [
+    "Chilling the risotto overnight and then freezing it for 45 minutes makes the balls much easier to shape and helps them hold together in the fryer.",
+    "No vodka? Use hot chili flakes for extra kick, or simply skip the vodka.",
+    "Keep hands slightly wet when rolling the rice to prevent sticking."
+  ],
+  "creator": "QCP (itsqcp)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DB_yghCv5lW/",
+  "source_url_normalized": "https://instagram.com/reel/DB_yghCv5lW",
+  "submitted_url": "https://www.instagram.com/reel/DB_yghCv5lW/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:37:35+00:00",
+  "cover": "media/0018-mozzarella-stuffed-arancini-with-vodka-sauce.jpg",
+  "qr": "media/0018-mozzarella-stuffed-arancini-with-vodka-sauce-qr.svg"
+}

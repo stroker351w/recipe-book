@@ -1,0 +1,49 @@
+{
+  "id": "0016-sourdough-discard-meatballs",
+  "seq": 16,
+  "title": "Sourdough Discard Meatballs",
+  "description": "Tender, herby skillet meatballs bound with sourdough discard instead of breadcrumbs, a smart way to use what's already in your starter jar. Brown them in cast iron and enjoy as-is or drop them into soup.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~1 lb ground meat (beef, pork or a mix)",
+        "~1/4 cup sourdough discard, from a healthy established starter",
+        "~1 large egg",
+        "~2 tbsp fresh parsley, finely chopped",
+        "~1 tsp dried Italian herbs",
+        "~2 cloves garlic, minced",
+        "~1 tsp kosher salt",
+        "~1/2 tsp black pepper",
+        "~1 tbsp olive oil, for the pan"
+      ]
+    }
+  ],
+  "steps": [
+    "Combine the ground meat, egg, parsley, dried herbs, garlic, salt and pepper in a bowl.",
+    "Drizzle in a little sourdough discard and mix gently with your hands.",
+    "Check whether the mixture holds its shape; add more discard a little at a time only if needed.",
+    "Heat the oil in a cast iron skillet over medium heat.",
+    "Scoop the mixture into roughly 1 1/2-inch balls and place them in the skillet.",
+    "Cook, turning occasionally, until browned on all sides and cooked through, about 10 to 15 minutes.",
+    "Serve as-is or add the meatballs to soup."
+  ],
+  "tips": [
+    "Discard adds both flour (to bind) and water (to moisten), so add a little, mix, and check that the meatballs hold their shape before adding more.",
+    "Cook the meatballs fully so the raw flour in the discard is cooked through.",
+    "The same swap works for burgers and meatloaf in place of breadcrumbs or flour."
+  ],
+  "creator": "Roselle Blore • FLEX Sourdough",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DE3zSrztNju/",
+  "source_url_normalized": "https://instagram.com/reel/DE3zSrztNju",
+  "submitted_url": "https://www.instagram.com/reel/DE3zSrztNju/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:36:51+00:00",
+  "cover": "media/0016-sourdough-discard-meatballs.jpg",
+  "qr": "media/0016-sourdough-discard-meatballs-qr.svg"
+}

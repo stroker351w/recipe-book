@@ -1,0 +1,44 @@
+{
+  "id": "0013-small-batch-sourdough-starter-maintenance-1-4-4-fe",
+  "seq": 13,
+  "title": "Small-Batch Sourdough Starter Maintenance (1:4:4 Feeding)",
+  "description": "A tidy, low-waste way to keep an established sourdough starter happy with daily feedings, using just a gram of starter in a tiny jar. It produces almost no discard and builds a strong, bubbly starter you can scale up whenever it's time to bake.",
+  "category": "Breads & Baking",
+  "servings": "About 9 g starter",
+  "prep_time": "5 min",
+  "cook_time": "0 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 g established sourdough starter (~1/4 tsp)",
+        "4 g flour (~1 1/2 tsp)",
+        "4 g water (~3/4 tsp)"
+      ]
+    }
+  ],
+  "steps": [
+    "Set a small jar on a kitchen scale and tare it.",
+    "Remove all but 1 gram of starter from the jar.",
+    "Add 4 grams of flour and 4 grams of water for a 1:4:4 feeding ratio.",
+    "Stir thoroughly until no dry flour remains, scraping down the sides of the jar.",
+    "Mark the starter's level with a rubber band so you can track its rise.",
+    "Cover with the lid and leave at room temperature until the next daily feeding.",
+    "Repeat the feeding each day, keeping only 1 gram of starter.",
+    "When you want to bake, plan ahead and skip the discard, feeding successively larger amounts to build up the starter you need, moving it into a bigger jar as it grows."
+  ],
+  "tips": [
+    "This method is only for established starters, not for creating a brand-new starter.",
+    "Feeding at a higher ratio like 1:4:4 (or even 1:10:10) strengthens the starter and stretches the time between feedings, since there is more food for the yeast and bacteria.",
+    "If you regularly bake with discard, a larger starter may still make sense, since repurposing discard isn't wasteful."
+  ],
+  "creator": "Stella Navarro-Kim (@stellanspice)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DEP9Mt_J_53/",
+  "source_url_normalized": "https://instagram.com/reel/DEP9Mt_J_53",
+  "submitted_url": "https://www.instagram.com/reel/DEP9Mt_J_53/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:36:03+00:00",
+  "cover": "media/0013-small-batch-sourdough-starter-maintenance-1-4-4-fe.jpg",
+  "qr": "media/0013-small-batch-sourdough-starter-maintenance-1-4-4-fe-qr.svg"
+}
