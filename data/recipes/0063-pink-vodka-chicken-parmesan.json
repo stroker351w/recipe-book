@@ -1,0 +1,80 @@
+{
+  "id": "0063-pink-vodka-chicken-parmesan",
+  "seq": 63,
+  "title": "Pink Vodka Chicken Parmesan",
+  "description": "Crispy breaded chicken cutlets baked under a creamy pink vodka sauce and bubbling mozzarella, served over tender fettuccine. A cozy, restaurant-style dinner that's perfect for date night at home.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "25 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~2 large boneless skinless chicken breasts, halved horizontally into thin cutlets",
+        "~1 cup all-purpose flour",
+        "~3 large eggs, beaten",
+        "~2 tbsp chopped fresh parsley (for egg wash)",
+        "~1 1/2 cups Italian-style breadcrumbs",
+        "~1/2 cup grated Parmesan cheese",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1 cup olive or vegetable oil, for frying"
+      ]
+    },
+    {
+      "section": "Vodka Sauce",
+      "items": [
+        "~2 tbsp butter",
+        "~1 tbsp olive oil",
+        "~2 shallots, finely diced",
+        "~4 cloves garlic, minced",
+        "~1/4 cup tomato paste",
+        "~1/4 cup vodka",
+        "~1 (28 oz) can crushed tomatoes",
+        "~3/4 cup heavy cream",
+        "~1/2 cup grated Parmesan cheese",
+        "~1/4 tsp red pepper flakes",
+        "Salt and pepper, to taste",
+        "~4 fresh basil leaves"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "~2 cups shredded mozzarella cheese",
+        "~1/4 cup grated Parmesan cheese",
+        "~2 tbsp chopped fresh parsley, for garnish",
+        "1 lb fettuccine"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F.",
+    "Set up a breading station: flour seasoned with salt and pepper in one dish, eggs beaten with parsley in a second, and breadcrumbs mixed with Parmesan in a third.",
+    "Dredge each cutlet in flour, dip in egg, then press into the breadcrumb mixture to coat.",
+    "Heat oil in a large skillet over medium-high heat and fry cutlets 3–4 minutes per side until golden brown; drain on a rack.",
+    "In a large pot, melt butter with olive oil over medium heat and sauté shallots 3 minutes until soft, then add garlic for 1 minute.",
+    "Stir in tomato paste and cook 2–3 minutes until it darkens.",
+    "Add vodka and simmer 1–2 minutes until mostly evaporated.",
+    "Add crushed tomatoes, red pepper flakes, and basil; simmer 10 minutes.",
+    "Stir in heavy cream and Parmesan until smooth and pink; season with salt and pepper.",
+    "Bring a large pot of salted water to a boil and cook fettuccine until al dente; drain and toss with some of the sauce.",
+    "Arrange cutlets in a baking dish and spoon vodka sauce over them.",
+    "Top with mozzarella and Parmesan and bake about 20 minutes until bubbly and golden in spots.",
+    "Garnish with parsley and serve over the sauced fettuccine."
+  ],
+  "tips": [
+    "Pound or slice chicken thin so it fries evenly and stays juicy.",
+    "Reserve some vodka sauce to toss with the pasta so every plate is coated."
+  ],
+  "creator": "jessie (@jesscostantino)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DGetewdgS9X/",
+  "source_url_normalized": "https://instagram.com/reel/DGetewdgS9X",
+  "submitted_url": "https://www.instagram.com/reel/DGetewdgS9X/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:53:19+00:00",
+  "cover": "media/0063-pink-vodka-chicken-parmesan.jpg",
+  "qr": "media/0063-pink-vodka-chicken-parmesan-qr.svg"
+}

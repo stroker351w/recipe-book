@@ -1,0 +1,67 @@
+{
+  "id": "0068-griddle-birria-tacos-with-consomme",
+  "seq": 68,
+  "title": "Griddle Birria Tacos with Consommé",
+  "description": "Tender beef simmered in a spicy dried-chile broth, tucked into consommé-dipped corn tortillas with melty cheese, and crisped on a flat-top griddle. Serve them with cups of the rich consommé for dipping.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "3 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Birria",
+      "items": [
+        "~3 lb beef chuck roast, cut into large chunks",
+        "~1 tsp salt, plus more to taste",
+        "~4 cups beef broth",
+        "~1 tbsp olive oil",
+        "~4 dried guajillo chiles, stemmed and seeded",
+        "~2 dried ancho chiles, stemmed and seeded",
+        "~4 dried chiles de árbol (more for extra heat)",
+        "~2 Roma tomatoes, quartered",
+        "~1/2 white onion, roughly chopped",
+        "~4 cloves garlic",
+        "~1 tsp ground cumin",
+        "~1 tsp dried oregano",
+        "~2 bay leaves"
+      ]
+    },
+    {
+      "section": "Tacos",
+      "items": [
+        "~16 small corn tortillas",
+        "~2 cups shredded Oaxaca or mozzarella cheese",
+        "~1/2 white onion, finely diced",
+        "~1/2 cup cilantro, chopped (optional)",
+        "~2 tbsp oil, for the griddle"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the beef with salt and place it in a large pot with the beef broth; bring to a simmer over medium heat.",
+    "Heat the olive oil in a skillet over medium heat and toast the dried chiles for 1 to 2 minutes until fragrant, without burning.",
+    "Add the tomatoes, onion and garlic to the skillet with a splash of water and cook for 5 to 8 minutes until softened.",
+    "Transfer the chile mixture to a blender with the cumin, oregano and about 1 cup of broth from the pot; blend until smooth.",
+    "Pour the sauce into the pot with the beef, add the bay leaves, cover and simmer on low for 3 hours until the beef is fall-apart tender.",
+    "Remove the beef, shred it with two forks and keep the consommé warm in the pot.",
+    "Preheat a flat-top griddle over medium heat and lightly oil it.",
+    "Dip each tortilla in the fat and consommé from the top of the pot and lay it on the griddle.",
+    "Top each tortilla with cheese and shredded beef, then sprinkle with onion and cilantro if using.",
+    "Fold the tortillas in half and cook 2 to 3 minutes per side, pressing with a spatula, until golden and crisp at the edges.",
+    "Serve the tacos hot with small bowls of warm consommé for dipping."
+  ],
+  "tips": [
+    "The creator substituted extra peppers of a different kind for one she was missing, which made the tacos very spicy; adjust the chiles de árbol to your heat preference.",
+    "Corn tortillas dipped in consommé tend to come out soft; give them longer on the griddle for crispier tacos, or try flour tortillas.",
+    "Cilantro is optional; the creator leaves it out."
+  ],
+  "creator": "toribreen93",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7322280091659193646/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7322280091659193646",
+  "submitted_url": "https://www.tiktokv.com/share/video/7322280091659193646/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:55:10+00:00",
+  "cover": "media/0068-griddle-birria-tacos-with-consomme.jpg",
+  "qr": "media/0068-griddle-birria-tacos-with-consomme-qr.svg"
+}

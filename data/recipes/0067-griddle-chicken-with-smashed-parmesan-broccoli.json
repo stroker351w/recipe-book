@@ -1,0 +1,54 @@
+{
+  "id": "0067-griddle-chicken-with-smashed-parmesan-broccoli",
+  "seq": 67,
+  "title": "Griddle Chicken with Smashed Parmesan Broccoli",
+  "description": "Seasoned chicken breasts seared on a hot griddle alongside crispy, cheesy smashed broccoli. It's a simple, satisfying dinner that comes together in about 20 minutes.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~2 lb boneless skinless chicken breasts (about 4-5 thin breasts or cutlets)",
+        "~2 tbsp vegetable oil, divided",
+        "~2 tsp all-purpose chicken seasoning or garlic-pepper seasoning blend",
+        "~1/2 tsp salt"
+      ]
+    },
+    {
+      "section": "Smashed Broccoli",
+      "items": [
+        "~1 lb broccoli florets",
+        "~1 cup grated Parmesan cheese, divided",
+        "Salt and pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat a griddle or large skillet over medium-high heat and coat the surface with ~1 tbsp vegetable oil.",
+    "Season the chicken generously on all sides with the seasoning blend and salt.",
+    "Lay the chicken on the hot griddle and cook 5-7 minutes per side, flipping occasionally, until browned and an instant-read thermometer reads 165°F.",
+    "Meanwhile, steam the broccoli florets for 3-4 minutes, until just tender, then drain well.",
+    "Spread the remaining oil on another part of the griddle, add the broccoli, and lay a sheet of parchment over it.",
+    "Press down firmly with a burger press or heavy flat object to smash the florets flat.",
+    "Remove the parchment and sprinkle the broccoli generously with Parmesan cheese.",
+    "Cook 2-3 minutes until the cheese crisps on the bottom, then flip, top with more Parmesan, and cook another 2-3 minutes until golden.",
+    "Transfer the chicken and smashed broccoli to a board and serve hot."
+  ],
+  "tips": [
+    "Smash the broccoli under parchment paper so it doesn't stick to the press.",
+    "Use an instant-read thermometer to check each piece of chicken; thinner pieces will finish before thicker ones.",
+    "Avocado oil works in place of vegetable oil for a higher smoke point."
+  ],
+  "creator": "toribreen93",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7459567914912435499/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7459567914912435499",
+  "submitted_url": "https://www.tiktokv.com/share/video/7459567914912435499/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:54:47+00:00",
+  "cover": "media/0067-griddle-chicken-with-smashed-parmesan-broccoli.jpg",
+  "qr": "media/0067-griddle-chicken-with-smashed-parmesan-broccoli-qr.svg"
+}

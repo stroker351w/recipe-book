@@ -1,0 +1,66 @@
+{
+  "id": "0059-mozzarella-in-carrozza-with-pancetta-sun-dried-pep",
+  "seq": 59,
+  "title": "Mozzarella in Carrozza with Pancetta, Sun-Dried Peppers and Spicy Tomato Sauce",
+  "description": "A golden, crunchy fried mozzarella sandwich from Campania and Lazio, stuffed with crispy pancetta, sun-dried peppers and fresh basil. It is fried in extra virgin olive oil and served over a spicy garlic tomato sauce with a snowfall of grated cheese.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "25 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Sandwiches",
+      "items": [
+        "8 slices soft white sandwich bread",
+        "~1 lb fresh mozzarella, sliced about 1/4 inch thick",
+        "~8 slices pancetta",
+        "~1/2 cup sun-dried peppers in oil, drained",
+        "~12 fresh basil leaves",
+        "~1/2 cup all-purpose flour",
+        "~3 large eggs, beaten",
+        "~1 1/2 cups breadcrumbs",
+        "~2 cups extra virgin olive oil, for frying",
+        "~1/2 cup finely grated Parmigiano-Reggiano or Pecorino, for serving"
+      ]
+    },
+    {
+      "section": "Spicy Tomato Sauce",
+      "items": [
+        "~3 tbsp extra virgin olive oil",
+        "~4 cloves garlic, thinly sliced",
+        "~1/2 tsp red pepper flakes",
+        "~1 (24 oz) bottle tomato passata",
+        "~1 sprig dried oregano, or 1/2 tsp dried oregano",
+        "Salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the pancetta in a skillet over medium heat until crispy, about 5-8 minutes; set aside.",
+    "Press the mozzarella slices between paper towels to remove excess moisture.",
+    "Lay out 4 slices of bread and top each with mozzarella, pancetta, sun-dried peppers and basil.",
+    "Cover with the remaining bread slices and press down firmly.",
+    "Trim off the crusts to make neat, sealed squares.",
+    "Dredge each sandwich in flour, dip in beaten egg, then coat completely in breadcrumbs, covering the sides too.",
+    "For the sauce, warm olive oil in a skillet over medium heat and cook the garlic and red pepper flakes until the garlic is golden, about 2 minutes.",
+    "Pour in the passata, add oregano and salt, and simmer over medium-low heat for about 15 minutes.",
+    "Heat about 1 inch of olive oil in a deep pan over medium heat to about 350°F.",
+    "Fry the sandwiches, spooning hot oil over the tops, until deep golden, about 2-3 minutes per side.",
+    "Drain on paper towels, then cut into strips or triangles.",
+    "Spoon the tomato sauce onto a platter, arrange the sandwiches on top, and finish with grated cheese."
+  ],
+  "tips": [
+    "Press the mozzarella before assembling so excess moisture does not make the bread soggy or burst the coating.",
+    "Make sure the breadcrumb coating fully encapsulates the sandwich, sides included, so the cheese stays sealed inside while frying.",
+    "For a classic Neapolitan version, use only buffalo mozzarella. A Roman version adds anchovies or ham."
+  ],
+  "creator": "christian petroni",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DF-rkmfub41/",
+  "source_url_normalized": "https://instagram.com/reel/DF-rkmfub41",
+  "submitted_url": "https://www.instagram.com/reel/DF-rkmfub41/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:51:29+00:00",
+  "cover": "media/0059-mozzarella-in-carrozza-with-pancetta-sun-dried-pep.jpg",
+  "qr": "media/0059-mozzarella-in-carrozza-with-pancetta-sun-dried-pep-qr.svg"
+}

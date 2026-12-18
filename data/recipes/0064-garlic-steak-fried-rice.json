@@ -1,0 +1,73 @@
+{
+  "id": "0064-garlic-steak-fried-rice",
+  "seq": 64,
+  "title": "Garlic Steak Fried Rice",
+  "description": "Crispy golden garlic, tender velveted steak and day-old rice tossed in a savory soy-oyster sauce, finished with a runny fried egg. A garlic lover's dream that comes together in one small pot.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "2",
+  "prep_time": "20 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Steak",
+      "items": [
+        "~8 oz steak of choice (such as flank or sirloin), cut into bite-size pieces",
+        "~1 tsp cornstarch",
+        "~1/4 tsp baking soda",
+        "~1/2 tsp onion powder",
+        "~1 tbsp soy sauce",
+        "~1 tsp oyster sauce"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "~1 tbsp soy sauce",
+        "~1 tbsp oyster sauce",
+        "~1 tsp fish sauce",
+        "~1 tsp rice vinegar",
+        "~1 tsp sesame oil"
+      ]
+    },
+    {
+      "section": "Fried Rice",
+      "items": [
+        "~1 head garlic (about 12 cloves), finely minced",
+        "~1/4 cup neutral frying oil, divided",
+        "~3 green onions, thinly sliced, whites and greens separated",
+        "~1 red chile pepper, thinly sliced",
+        "~2 cups day-old cooked rice",
+        "1 egg"
+      ]
+    }
+  ],
+  "steps": [
+    "Peel and finely mince the garlic.",
+    "Cut the steak into bite-size pieces and place in a bowl.",
+    "Sprinkle the steak with cornstarch, baking soda and onion powder, then add soy sauce and oyster sauce and massage to coat; let rest while you prep.",
+    "Slice the green onions and the chile pepper.",
+    "Heat a little oil in a pan over high heat and sear the steak until browned outside but still pink inside, about 1 to 2 minutes per side; set aside.",
+    "Add the remaining oil and the minced garlic to a pan over medium-low heat and fry, stirring often, until golden and crispy, about 5 to 7 minutes; scoop out some crispy garlic for topping.",
+    "Stir together the soy sauce, oyster sauce, fish sauce, rice vinegar and sesame oil in a small bowl.",
+    "Fry the egg in a little oil until the white is set and the yolk is still runny; set aside.",
+    "Sauté the green onion whites and chile in the garlic oil over medium-high heat for about 30 seconds.",
+    "Add the day-old rice, breaking up clumps, and stir-fry for 2 to 3 minutes.",
+    "Pour in the sauce and toss until the rice is evenly coated and lightly toasted.",
+    "Return the steak to the pan and toss to combine.",
+    "Spoon into bowls, top with crispy garlic, green onion greens and the fried egg."
+  ],
+  "tips": [
+    "Use day-old rice so it fries up separate and doesn't turn mushy.",
+    "The baking soda and cornstarch tenderize the steak, keeping it juicy even with a fast, hot sear.",
+    "Fry the garlic low and slow and pull it as soon as it turns golden, since it goes bitter quickly once it browns."
+  ],
+  "creator": "lazypotnoodle",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7478110458596035882/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7478110458596035882",
+  "submitted_url": "https://www.tiktokv.com/share/video/7478110458596035882/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:53:41+00:00",
+  "cover": "media/0064-garlic-steak-fried-rice.jpg",
+  "qr": "media/0064-garlic-steak-fried-rice-qr.svg"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "0061-single-serve-vegan-bakery-style-chocolate-chip-coo",
+  "seq": 61,
+  "title": "Single-Serve Vegan Bakery-Style Chocolate Chip Cookie",
+  "description": "One thick, bakery-style chocolate chip cookie with crisp edges, a soft and chewy center, and pools of melted chocolate. It's made without eggs or dairy and is ready in about 20 minutes.",
+  "category": "Desserts",
+  "servings": "1",
+  "prep_time": "5 min",
+  "cook_time": "13 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "2 tbsp vegan butter, melted",
+        "~1 tbsp granulated sugar",
+        "~1 1/2 tbsp light brown sugar, packed",
+        "1 tsp dairy-free yogurt",
+        "~1/4 tsp vanilla extract",
+        "1 pinch baking soda",
+        "1 pinch sea salt",
+        "4 tbsp all-purpose flour",
+        "1 tbsp dairy-free milk",
+        "~3 tbsp vegan chocolate, a mix of chips, mini chips and chopped chocolate",
+        "flaky sea salt, for topping, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line a small baking sheet with parchment paper.",
+    "Add the melted vegan butter, granulated sugar and light brown sugar to a bowl and stir until combined.",
+    "Stir in the dairy-free yogurt and vanilla.",
+    "Add the baking soda and sea salt and mix well.",
+    "Fold in the flour and dairy-free milk until a soft dough forms.",
+    "Fold in most of the chocolate, saving a few pieces for the top.",
+    "Scoop the dough into one tall ball on the lined baking sheet and press the reserved chocolate onto the outside.",
+    "Bake at 350°F for about 13 minutes, until the edges are set and lightly golden and the center still looks soft.",
+    "Let cool a few minutes on the pan, then sprinkle with flaky sea salt and serve warm."
+  ],
+  "tips": [
+    "Use three types of vegan chocolate (chips, mini chips and chopped bar chocolate) for melty pools throughout.",
+    "Keep the dough scooped tall rather than flattened so the cookie bakes thick with crisp edges and a soft center.",
+    "Pull it from the oven while the center still looks slightly underdone. It firms up as it cools."
+  ],
+  "creator": "Britt Berlin (@the_bananadiaries)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DGnx457RmJL/",
+  "source_url_normalized": "https://instagram.com/reel/DGnx457RmJL",
+  "submitted_url": "https://www.instagram.com/reel/DGnx457RmJL/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:52:33+00:00",
+  "cover": "media/0061-single-serve-vegan-bakery-style-chocolate-chip-coo.jpg",
+  "qr": "media/0061-single-serve-vegan-bakery-style-chocolate-chip-coo-qr.svg"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "0062-spaghetti-aglio-e-olio-with-lemon-and-parsley",
+  "seq": 62,
+  "title": "Spaghetti Aglio e Olio with Lemon and Parsley",
+  "description": "A classic Italian late-night pasta of spaghetti tossed in garlicky olive oil with red pepper flakes, fresh parsley and a squeeze of lemon. It takes just a handful of pantry ingredients and comes together in about 20 minutes.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~8 oz spaghetti",
+        "~1/3 cup extra-virgin olive oil",
+        "~8 cloves garlic, peeled and thinly sliced",
+        "~1/2 tsp crushed red pepper flakes, or to taste",
+        "~1/4 cup fresh flat-leaf parsley, finely chopped",
+        "~1/2 lemon, juiced",
+        "Salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil over high heat.",
+    "Peel the garlic and slice it thinly.",
+    "Add a generous amount of olive oil to a skillet and add the sliced garlic.",
+    "Cook the garlic over medium-low heat until fragrant and lightly golden, not burnt, about 3 to 5 minutes.",
+    "Meanwhile, add the spaghetti to the boiling water and cook until al dente according to package directions.",
+    "Stir the red pepper flakes into the garlic oil.",
+    "Finely chop the parsley.",
+    "Transfer the cooked spaghetti with tongs directly into the skillet and toss in the oil until glossy, adding a splash of pasta water if needed.",
+    "Sprinkle in the chopped parsley and toss to combine.",
+    "Squeeze the lemon juice over the pasta, season with salt and toss again.",
+    "Serve immediately."
+  ],
+  "tips": [
+    "Keep the heat gentle so the garlic turns fragrant and golden without burning, which makes it bitter.",
+    "Adjust the red pepper flakes to control the heat level.",
+    "Move the pasta straight from the pot to the pan with tongs so a little starchy water helps the oil turn glossy."
+  ],
+  "creator": "Jourdain Fisher",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DGyLM57RgXQ/",
+  "source_url_normalized": "https://instagram.com/reel/DGyLM57RgXQ",
+  "submitted_url": "https://www.instagram.com/reel/DGyLM57RgXQ/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:52:58+00:00",
+  "cover": "media/0062-spaghetti-aglio-e-olio-with-lemon-and-parsley.jpg",
+  "qr": "media/0062-spaghetti-aglio-e-olio-with-lemon-and-parsley-qr.svg"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "0065-griddle-french-toast-and-bacon",
+  "seq": 65,
+  "title": "Griddle French Toast and Bacon",
+  "description": "A relaxed backyard breakfast of thick, golden French toast and crispy bacon cooked side by side on a flat-top griddle. It's an easy way to feed the whole family before a lazy day by the pool.",
+  "category": "Breakfast & Brunch",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~12 oz bacon, thick-cut",
+        "~6 slices Texas toast or brioche, thick-sliced",
+        "~4 large eggs",
+        "~3/4 cup milk",
+        "~1 tsp vanilla extract",
+        "~1 tsp ground cinnamon",
+        "~2 tbsp butter, for the griddle",
+        "Maple syrup, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the griddle to medium heat.",
+    "Lay the bacon strips on one side of the griddle and cook, flipping occasionally, until crispy, about 8 to 10 minutes.",
+    "Meanwhile, whisk the eggs, milk, vanilla and cinnamon in a shallow bowl.",
+    "Melt the butter on the other side of the griddle.",
+    "Dip each bread slice in the egg mixture, coating both sides.",
+    "Cook the bread on the buttered griddle until golden brown, about 2 to 3 minutes per side.",
+    "Move the finished French toast to a warming rack or plate to stay warm.",
+    "Transfer the crispy bacon to a rack or paper towels to drain.",
+    "Serve the French toast with bacon and maple syrup."
+  ],
+  "tips": [
+    "A warming rack set over the griddle keeps finished toast and bacon warm while the rest cooks.",
+    "Thick bread like Texas toast holds up best to the egg mixture without getting soggy."
+  ],
+  "creator": "cait.forshort",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7476946856707329326/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7476946856707329326",
+  "submitted_url": "https://www.tiktokv.com/share/video/7476946856707329326/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:54:09+00:00",
+  "cover": "media/0065-griddle-french-toast-and-bacon.jpg",
+  "qr": "media/0065-griddle-french-toast-and-bacon-qr.svg"
+}

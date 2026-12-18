@@ -1,0 +1,57 @@
+{
+  "id": "0066-mom-s-easy-ground-beef-chili",
+  "seq": 66,
+  "title": "Mom's Easy Ground Beef Chili",
+  "description": "A cozy, family-favorite chili simmered with ground beef, onion, and warm spices, perfect for a chilly fall evening. Serve it piled high with Fritos and a dollop of sour cream.",
+  "category": "Soups & Stews",
+  "servings": "6",
+  "prep_time": "10 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~2 lb ground beef",
+        "1 large yellow onion, chopped",
+        "~1 tbsp garlic powder",
+        "~3 tbsp chili powder",
+        "~1 tbsp ground cumin",
+        "~2 tbsp tomato paste",
+        "~1 cup beef broth",
+        "~2 (15 oz) cans beans or tomatoes, undrained",
+        "salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "For Serving",
+      "items": [
+        "Fritos corn chips, to taste",
+        "sour cream, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat a large Dutch oven over medium-high heat.",
+    "Add the ground beef and cook, breaking it up with a wooden spoon, until mostly browned, about 6-8 minutes.",
+    "Add the chopped onion and cook until softened, about 5 minutes.",
+    "Stir in the garlic powder, chili powder, and cumin and cook for 1 minute until fragrant.",
+    "Stir in the tomato paste until the meat is evenly coated.",
+    "Pour in the beef broth and add the canned beans or tomatoes, stirring to combine.",
+    "Bring to a simmer, cover, and reduce heat to low; simmer for at least 30 minutes, stirring occasionally.",
+    "Season with salt and pepper to taste.",
+    "Ladle into bowls and top with Fritos and sour cream."
+  ],
+  "tips": [
+    "Fritos and sour cream are the creator's favorite toppings for this chili.",
+    "A longer covered simmer deepens the flavor; leftovers taste even better the next day."
+  ],
+  "creator": "cait.forshort",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7426828629105003822/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7426828629105003822",
+  "submitted_url": "https://www.tiktokv.com/share/video/7426828629105003822/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:54:26+00:00",
+  "cover": "media/0066-mom-s-easy-ground-beef-chili.jpg",
+  "qr": "media/0066-mom-s-easy-ground-beef-chili-qr.svg"
+}
