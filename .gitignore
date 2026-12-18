@@ -9,3 +9,6 @@ worker/node_modules/
 worker/.wrangler/
 cookies.txt
 samples/
+
+# Private social media data exports (chat history). Never publish.
+exports/
