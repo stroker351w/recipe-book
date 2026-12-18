@@ -1,0 +1,48 @@
+{
+  "id": "0001-fluffy-ricotta-gnocchi",
+  "seq": 1,
+  "title": "Fluffy Ricotta Gnocchi",
+  "description": "Soft, pillowy gnocchi made from ricotta, Parmigiano, egg yolks and 00 flour, a quick and tender alternative to classic potato gnocchi. They come together in minutes and cook in just a couple more.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "25 min",
+  "cook_time": "5 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~1 lb (16 oz) whole-milk ricotta, well drained",
+        "4 large egg yolks",
+        "~1 cup grated Parmigiano-Reggiano",
+        "~2 cups 00 flour, plus more for dusting",
+        "~1/2 tsp salt",
+        "salt for the cooking water, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Place the drained ricotta in a large bowl and add the egg yolks.",
+    "Add the grated Parmigiano and mash everything together with a fork until smooth.",
+    "Turn the mixture onto a work surface, add the flour and cut it in with a bench scraper or knife until crumbly.",
+    "Gently press and knead into a soft, smooth dough, adding a little more flour only if it is too sticky.",
+    "Cut the dough into portions and roll each into a long rope about 3/4 inch thick on a lightly floured surface.",
+    "Cut the ropes into 1-inch pieces and toss them in a little flour so they do not stick.",
+    "Bring a large pot of salted water to a boil and add the gnocchi in batches.",
+    "Cook until they float to the surface, about 2 to 3 minutes, then lift them out with a slotted spoon.",
+    "Toss with your favorite sauce, such as brown butter and sage or tomato sauce, and serve."
+  ],
+  "tips": [
+    "Drain the ricotta well beforehand so the dough needs less flour and stays fluffy.",
+    "Handle the dough gently and only add enough flour to keep it from sticking for the lightest gnocchi.",
+    "Uncooked gnocchi can be frozen in a single layer on a floured tray, then bagged and cooked straight from frozen."
+  ],
+  "creator": "ari (@aripastaclub)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DD4pgZ2IGu-/",
+  "source_url_normalized": "https://instagram.com/reel/DD4pgZ2IGu-",
+  "submitted_url": "https://www.instagram.com/reel/DD4pgZ2IGu-/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:24:51+00:00",
+  "cover": "media/0001-fluffy-ricotta-gnocchi.jpg",
+  "qr": "media/0001-fluffy-ricotta-gnocchi-qr.svg"
+}
