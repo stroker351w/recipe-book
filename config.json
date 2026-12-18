@@ -1,0 +1,9 @@
+{
+  "site_title": "Chris & Mary's Recipe Book",
+  "repo": "stroker351w/recipe-book",
+  "site_url": "https://stroker351w.github.io/recipe-book/",
+  "submit_url": "",
+  "volume_size": 50,
+  "model": "claude-opus-5-5",
+  "people": ["Chris", "Mary"]
+}

@@ -1,0 +1,41 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<article class="recipe">
+  <div class="recipe-hero">
+    <img src="{{ root }}{{ r.cover }}" alt="{{ r.title }}">
+    <div class="recipe-head">
+      <a class="card-cat" href="{{ root }}category/{{ r.category_slug }}.html">{{ r.category }}</a>
+      <h1>{{ r.title }}</h1>
+      <p class="lede">{{ r.description }}</p>
+      <dl class="facts">
+        {% if r.servings %}<div><dt>Serves</dt><dd>{{ r.servings }}</dd></div>{% endif %}
+        {% if r.prep_time %}<div><dt>Prep</dt><dd>{{ r.prep_time }}</dd></div>{% endif %}
+        {% if r.cook_time %}<div><dt>Cook</dt><dd>{{ r.cook_time }}</dd></div>{% endif %}
+      </dl>
+      <div class="source">
+        <img class="qr" src="{{ root }}{{ r.qr }}" alt="QR code to the original video">
+        <div>
+          <a href="{{ r.source_url }}" target="_blank" rel="noopener">Watch the original video</a>
+          <div class="muted">{% if r.creator %}by {{ r.creator }}{% endif %}{% if r.platform %} on {{ r.platform }}{% endif %}{% if r.added_by %} · added by {{ r.added_by }}{% endif %}</div>
+          <div class="muted">Volume {{ r.volume }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="recipe-body">
+    <section class="ingredients">
+      <h2>Ingredients</h2>
+      {% for s in r.ingredients %}
+        {% if s.section %}<h3>{{ s.section }}</h3>{% endif %}
+        <ul>{% for i in s["items"] %}<li><label><input type="checkbox"> {{ i }}</label></li>{% endfor %}</ul>
+      {% endfor %}
+    </section>
+    <section class="steps">
+      <h2>Instructions</h2>
+      <ol>{% for s in r.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+      {% if r.tips %}<h2>Tips</h2><ul class="tips">{% for t in r.tips %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+    </section>
+  </div>
+  <p class="muted small">Amounts marked ~ were estimated from the video.</p>
+</article>
+{% endblock %}

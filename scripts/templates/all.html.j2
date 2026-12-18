@@ -1,0 +1,18 @@
+{% extends "base.html.j2" %}
+{% block content %}
+<section class="hero small"><h1>All recipes</h1>
+<input id="q" type="search" placeholder="Search by name, ingredient or creator…" autofocus></section>
+{% for c in categories %}{% if c.recipes %}
+<section class="catblock">
+  <h2><a href="{{ root }}category/{{ c.slug }}.html">{{ c.name }}</a></h2>
+  <div class="grid">{% for r in c.recipes %}{% include "_card.html.j2" %}{% endfor %}</div>
+</section>
+{% endif %}{% endfor %}
+<script>
+document.getElementById('q').addEventListener('input', e => {
+  const q = e.target.value.toLowerCase().trim();
+  document.querySelectorAll('.card').forEach(c => c.style.display = !q || c.dataset.search.includes(q) ? '' : 'none');
+  document.querySelectorAll('.catblock').forEach(b => b.style.display = [...b.querySelectorAll('.card')].some(c => c.style.display !== 'none') ? '' : 'none');
+});
+</script>
+{% endblock %}

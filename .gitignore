@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.log
+.work/
+worker/node_modules/
+worker/.wrangler/
+cookies.txt

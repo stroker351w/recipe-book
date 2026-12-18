@@ -1,0 +1,7 @@
+name = "recipe-book-submit"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO = "stroker351w/recipe-book"
+ALLOWED_ORIGIN = "https://stroker351w.github.io"

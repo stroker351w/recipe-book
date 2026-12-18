@@ -1,0 +1,8 @@
+<a class="card" href="{{ root }}recipe/{{ r.id }}.html" data-search="{{ (r.title ~ ' ' ~ r.category ~ ' ' ~ r.creator ~ ' ' ~ r.ingredient_text)|lower }}">
+  <div class="card-img" style="background-image:url('{{ root }}{{ r.cover }}')"></div>
+  <div class="card-body">
+    <div class="card-cat">{{ r.category }}</div>
+    <div class="card-title">{{ r.title }}</div>
+    <div class="card-meta">{% if r.total_time %}{{ r.total_time }} · {% endif %}{% if r.added_by %}from {{ r.added_by }}{% endif %}</div>
+  </div>
+</a>

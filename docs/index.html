@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chris &amp; Mary&#39;s Recipe Book</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍳</text></svg>">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html">Chris &amp; Mary&#39;s Recipe Book</a>
+  <nav>
+    <a href="all.html">All recipes</a>
+    <a href="volumes.html">Volumes</a>
+    <a href="index.html#add" class="btn-small">+ Add a recipe</a>
+  </nav>
+</header>
+<main>
+
+<section class="hero">
+  <h1>Chris &amp; Mary&#39;s Recipe Book</h1>
+  <p>Every recipe we've sent each other, watched, written up and saved in one place.</p>
+</section>
+
+<section id="add" class="panel add">
+  <h2>Add a recipe</h2>
+  <p class="muted">Paste a TikTok, Instagram Reel or Facebook video link. The recipe shows up here in a few minutes.</p>
+  <form id="addForm">
+    <input type="url" id="url" placeholder="https://www.tiktok.com/@…/video/…" required>
+    <div class="row">
+      <select id="who"><option>Chris</option><option>Mary</option></select>
+      <input type="password" id="code" placeholder="Passcode" required autocomplete="current-password">
+      <button type="submit">Add recipe</button>
+    </div>
+    <div id="addMsg" class="msg" role="status"></div>
+  </form>
+</section>
+
+
+
+<section>
+  <h2>Browse by category</h2>
+  <div class="cats">
+  
+  </div>
+  <p class="muted">No recipes yet. Add the first one above.</p>
+</section>
+
+
+
+<script>
+const SUBMIT_URL = "";
+const f = document.getElementById('addForm'), msg = document.getElementById('addMsg');
+const who = document.getElementById('who'), code = document.getElementById('code');
+who.value = localStorage.getItem('rb_who') || who.value;
+code.value = localStorage.getItem('rb_code') || '';
+f.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (!SUBMIT_URL) { msg.textContent = 'The form isn\'t connected yet.'; msg.className = 'msg err'; return; }
+  const btn = f.querySelector('button'); btn.disabled = true;
+  msg.textContent = 'Sending…'; msg.className = 'msg';
+  try {
+    const res = await fetch(SUBMIT_URL, {method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({url: document.getElementById('url').value.trim(), added_by: who.value, passcode: code.value})});
+    const data = await res.json().catch(() => ({}));
+    if (res.ok) {
+      localStorage.setItem('rb_who', who.value); localStorage.setItem('rb_code', code.value);
+      msg.textContent = 'Got it! The recipe will appear here in about 5 minutes.'; msg.className = 'msg ok';
+      document.getElementById('url').value = '';
+    } else {
+      msg.textContent = data.error || 'Something went wrong.'; msg.className = 'msg err';
+      if (res.status === 401) localStorage.removeItem('rb_code');
+    }
+  } catch (err) { msg.textContent = 'Couldn\'t reach the server. Try again in a minute.'; msg.className = 'msg err'; }
+  btn.disabled = false;
+});
+</script>
+
+</main>
+<footer class="foot">0 recipes · built from the videos we send each other</footer>
+</body>
+</html>
