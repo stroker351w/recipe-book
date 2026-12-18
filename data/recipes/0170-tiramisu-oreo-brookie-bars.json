@@ -1,0 +1,93 @@
+{
+  "id": "0170-tiramisu-oreo-brookie-bars",
+  "seq": 170,
+  "title": "Tiramisu Oreo Brookie Bars",
+  "description": "A chewy chocolate chip cookie base, a layer of Oreos and fudgy brownie, all crowned with creamy coffee-kissed mascarpone and a snowfall of cocoa. It's a brownie, a cookie and a tiramisu in one decadent square.",
+  "category": "Desserts",
+  "servings": "9",
+  "prep_time": "30 min",
+  "cook_time": "40 min",
+  "ingredients": [
+    {
+      "section": "Cookie Dough Layer",
+      "items": [
+        "~1/2 cup unsalted butter, softened",
+        "~1/2 cup packed brown sugar",
+        "~1/4 cup granulated sugar",
+        "1 large egg",
+        "~1 tsp vanilla extract",
+        "~1 1/4 cups all-purpose flour",
+        "~1/2 tsp baking soda",
+        "~1/4 tsp salt",
+        "~3/4 cup chocolate chips"
+      ]
+    },
+    {
+      "section": "Oreo Layer",
+      "items": [
+        "~15 Oreo cookies"
+      ]
+    },
+    {
+      "section": "Brownie Layer",
+      "items": [
+        "~1/2 cup unsalted butter",
+        "~4 oz dark chocolate, chopped",
+        "~3/4 cup granulated sugar",
+        "2 large eggs",
+        "~1 tsp instant espresso powder",
+        "~1/2 cup all-purpose flour",
+        "~1/4 cup unsweetened cocoa powder",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "Tiramisu Cream",
+      "items": [
+        "~8 oz mascarpone, cold",
+        "~1 cup heavy cream, cold",
+        "~1/2 cup powdered sugar",
+        "~1 tbsp strong brewed espresso, cooled",
+        "~1 tsp vanilla extract"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~2 tbsp unsweetened cocoa powder, for dusting",
+        "~2 oz dark chocolate, melted, for drizzling (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line a 9x9-inch pan with parchment paper, leaving an overhang.",
+    "Cream the softened butter, brown sugar and granulated sugar until fluffy, then beat in the egg and vanilla.",
+    "Stir in the flour, baking soda and salt, then fold in the chocolate chips.",
+    "Press the cookie dough evenly into the bottom of the pan.",
+    "Arrange the Oreos in a single layer over the cookie dough.",
+    "Melt the butter and chopped chocolate together, then whisk in the sugar, eggs and espresso powder.",
+    "Fold in the flour, cocoa powder and salt until just combined.",
+    "Pour the brownie batter over the Oreos and spread it level.",
+    "Bake for ~35 to 40 minutes, until the edges are set and the center is just barely set.",
+    "Cool completely in the pan, then chill for at least 1 hour.",
+    "Whip the mascarpone, heavy cream, powdered sugar, espresso and vanilla to stiff, spreadable peaks.",
+    "Spread the tiramisu cream over the cooled brownie in a thick, swirled layer.",
+    "Dust generously with cocoa powder through a fine sieve.",
+    "Chill until the cream is set, then lift out and cut into 9 squares.",
+    "Drizzle with melted chocolate just before serving, if desired."
+  ],
+  "tips": [
+    "Let the brownie cool completely before adding the cream so the mascarpone layer doesn't melt.",
+    "Wipe the knife clean between cuts for neat layered squares.",
+    "Make ahead and keep refrigerated; dust with fresh cocoa just before serving."
+  ],
+  "creator": "Emma Wills (emsfoodiefix)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DPEbSq4giPy/",
+  "source_url_normalized": "https://instagram.com/reel/DPEbSq4giPy",
+  "submitted_url": "https://www.instagram.com/reel/DPEbSq4giPy/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:46:06+00:00",
+  "cover": "media/0170-tiramisu-oreo-brookie-bars.jpg",
+  "qr": "media/0170-tiramisu-oreo-brookie-bars-qr.svg"
+}

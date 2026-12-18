@@ -1,0 +1,74 @@
+{
+  "id": "0161-cheeseburger-puff-pastry-hot-pockets-with-burger-s",
+  "seq": 161,
+  "title": "Cheeseburger Puff Pastry Hot Pockets with Burger Spread",
+  "description": "A double-double cheeseburger tucked into flaky, sesame-topped puff pastry, layered with smashed-style beef, caramelized onions and melty American cheese. Served with a tangy burger spread for dipping, it's a fun homemade twist on a fast-food favorite.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Burger Spread",
+      "items": [
+        "~1/2 cup mayonnaise",
+        "~2 tbsp ketchup",
+        "~2 tbsp dill pickles, finely chopped",
+        "~1 tsp apple cider vinegar",
+        "~1 tsp fresh lemon juice",
+        "~1/2 tsp sugar",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Filling",
+      "items": [
+        "~1 tbsp butter or neutral oil",
+        "1 large sweet onion, thinly sliced",
+        "~1 tsp brown sugar",
+        "~1 lb ground beef",
+        "~1 tbsp Dijon mustard",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp onion powder",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper",
+        "~8 slices American cheese"
+      ]
+    },
+    {
+      "section": "Pastry",
+      "items": [
+        "1 package (2 sheets) puff pastry, thawed",
+        "1 large egg, beaten",
+        "~1 tbsp sesame seeds"
+      ]
+    }
+  ],
+  "steps": [
+    "Stir together the mayonnaise, ketchup, chopped pickles, vinegar, lemon juice and sugar, then season with salt and pepper. Chill until serving.",
+    "Melt the butter in a skillet over medium-low heat, add the onion and a pinch of salt, and cook, stirring often, until deep golden, about 20 minutes. Stir in the brown sugar for the last few minutes, then transfer to a plate.",
+    "Raise the heat to medium-high, add the ground beef and season with garlic powder, onion powder, salt and pepper. Cook, breaking it up, until browned, about 6 to 8 minutes.",
+    "Stir in the Dijon mustard and caramelized onions, drain any excess fat and let the filling cool slightly.",
+    "Preheat the oven to 400°F and line a baking sheet with parchment.",
+    "Lay one puff pastry sheet on the parchment and cut it in half. Spoon a layer of beef filling onto each piece, leaving a 1-inch border, then top with cheese slices, more beef and more cheese.",
+    "Brush the pastry borders with beaten egg.",
+    "Cut the second puff pastry sheet in half, lay the pieces over the filling and press the edges to seal. Crimp the edges with a fork or pastry wheel.",
+    "Brush the tops with egg wash, sprinkle with sesame seeds and cut a few small slits for steam.",
+    "Bake until puffed and deep golden brown, about 20 to 25 minutes.",
+    "Let cool for 5 minutes, then slice and serve with the burger spread for dipping."
+  ],
+  "tips": [
+    "Serve with extra burger spread on the side for dipping.",
+    "For an 'animal style' version, serve with shredded lettuce and tomato or tuck some inside after baking.",
+    "Let the filling cool before assembling so the puff pastry stays cold and bakes up flaky."
+  ],
+  "creator": "Owen Han",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2017926005639434&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/14QE51p7cgi",
+  "submitted_url": "https://www.facebook.com/share/r/14QE51p7cgi/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:41:59+00:00",
+  "cover": "media/0161-cheeseburger-puff-pastry-hot-pockets-with-burger-s.jpg",
+  "qr": "media/0161-cheeseburger-puff-pastry-hot-pockets-with-burger-s-qr.svg"
+}

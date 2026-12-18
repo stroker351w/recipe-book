@@ -1,0 +1,42 @@
+{
+  "id": "0168-bruschetta-and-ricotta-toast",
+  "seq": 168,
+  "title": "Bruschetta and Ricotta Toast",
+  "description": "Crisp, buttery skillet-toasted bread layered with creamy whole milk ricotta and bright tomato bruschetta, finished with fresh basil. A simple, savory toast that looks as stunning as it tastes.",
+  "category": "Breakfast & Brunch",
+  "servings": "1",
+  "prep_time": "5 min",
+  "cook_time": "5 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 large slice crusty bread, such as sourdough",
+        "~1 tbsp butter",
+        "1/3 cup whole milk ricotta",
+        "1/4 cup fresh bruschetta (tomato topping)",
+        "~4 leaves fresh basil, thinly sliced",
+        "Salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter in a skillet over medium heat.",
+    "Toast the bread in the butter for 2 to 3 minutes per side, until golden and very crisp.",
+    "Transfer the toast to a cutting board.",
+    "Spoon the ricotta and bruschetta onto the toast in alternating spoonfuls, swooping each spoonful of ricotta so it overlaps the tomatoes, until the toast is covered.",
+    "Sprinkle with salt to taste.",
+    "Top with the sliced fresh basil.",
+    "Slice and enjoy immediately."
+  ],
+  "tips": [],
+  "creator": "Sara Fristoe | Healthy and Easy Recipes",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DM0SvMsRFD9/",
+  "source_url_normalized": "https://instagram.com/reel/DM0SvMsRFD9",
+  "submitted_url": "https://www.instagram.com/reel/DM0SvMsRFD9/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:45:14+00:00",
+  "cover": "media/0168-bruschetta-and-ricotta-toast.jpg",
+  "qr": "media/0168-bruschetta-and-ricotta-toast-qr.svg"
+}

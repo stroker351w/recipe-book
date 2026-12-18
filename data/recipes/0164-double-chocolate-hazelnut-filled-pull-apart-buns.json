@@ -1,0 +1,61 @@
+{
+  "id": "0164-double-chocolate-hazelnut-filled-pull-apart-buns",
+  "seq": 164,
+  "title": "Double Chocolate Hazelnut-Filled Pull-Apart Buns",
+  "description": "Soft, buttery yeast buns studded with chocolate chips and filled with a gooey pocket of cocoa-hazelnut spread. Baked snug in a pan and dusted with powdered sugar, they pull apart into irresistible chocolatey pieces.",
+  "category": "Breads & Baking",
+  "servings": "12",
+  "prep_time": "30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Dough",
+      "items": [
+        "4 cups (500 g) all-purpose flour",
+        "1 cup (200 ml) warm milk",
+        "2 large eggs",
+        "1½ tsp (8 g) salt",
+        "4 tbsp (60 g) unsalted butter, room temperature",
+        "1 tbsp (20 g) granulated sugar",
+        "2½ tsp (8 g) active dry yeast",
+        "1½ cups chocolate chips"
+      ]
+    },
+    {
+      "section": "Filling & Finishing",
+      "items": [
+        "~1 cup cocoa-hazelnut spread (such as Nutella)",
+        "~2 tbsp milk, for brushing",
+        "~2 tbsp powdered sugar, for dusting"
+      ]
+    }
+  ],
+  "steps": [
+    "Put the flour in a large bowl and make a well in the center.",
+    "Add the yeast, sugar and warm milk to the well and let sit about 5 minutes until the yeast activates.",
+    "Add the eggs and salt and knead until the dough comes together.",
+    "Add the room-temperature butter and knead again until smooth; the dough should be soft.",
+    "Turn the dough out onto a lightly floured counter, flatten it, add the chocolate chips and knead them in.",
+    "Divide the dough into 12 equal pieces and roll each into a ball.",
+    "Roll each ball out to a 6x6-inch (15x15 cm) round.",
+    "Place a spoonful of hazelnut spread in the center, gather the edges up over it and pinch tightly to seal.",
+    "Arrange the buns seam-side down in a parchment-lined baking pan and let rise about 30 minutes.",
+    "Preheat the oven to 350°F (180°C), conventional (no fan).",
+    "Brush the buns with milk and bake on the lowest rack until fully golden, about 25–30 minutes.",
+    "Let cool slightly and dust with powdered sugar before serving."
+  ],
+  "tips": [
+    "The dough is meant to be soft; its texture can vary depending on the quality of your flour.",
+    "Bake on the lowest oven rack since the tops brown quickly, so the bottoms don't stay raw.",
+    "Seal the edges tightly so the filling doesn't leak out during baking."
+  ],
+  "creator": "Burçin Arda (chefburcinarda)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DPwPPOtjM8m/",
+  "source_url_normalized": "https://instagram.com/reel/DPwPPOtjM8m",
+  "submitted_url": "https://www.instagram.com/reel/DPwPPOtjM8m/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:44:02+00:00",
+  "cover": "media/0164-double-chocolate-hazelnut-filled-pull-apart-buns.jpg",
+  "qr": "media/0164-double-chocolate-hazelnut-filled-pull-apart-buns-qr.svg"
+}

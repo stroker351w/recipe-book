@@ -1,0 +1,75 @@
+{
+  "id": "0165-chocolate-chip-cookie-brownies",
+  "seq": 165,
+  "title": "Chocolate Chip Cookie Brownies",
+  "description": "Fudgy chocolate brownies studded with globs of chewy chocolate chip cookie dough, baked together and finished with flaky sea salt. Perfect for when you can't decide between a brownie and a cookie.",
+  "category": "Desserts",
+  "servings": "16",
+  "prep_time": "25 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Brownie Batter",
+      "items": [
+        "~1/2 cup unsalted butter, melted",
+        "~4 oz semisweet or dark chocolate, chopped",
+        "~1 cup granulated sugar",
+        "~2 large eggs",
+        "~1 tsp vanilla extract",
+        "~1/3 cup all-purpose flour",
+        "~1/4 cup unsweetened cocoa powder",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "Chocolate Chip Cookie Dough",
+      "items": [
+        "~1/2 cup unsalted butter, softened",
+        "~1/2 cup light brown sugar, packed",
+        "~1/4 cup granulated sugar",
+        "~1 large egg",
+        "~1 tsp vanilla extract",
+        "~1 1/4 cups all-purpose flour",
+        "~1/2 tsp baking soda",
+        "~1/4 tsp salt",
+        "~3/4 cup chocolate chips, plus extra for topping"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "Flaky sea salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line an 8x8-inch pan with parchment paper, leaving an overhang on the sides.",
+    "Melt the butter and chopped chocolate together, then whisk in the sugar.",
+    "Whisk in the eggs and vanilla until glossy.",
+    "Fold in the flour, cocoa powder and salt until just combined.",
+    "For the cookie dough, cream the softened butter with brown and granulated sugar until fluffy.",
+    "Beat in the egg and vanilla.",
+    "Mix in the flour, baking soda and salt, then fold in the chocolate chips.",
+    "Spread the brownie batter evenly in the lined pan.",
+    "Scoop balls of cookie dough with a cookie scoop and place them over the brownie batter, covering the surface.",
+    "Gently press the dough balls down slightly to flatten them.",
+    "Bake for ~28-32 minutes, until the cookie dough is golden and the edges are set.",
+    "Press extra chocolate chips into the top while still hot.",
+    "Let cool in the pan, then lift out using the parchment and cool on a wire rack.",
+    "Cut into squares and sprinkle with flaky sea salt before serving."
+  ],
+  "tips": [
+    "Pressing extra chocolate chips on top right out of the oven gives melty pools of chocolate.",
+    "Let the bars cool fully before slicing for clean cuts and a fudgy center.",
+    "Full recipe with exact measurements is on the creator's website, Eats Delightful."
+  ],
+  "creator": "Mimi | Eats Delightful",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DNN5JHIxrwf/",
+  "source_url_normalized": "https://instagram.com/reel/DNN5JHIxrwf",
+  "submitted_url": "https://www.instagram.com/reel/DNN5JHIxrwf/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:44:25+00:00",
+  "cover": "media/0165-chocolate-chip-cookie-brownies.jpg",
+  "qr": "media/0165-chocolate-chip-cookie-brownies-qr.svg"
+}
