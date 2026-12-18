@@ -1,0 +1,81 @@
+{
+  "id": "0334-apple-pie-rangoons-with-vanilla-bean-cream-cheese",
+  "seq": 334,
+  "title": "Apple Pie Rangoons with Vanilla Bean Cream Cheese and Sticky Toffee Sauce",
+  "description": "Crispy fried wontons stuffed with warm, caramelized cinnamon apple filling and sweet vanilla bean cream cheese, dusted with powdered sugar and served with sticky toffee sauce for dipping. A fun, crowd-pleasing twist on apple pie that's perfect for game day.",
+  "category": "Desserts",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Apple Pie Filling",
+      "items": [
+        "3 tbsp salted butter",
+        "1 Honeycrisp apple, peeled and finely diced",
+        "1 Granny Smith apple, peeled and finely diced",
+        "1/2 cup brown sugar",
+        "1 1/2 tsp ground cinnamon",
+        "1/4 tsp ground nutmeg",
+        "1/2 tsp salt",
+        "1 tsp vanilla extract"
+      ]
+    },
+    {
+      "section": "Vanilla Bean Cream Cheese Filling",
+      "items": [
+        "1 block (8 oz) cream cheese, softened",
+        "1/4 cup powdered sugar",
+        "1 tsp vanilla bean paste"
+      ]
+    },
+    {
+      "section": "Sticky Toffee Sauce",
+      "items": [
+        "~4 tbsp butter",
+        "~1/2 cup brown sugar",
+        "~1/2 cup heavy cream",
+        "~1/4 tsp ground cinnamon",
+        "~1/8 tsp ground nutmeg",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "~24 wonton wrappers",
+        "~3 cups neutral oil, for frying",
+        "~2 tbsp powdered sugar, for dusting",
+        "~2 tbsp water, for sealing"
+      ]
+    }
+  ],
+  "steps": [
+    "Peel and finely dice the Honeycrisp and Granny Smith apples.",
+    "Melt the butter in a skillet over medium heat and cook until golden and nutty, if browning (optional).",
+    "Add the apples, brown sugar, cinnamon, nutmeg, salt and vanilla and stir to combine.",
+    "Simmer over low heat, stirring occasionally, until the apples soften and the filling is thick, sticky and caramelized, about 15 to 20 minutes.",
+    "Transfer the filling to a plate and let it cool completely.",
+    "Beat the softened cream cheese, powdered sugar and vanilla bean paste until smooth and creamy.",
+    "For the toffee sauce, melt butter with brown sugar in a small saucepan over medium heat, then whisk in cream, cinnamon, nutmeg and salt and simmer until thickened, about 5 minutes.",
+    "Place a small spoonful of cream cheese filling and a spoonful of apple filling in the center of each wonton wrapper.",
+    "Brush the edges with water, bring the corners together and press firmly to seal all edges.",
+    "Heat the oil in a deep skillet to about 350°F.",
+    "Fry the wontons in batches until golden brown and crispy, about 2 to 3 minutes, then drain on paper towels.",
+    "Dust with powdered sugar and serve warm with the sticky toffee sauce for dipping."
+  ],
+  "tips": [
+    "Browning the butter adds nutty depth but is optional; plain melted butter works too.",
+    "Let the apple filling cool completely before assembling so the wrappers don't tear or get soggy.",
+    "Seal all edges tightly so oil doesn't seep into the filling while frying."
+  ],
+  "creator": "culinaryhijabi",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7692411179595042078/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7692411179595042078",
+  "submitted_url": "https://www.tiktokv.com/share/video/7692411179595042078/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:59:26+00:00",
+  "cover": "media/0334-apple-pie-rangoons-with-vanilla-bean-cream-cheese.jpg",
+  "qr": "media/0334-apple-pie-rangoons-with-vanilla-bean-cream-cheese-qr.svg"
+}

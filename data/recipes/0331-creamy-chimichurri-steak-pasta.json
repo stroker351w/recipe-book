@@ -1,0 +1,77 @@
+{
+  "id": "0331-creamy-chimichurri-steak-pasta",
+  "seq": 331,
+  "title": "Creamy Chimichurri Steak Pasta",
+  "description": "Juicy seared steak sliced over mezze rigatoni in a creamy, garlicky Parmesan sauce, finished with a bright spoonful of fresh chimichurri. It is a restaurant-worthy dinner that comes together in about 30 minutes.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Steak",
+      "items": [
+        "~1 lb sirloin or ribeye steak",
+        "~1 tbsp olive oil",
+        "~1/2 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1/2 tsp smoked paprika",
+        "~1/2 tsp dried oregano"
+      ]
+    },
+    {
+      "section": "Chimichurri",
+      "items": [
+        "~1 cup fresh parsley, finely chopped",
+        "~2 cloves garlic, minced",
+        "~1 small red chili, finely diced",
+        "~1/4 cup olive oil",
+        "~2 tbsp red wine vinegar",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "Creamy Pasta",
+      "items": [
+        "~8 oz mezze rigatoni",
+        "~1 tbsp butter",
+        "1 small shallot, finely diced",
+        "~3 cloves garlic, minced",
+        "~1/2 cup chicken stock",
+        "~3/4 cup heavy cream",
+        "~1/2 cup grated Parmesan cheese",
+        "~1 tbsp chopped fresh parsley",
+        "salt and pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil.",
+    "Mix the parsley, garlic, chili, olive oil, vinegar and salt in a small bowl to make the chimichurri; set aside.",
+    "Season the steak all over with salt, pepper, paprika and oregano.",
+    "Heat the olive oil in a large skillet over medium-high heat and sear the steak 3 to 4 minutes per side for medium-rare.",
+    "Transfer the steak to a board and let it rest for 5 to 10 minutes.",
+    "Cook the rigatoni in the boiling water until al dente, reserving a splash of pasta water before draining.",
+    "Lower the skillet heat to medium, add the butter and sauté the shallot and garlic for 2 to 3 minutes until soft and golden.",
+    "Pour in the chicken stock, scraping up the browned bits, and simmer for 1 to 2 minutes.",
+    "Stir in the cream and parsley and simmer for 2 to 3 minutes until slightly thickened.",
+    "Add the Parmesan and stir until melted and smooth.",
+    "Toss the drained pasta in the sauce, loosening with pasta water if needed, and season to taste.",
+    "Slice the steak into bite-size pieces against the grain.",
+    "Divide the pasta between bowls, top with the steak and spoon over the chimichurri."
+  ],
+  "tips": [
+    "Resting the steak keeps it juicy; slice it just before serving.",
+    "Stir a little chimichurri into the sauce for an extra herby kick.",
+    "Serve with charred tenderstem broccoli on the side, as shown in the video."
+  ],
+  "creator": "Holly Dingwall",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1399267365112915&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1CfCJusp5Y",
+  "submitted_url": "https://www.facebook.com/share/r/1CfCJusp5Y/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:58:03+00:00",
+  "cover": "media/0331-creamy-chimichurri-steak-pasta.jpg",
+  "qr": "media/0331-creamy-chimichurri-steak-pasta-qr.svg"
+}

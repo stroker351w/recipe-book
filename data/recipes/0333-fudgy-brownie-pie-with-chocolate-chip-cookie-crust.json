@@ -1,0 +1,71 @@
+{
+  "id": "0333-fudgy-brownie-pie-with-chocolate-chip-cookie-crust",
+  "seq": 333,
+  "title": "Fudgy Brownie Pie with Chocolate Chip Cookie Crust",
+  "description": "Two classic desserts in one: a gooey, fudgy brownie baked inside a chewy chocolate chip cookie crust. Serve it warm with a scoop of ice cream for an irresistible treat.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Cookie Dough",
+      "items": [
+        "1/2 cup cold unsalted butter",
+        "3/4 cup coconut sugar",
+        "1 egg",
+        "1 tsp vanilla extract",
+        "1 1/4 cups gluten-free flour",
+        "1/2 tsp baking soda",
+        "1 pinch sea salt",
+        "1/2 cup chocolate chips"
+      ]
+    },
+    {
+      "section": "Brownie Batter",
+      "items": [
+        "1/2 cup butter, melted",
+        "1 cup dark chocolate chips, for melting",
+        "2 eggs",
+        "1 cup coconut sugar",
+        "2 tbsp dark cocoa powder",
+        "1 tsp vanilla extract",
+        "1/4 cup gluten-free flour",
+        "1/2 cup dark chocolate chips, to mix in"
+      ]
+    },
+    {
+      "section": "For Serving",
+      "items": [
+        "~4 scoops vanilla or coffee ice cream, optional",
+        "~1/4 cup caramel sauce, optional"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to ~350°F and grease a 9-inch pie plate.",
+    "Beat the cold butter and coconut sugar together until creamy.",
+    "Beat in the egg and vanilla.",
+    "Mix in the gluten-free flour, baking soda and sea salt until a dough forms, then fold in the chocolate chips.",
+    "Press the cookie dough evenly into the bottom and up the sides of the pie plate.",
+    "Melt the butter with 1 cup dark chocolate chips until smooth, then let cool slightly.",
+    "Whisk in the eggs, coconut sugar, cocoa powder and vanilla.",
+    "Stir in the gluten-free flour, then fold in the remaining 1/2 cup dark chocolate chips.",
+    "Pour the brownie batter into the cookie crust and spread evenly.",
+    "Bake for ~30 to 35 minutes, until the top is crackly and the center is still gooey.",
+    "Let cool for ~10 minutes, then slice and serve warm topped with ice cream and a drizzle of caramel."
+  ],
+  "tips": [
+    "The pie should be gooey in the center when it comes out; it will set slightly as it cools.",
+    "Top each slice with a scoop of ice cream and caramel sauce for an extra-indulgent dessert."
+  ],
+  "creator": "Organically Addison",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1312664970854662&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1ErubDt5gL",
+  "submitted_url": "https://www.facebook.com/share/r/1ErubDt5gL/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:58:53+00:00",
+  "cover": "media/0333-fudgy-brownie-pie-with-chocolate-chip-cookie-crust.jpg",
+  "qr": "media/0333-fudgy-brownie-pie-with-chocolate-chip-cookie-crust-qr.svg"
+}

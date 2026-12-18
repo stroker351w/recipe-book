@@ -1,0 +1,80 @@
+{
+  "id": "0330-chocolate-layer-cake-with-whipped-chocolate-ganach",
+  "seq": 330,
+  "title": "Chocolate Layer Cake with Whipped Chocolate Ganache",
+  "description": "A tender, deeply chocolatey two-layer cake finished with a light, fluffy whipped dark chocolate ganache. It's topped with cherries and fresh thyme for a cozy, celebratory finish.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "30 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Dry Ingredients",
+      "items": [
+        "1 cup (200g) granulated sugar",
+        "1 cup (120g) all-purpose flour",
+        "1/3 cup (35g) cocoa powder",
+        "1 tsp baking soda",
+        "1/2 tsp baking powder",
+        "1/2 tsp instant coffee powder",
+        "1 tsp salt"
+      ]
+    },
+    {
+      "section": "Wet Ingredients",
+      "items": [
+        "1/2 cup (120g) warm water",
+        "1/2 cup (120g) buttermilk",
+        "1/4 cup (60g) vegetable oil, plus a little for greasing",
+        "1 large egg",
+        "1 tsp vanilla extract"
+      ]
+    },
+    {
+      "section": "Whipped Ganache",
+      "items": [
+        "1 1/2 cups (270g) dark chocolate chips or chopped compound chocolate",
+        "1/2 cup + 1 tbsp (135g) heavy cream"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~8 maraschino cherries with stems",
+        "~4 sprigs fresh thyme"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 300°F (150°C).",
+    "Sift the sugar, flour, cocoa powder, baking soda, baking powder, coffee powder and salt into a bowl and whisk together.",
+    "In a separate large bowl, whisk the warm water, buttermilk, oil, egg and vanilla until well combined.",
+    "Add the dry ingredients to the wet and mix gently just until no streaks of flour remain; do not overmix.",
+    "Grease two 6-inch round pans with a little oil and line the bottoms with parchment paper.",
+    "Divide the batter evenly between the pans, about 340–350g per pan.",
+    "Tap the pans on the counter to release air bubbles.",
+    "Bake for 40–45 minutes, until a toothpick inserted in the center comes out clean.",
+    "Cool the cakes completely before frosting.",
+    "For the ganache, heat the cream in the microwave or on the stove until it just starts to bubble.",
+    "Pour the hot cream over the chocolate and stir until fully melted and smooth.",
+    "Cover and refrigerate until cold.",
+    "Beat the cold ganache with a whisk or hand mixer until it doubles in volume and lightens in color.",
+    "Place one cake layer on a plate, spread with whipped ganache, and top with the second layer.",
+    "Frost the top and sides with the remaining ganache.",
+    "Decorate with cherries and thyme sprigs, then slice and serve."
+  ],
+  "tips": [
+    "You can bake this in one 8x8-inch pan at the same temperature; start checking for doneness at 30 minutes.",
+    "Don't overmix the batter once the flour goes in, to keep the cake tender.",
+    "Make sure the ganache is fully chilled before whipping so it gets light and fluffy."
+  ],
+  "creator": "My Cozy Bakes",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1772748590643305&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1DaBrhSEMG",
+  "submitted_url": "https://www.facebook.com/share/r/1DaBrhSEMG/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:57:40+00:00",
+  "cover": "media/0330-chocolate-layer-cake-with-whipped-chocolate-ganach.jpg",
+  "qr": "media/0330-chocolate-layer-cake-with-whipped-chocolate-ganach-qr.svg"
+}
