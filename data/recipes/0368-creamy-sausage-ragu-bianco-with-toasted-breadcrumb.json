@@ -1,0 +1,66 @@
+{
+  "id": "0368-creamy-sausage-ragu-bianco-with-toasted-breadcrumb",
+  "seq": 368,
+  "title": "Creamy Sausage Ragu Bianco with Toasted Breadcrumbs",
+  "description": "A rich, comforting white ragu of caramelized Italian sausage, rosemary, cream and pecorino tossed with ribbons of pasta. It is finished with crunchy golden breadcrumbs.",
+  "category": "Pasta & Noodles",
+  "servings": "3",
+  "prep_time": "10 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Ragu",
+      "items": [
+        "10.5 oz pasta (such as pappardelle)",
+        "14 oz Italian sausages, casings removed",
+        "~1 tbsp extra virgin olive oil",
+        "1 shallot, diced",
+        "1 stalk celery, diced",
+        "4 cloves garlic, sliced",
+        "~2 sprigs fresh rosemary, leaves chopped",
+        "Salt and pepper, to taste",
+        "1 1/4 cups chicken stock",
+        "2/3 cup heavy cream",
+        "1/2 cup finely grated pecorino (about 1.75 oz)",
+        "~1/2 cup pasta water"
+      ]
+    },
+    {
+      "section": "Breadcrumb Topping",
+      "items": [
+        "1/2 to 3/4 cup breadcrumbs (50-75g)",
+        "~2 tbsp extra virgin olive oil"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Mix the breadcrumbs with the olive oil and spread on an oven tray.",
+    "Bake the breadcrumbs for 20-25 minutes, until golden brown.",
+    "Squeeze the sausage meat out of its casings.",
+    "Heat the olive oil in a pan over high heat and sear the sausage meat until browned and caramelized, 7-8 minutes.",
+    "Add the shallot and celery and sweat for a couple of minutes.",
+    "Add the garlic and rosemary and cook for 2 more minutes.",
+    "Season with salt and pepper.",
+    "Deglaze with the chicken stock, scraping all the browned bits off the bottom of the pan.",
+    "Simmer until reduced, 10-15 minutes.",
+    "Meanwhile, cook the pasta in salted boiling water until al dente, reserving some pasta water.",
+    "Lower the heat and stir in the cream.",
+    "Add the pasta and a ladle of pasta water, then toss continuously.",
+    "Add the pecorino and keep mixing until the sauce is silky and emulsified.",
+    "Serve topped with the toasted breadcrumbs."
+  ],
+  "tips": [
+    "Scrape up all the fond when deglazing, since it carries much of the sauce's flavor.",
+    "Add pasta water gradually while tossing with the pecorino to get a glossy, silky sauce."
+  ],
+  "creator": "Harry (@hotplate_harry)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DepKpL1Cr--/",
+  "source_url_normalized": "https://instagram.com/reel/DepKpL1Cr--",
+  "submitted_url": "https://www.instagram.com/reel/DepKpL1Cr--/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:16:50+00:00",
+  "cover": "media/0368-creamy-sausage-ragu-bianco-with-toasted-breadcrumb.jpg",
+  "qr": "media/0368-creamy-sausage-ragu-bianco-with-toasted-breadcrumb-qr.svg"
+}

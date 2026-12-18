@@ -1,0 +1,62 @@
+{
+  "id": "0369-one-pan-creamy-mini-meatball-orecchiette",
+  "seq": 369,
+  "title": "One-Pan Creamy Mini Meatball Orecchiette",
+  "description": "Bite-sized turkey or beef meatballs simmered right in the pan with orecchiette, marinara and cream for a rich, saucy weeknight dinner. Everything cooks in one pan, so cleanup is easy.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Meatballs",
+      "items": [
+        "1 lb ground turkey or lean ground beef",
+        "1 tbsp Worcestershire sauce",
+        "2 cloves garlic, minced",
+        "1/2 tbsp fresh parsley, chopped",
+        "1 tsp Italian seasoning",
+        "1 tsp paprika",
+        "1 tsp salt",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "3 tbsp olive oil",
+        "2 cups low-sodium chicken broth",
+        "1/2 lb orecchiette pasta",
+        "1/2 tsp red pepper flakes",
+        "2 cups marinara sauce",
+        "1 cup heavy cream",
+        "1 1/2 cups Parmesan cheese (1/2 cup grated, 1 cup shaved)"
+      ]
+    }
+  ],
+  "steps": [
+    "Combine all meatball ingredients in a bowl and mix well.",
+    "Roll the mixture into small meatballs, about 1 tsp each.",
+    "Heat the olive oil in a large deep pan over medium heat.",
+    "Add the meatballs and cook, stirring often for even browning, until nearly cooked through, about 6 minutes.",
+    "Drain off some of the excess fat if there is a lot.",
+    "Add the chicken broth, pasta and red pepper flakes; the broth should just about cover the pasta.",
+    "Simmer, stirring occasionally, until the pasta is nearly al dente, following the package time.",
+    "Stir in the marinara and heavy cream and simmer until the sauce thickens slightly and the pasta is tender.",
+    "Remove from the heat, stir in the Parmesan and serve."
+  ],
+  "tips": [
+    "This makes a very saucy pasta; cut back on the marinara, cream and Parmesan if you prefer it less saucy.",
+    "Ground turkey or lean ground beef both work for the meatballs.",
+    "Keep the meatballs small (about 1 tsp) so they cook quickly and fit on a fork with the pasta."
+  ],
+  "creator": "Chloe Goebel (@chloeg.eats)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/De7zcf0uXj2/",
+  "source_url_normalized": "https://instagram.com/reel/De7zcf0uXj2",
+  "submitted_url": "https://www.instagram.com/reel/De7zcf0uXj2/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:17:11+00:00",
+  "cover": "media/0369-one-pan-creamy-mini-meatball-orecchiette.jpg",
+  "qr": "media/0369-one-pan-creamy-mini-meatball-orecchiette-qr.svg"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "0370-steak-and-mozzarella-bow-tie-pasta-salad",
+  "seq": 370,
+  "title": "Steak and Mozzarella Bow Tie Pasta Salad",
+  "description": "A bright, hearty pasta salad tossing farfalle with juicy seared steak, sweet cherry tomatoes, creamy mozzarella and peppery arugula. It's finished with olive oil and balsamic glaze for an easy, satisfying dinner.",
+  "category": "Salads",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~8 oz bow tie (farfalle) pasta",
+        "~12 oz steak (such as sirloin or ribeye)",
+        "~1 tbsp olive oil, for searing",
+        "Salt and black pepper, to taste",
+        "~1 1/2 cups cherry tomatoes, halved",
+        "~8 oz fresh mozzarella balls (ciliegine or pearls)",
+        "~3 cups arugula",
+        "~2 tbsp extra-virgin olive oil, for dressing",
+        "~1 tbsp balsamic glaze"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the bow tie pasta in salted boiling water according to package directions until al dente.",
+    "Drain the pasta and let it cool slightly in a large mixing bowl.",
+    "Season the steak generously with salt and pepper.",
+    "Sear the steak in a hot skillet with olive oil over medium-high heat for 3–5 minutes per side, until medium-rare.",
+    "Rest the steak for 5 minutes, then cut it into bite-size cubes.",
+    "Add the cherry tomatoes and mozzarella balls to the pasta.",
+    "Add the cubed steak and arugula to the bowl.",
+    "Drizzle with olive oil and balsamic glaze.",
+    "Toss everything together until evenly coated, then season with salt and pepper to taste.",
+    "Serve in bowls."
+  ],
+  "tips": [
+    "Let the pasta cool a bit before adding the arugula so the greens don't wilt too much.",
+    "Rest the steak before cubing to keep it juicy; a pink, medium-rare center works best here."
+  ],
+  "creator": "evelina.lodianoy",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7708107886253165854/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7708107886253165854",
+  "submitted_url": "https://www.tiktokv.com/share/video/7708107886253165854/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:17:31+00:00",
+  "cover": "media/0370-steak-and-mozzarella-bow-tie-pasta-salad.jpg",
+  "qr": "media/0370-steak-and-mozzarella-bow-tie-pasta-salad-qr.svg"
+}

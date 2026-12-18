@@ -1,0 +1,65 @@
+{
+  "id": "0371-chicken-gnocchi-soup-with-white-beans-and-spinach",
+  "seq": 371,
+  "title": "Chicken Gnocchi Soup with White Beans and Spinach",
+  "description": "A cozy, tomato-tinged chicken soup loaded with vegetables, tender gnocchi, creamy cannellini beans and spinach, simmered with a Parmesan rind for deep savory flavor. It's perfect for chilly days.",
+  "category": "Soups & Stews",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "55 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1.5 lbs chicken breast",
+        "2 tbsp avocado oil",
+        "3 stalks celery, diced",
+        "~2 medium carrots, diced",
+        "1/2 onion, diced",
+        "3 cloves garlic, minced",
+        "2 tbsp tomato paste",
+        "~1 1/2 tsp garlic powder, divided",
+        "~1 tsp onion powder",
+        "~1 tsp paprika",
+        "~2 tsp Italian seasoning, divided",
+        "~1/4 tsp red pepper flakes",
+        "2 bay leaves",
+        "6 cups chicken broth or bone broth",
+        "1/4 cup half and half",
+        "1 Parmesan rind, plus grated Parmesan for topping",
+        "1 (15 oz) can cannellini beans, rinsed and drained",
+        "16 oz gnocchi (mini gnocchi work well)",
+        "~3 cups spinach, chopped",
+        "salt, to taste",
+        "black pepper, to taste",
+        "crusty bread, for serving (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Rub the chicken with avocado oil, then season with garlic powder, onion powder, paprika, Italian seasoning and red pepper flakes.",
+    "Sear the chicken in a large pot over medium-high heat until browned on both sides, then remove to a plate.",
+    "Add the celery, carrots, onion and garlic to the pot and cook over medium heat for about 5 minutes, until softened.",
+    "Stir in the tomato paste along with more garlic powder and Italian seasoning.",
+    "Pour in the broth, then return the chicken to the pot with the Parmesan rind, bay leaves and half and half.",
+    "Simmer for about 30 minutes, until the chicken is cooked through.",
+    "Remove the chicken, shred it with two forks, and discard the bay leaves.",
+    "Add the cannellini beans to the pot, then return the shredded chicken.",
+    "Add the gnocchi and spinach and simmer until the gnocchi is tender, about 3 to 5 minutes.",
+    "Season with salt and pepper, then serve topped with grated Parmesan and crusty bread."
+  ],
+  "tips": [
+    "Add salt at the end, since the broth already contains sodium.",
+    "To save time, use pre-diced vegetables and a rotisserie chicken.",
+    "Any white bean works in place of cannellini."
+  ],
+  "creator": "Katlyn Prater, RD, LD (@wakeupforwellness)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/Dfx8QjERxpQ/",
+  "source_url_normalized": "https://instagram.com/reel/Dfx8QjERxpQ",
+  "submitted_url": "https://www.instagram.com/reel/Dfx8QjERxpQ/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:18:09+00:00",
+  "cover": "media/0371-chicken-gnocchi-soup-with-white-beans-and-spinach.jpg",
+  "qr": "media/0371-chicken-gnocchi-soup-with-white-beans-and-spinach-qr.svg"
+}
