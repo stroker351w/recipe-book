@@ -1,0 +1,80 @@
+{
+  "id": "0176-french-onion-soup-pizza",
+  "seq": 176,
+  "title": "French Onion Soup Pizza",
+  "description": "A rich, homemade roasted-bone beef stock becomes a thick, jammy French onion soup that's spread over a crisp, blistered pizza crust and topped with melty cheese. All the cozy flavor of the classic bistro soup in pizza form.",
+  "category": "Breads & Baking",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "5 hr",
+  "ingredients": [
+    {
+      "section": "Beef Stock",
+      "items": [
+        "~3 lb beef marrow bones, cut into rounds",
+        "~1 lb beef stew meat, cubed",
+        "~1 tbsp neutral oil",
+        "1 onion, quartered",
+        "2 carrots, chopped",
+        "2 stalks celery, chopped",
+        "~1 cup red wine",
+        "~10 cups water",
+        "salt to taste"
+      ]
+    },
+    {
+      "section": "French Onion Soup Topping",
+      "items": [
+        "~4 large yellow onions, thinly sliced",
+        "~2 tbsp reserved beef pan drippings or butter",
+        "~1 tbsp butter, softened",
+        "~1 tbsp all-purpose flour",
+        "~1 1/2 cups beef stock (from above)",
+        "salt and pepper to taste"
+      ]
+    },
+    {
+      "section": "Pizza",
+      "items": [
+        "1 ball pizza dough (~1 lb), made with bread flour",
+        "~1 1/2 cups shredded mozzarella",
+        "~1/2 cup shredded Gruyère",
+        "~1 tbsp olive oil",
+        "~2 tbsp grated Parmesan",
+        "~1 tbsp fresh chives, finely chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Arrange the marrow bones on a rack set in a sheet pan and roast at 425°F for 45 minutes.",
+    "Strain and reserve the pan drippings from the roasted bones.",
+    "In a large stockpot over medium-high heat, brown the cubed beef in oil.",
+    "Add the onion, carrots, and celery and cook until lightly browned, about 5 minutes.",
+    "Deglaze with red wine, then add the roasted bones back to the pot.",
+    "Cover with water, bring to a boil, then reduce to a gentle simmer for ~3 hours, skimming as needed.",
+    "Strain the stock and season with salt.",
+    "In a wide skillet over medium-low heat, cook the sliced onions in the reserved drippings, stirring often, until deeply caramelized, 45–60 minutes.",
+    "Mash the softened butter and flour together into a paste (beurre manié) and stir it into the onions.",
+    "Ladle in beef stock and simmer, stirring, until thick and jammy enough to spread, about 10 minutes. Season with salt and pepper and let cool slightly.",
+    "Place a baking steel or stone in the oven and preheat to 550°F for at least 45 minutes.",
+    "Stretch the dough into a ~14-inch round on a floured surface and transfer to a floured peel.",
+    "Spread the onion soup mixture over the dough, leaving a border, then top with mozzarella and Gruyère.",
+    "Slide the pizza onto the baking steel and bake at 550°F for about 8 minutes, until the crust is blistered and the cheese is bubbling.",
+    "Brush or drizzle olive oil on the crust.",
+    "Slice, then finish with grated Parmesan and chopped chives."
+  ],
+  "tips": [
+    "The onion soup must be reduced until thick and spreadable so the pizza doesn't get soggy.",
+    "A baking steel preheated at 550°F gives the best charred, crisp crust in a home oven.",
+    "Use store-bought beef stock to save time if you don't want to make it from scratch."
+  ],
+  "creator": "Ted's Zaza",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQRu34SDT-l/",
+  "source_url_normalized": "https://instagram.com/reel/DQRu34SDT-l",
+  "submitted_url": "https://www.instagram.com/reel/DQRu34SDT-l/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:49:25+00:00",
+  "cover": "media/0176-french-onion-soup-pizza.jpg",
+  "qr": "media/0176-french-onion-soup-pizza-qr.svg"
+}

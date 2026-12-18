@@ -1,0 +1,84 @@
+{
+  "id": "0172-chicken-alfredo-garlic-bread",
+  "seq": 172,
+  "title": "Chicken Alfredo Garlic Bread",
+  "description": "Crispy Italian bread spread with herby garlic butter, then piled with creamy homemade Alfredo, melty mozzarella and smoky seared chicken. It's a pull-apart, cheesy crowd-pleaser that eats like a meal.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1 lb boneless skinless chicken breast, halved lengthwise and pounded to an even thickness",
+        "Salt, to taste",
+        "1 tbsp smoked paprika",
+        "1 tbsp garlic powder",
+        "1 tsp black pepper",
+        "1 tsp onion powder",
+        "2 tbsp clarified butter or oil, for cooking"
+      ]
+    },
+    {
+      "section": "Alfredo Sauce",
+      "items": [
+        "2 tbsp butter",
+        "2 tbsp garlic, finely minced",
+        "1 cup heavy whipping cream",
+        "1/2 cup Parmesan cheese, freshly grated",
+        "1 tsp black pepper",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "section": "Garlic Butter",
+      "items": [
+        "1/2 cup unsalted butter, softened",
+        "1 tbsp garlic, finely minced",
+        "1 tbsp fresh parsley, finely chopped",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "To Assemble",
+      "items": [
+        "1 loaf Italian bread",
+        "1 cup mozzarella cheese, shredded",
+        "~1 tbsp fresh parsley, chopped, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F.",
+    "Pat the chicken dry and season both sides with salt, smoked paprika, garlic powder, black pepper and onion powder.",
+    "Heat the clarified butter or oil in a pan over medium heat.",
+    "Cook the chicken 4-5 minutes per side, until it reaches 165°F inside.",
+    "Remove the chicken, slice it and set aside.",
+    "In another pan, melt the butter over medium-low heat, add the garlic and sauté until fragrant.",
+    "Pour in the cream and bring to a boil.",
+    "Gradually stir in the Parmesan, then season with salt and black pepper.",
+    "Simmer over medium-low heat until the sauce thickens.",
+    "Mix the softened butter, garlic, parsley and a pinch of salt to make the garlic butter.",
+    "Cut the loaf in half lengthwise and spread 2-3 tbsp garlic butter on the cut side.",
+    "Spread a layer of Alfredo sauce over the bread.",
+    "Top with mozzarella and the sliced chicken.",
+    "Drizzle more Alfredo sauce on top and sprinkle with parsley.",
+    "Place on a baking sheet and bake 20-25 minutes, until the bread is crispy and the cheese is melted and golden.",
+    "Serve warm with leftover Alfredo sauce for dipping."
+  ],
+  "tips": [
+    "Pound the chicken to an even thickness so it cooks evenly and stays juicy.",
+    "Save some Alfredo sauce to serve on the side for dipping.",
+    "The bread is done when the edges are crisp and the cheese is bubbly and golden."
+  ],
+  "creator": "Iram Mansoor",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DPhRxLiCYJT/",
+  "source_url_normalized": "https://instagram.com/reel/DPhRxLiCYJT",
+  "submitted_url": "https://www.instagram.com/reel/DPhRxLiCYJT/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:47:44+00:00",
+  "cover": "media/0172-chicken-alfredo-garlic-bread.jpg",
+  "qr": "media/0172-chicken-alfredo-garlic-bread-qr.svg"
+}

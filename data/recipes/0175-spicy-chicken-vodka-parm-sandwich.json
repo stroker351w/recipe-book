@@ -1,0 +1,83 @@
+{
+  "id": "0175-spicy-chicken-vodka-parm-sandwich",
+  "seq": 175,
+  "title": "Spicy Chicken Vodka Parm Sandwich",
+  "description": "A giant toasted loaf stacked with six crispy chicken cutlets, spicy homemade vodka sauce, melty fresh mozzarella and basil. It is a messy, saucy sandwich made for sharing.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "40 min",
+  "ingredients": [
+    {
+      "section": "Spicy Vodka Sauce",
+      "items": [
+        "~2 tbsp butter",
+        "~1 small shallot, finely diced",
+        "~3 cloves garlic, minced",
+        "~1 tsp red pepper flakes",
+        "~1/3 cup tomato paste",
+        "~1/4 cup vodka",
+        "~3/4 cup heavy cream",
+        "~1/2 cup grated Parmesan cheese",
+        "salt to taste"
+      ]
+    },
+    {
+      "section": "Chicken Cutlets",
+      "items": [
+        "~3 boneless skinless chicken breasts, halved horizontally into 6 thin cutlets",
+        "~1/2 cup all-purpose flour",
+        "~2 large eggs, beaten",
+        "~1 1/2 cups Italian-style breadcrumbs",
+        "~1/4 cup grated Parmesan cheese",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1 cup neutral oil, for frying"
+      ]
+    },
+    {
+      "section": "Garlic Herb Butter",
+      "items": [
+        "~4 tbsp butter, softened",
+        "~2 cloves garlic, minced",
+        "~1 tbsp fresh parsley, chopped"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "1 large crusty Italian or sourdough loaf, split lengthwise",
+        "~8 oz fresh mozzarella, sliced",
+        "~1 handful fresh basil leaves, torn"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt butter in a saucepan over medium heat, add shallot and cook 2–3 minutes until soft.",
+    "Add garlic and red pepper flakes and cook 30 seconds until fragrant.",
+    "Stir in tomato paste and cook 3–4 minutes until it darkens.",
+    "Pour in vodka and simmer 1–2 minutes to cook off the alcohol.",
+    "Stir in cream and Parmesan, simmer on low 5 minutes until thick, season with salt and keep warm.",
+    "Pound the chicken cutlets to an even 1/4-inch thickness and season with salt and pepper.",
+    "Dredge each cutlet in flour, dip in egg, then press into breadcrumbs mixed with Parmesan.",
+    "Fry cutlets in hot oil over medium-high heat 3–4 minutes per side until golden and cooked through to 165°F; drain on a rack.",
+    "Mix softened butter with garlic and parsley and spread over the cut sides of the loaf.",
+    "Toast the bread cut-side down in a skillet or under the broiler until golden and crisp.",
+    "Layer the bottom half with cutlets, spooning vodka sauce between layers.",
+    "Top with fresh mozzarella and basil, then broil 2–3 minutes until the cheese melts.",
+    "Close the sandwich, slice into portions and pour extra warm vodka sauce over the top before serving."
+  ],
+  "tips": [
+    "Make extra vodka sauce for pouring over the cut sandwich, as shown in the video.",
+    "Adjust the heat by increasing or reducing the red pepper flakes in the sauce."
+  ],
+  "creator": "Jordan Lewis (@4grills4girls)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DPxf0BAjCuz/",
+  "source_url_normalized": "https://instagram.com/reel/DPxf0BAjCuz",
+  "submitted_url": "https://www.instagram.com/reel/DPxf0BAjCuz/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:49:01+00:00",
+  "cover": "media/0175-spicy-chicken-vodka-parm-sandwich.jpg",
+  "qr": "media/0175-spicy-chicken-vodka-parm-sandwich-qr.svg"
+}

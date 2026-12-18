@@ -1,0 +1,62 @@
+{
+  "id": "0173-s-mores-chocolate-chip-cookies",
+  "seq": 173,
+  "title": "S'mores Chocolate Chip Cookies",
+  "description": "Big, bakery-style chocolate chip cookies baked right over a graham cracker, chocolate square and marshmallow for a gooey s'mores surprise in every bite. Rich with brown sugar, vanilla and a hint of espresso, they're pure campfire nostalgia from the oven.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "13 min",
+  "ingredients": [
+    {
+      "section": "Cookie Dough",
+      "items": [
+        "1/2 cup (113g) salted butter, melted",
+        "1/3 cup (67g) granulated sugar",
+        "1/2 cup (100g) dark brown sugar",
+        "1 large egg, room temperature",
+        "1 tbsp (15g) vanilla bean paste",
+        "1 1/4 cups (156g) all-purpose flour",
+        "1/2 tsp baking soda",
+        "1/2 tsp espresso powder",
+        "1 cup (170g) semisweet chocolate chips"
+      ]
+    },
+    {
+      "section": "S'mores Base",
+      "items": [
+        "8 squares graham crackers",
+        "1/2 cup (85g) mini chocolate rectangles (such as Hershey's)",
+        "8 large marshmallows"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line a baking sheet with parchment paper.",
+    "In a large bowl, whisk the melted butter, granulated sugar and brown sugar for 2 to 3 minutes until well combined.",
+    "Add the egg and whisk for 1 to 2 minutes until smooth.",
+    "Add the vanilla bean paste and mix to combine.",
+    "In a separate bowl, whisk together the flour, baking soda and espresso powder.",
+    "Gradually fold the dry ingredients into the wet mixture until just combined.",
+    "Fold in the chocolate chips just until distributed; avoid overmixing.",
+    "Place graham cracker squares on the baking sheet, 3 to 4 per sheet, spaced 2 to 3 inches apart.",
+    "Top each graham cracker with a few chocolate rectangles, then a marshmallow.",
+    "Scoop a portion of cookie dough (about 1/8 of the batch), flatten it slightly and press it over each marshmallow, covering it completely.",
+    "Bake for 12 to 13 minutes, until the edges are golden and crisp and the centers are still soft.",
+    "Let cool completely, 25 to 30 minutes, before serving."
+  ],
+  "tips": [
+    "Bake only 3 to 4 cookies per sheet since they spread into large cookies.",
+    "Make sure the dough fully covers the marshmallow so it doesn't leak out and burn.",
+    "Pressing a few extra chocolate pieces on top right after baking gives them a bakery look."
+  ],
+  "creator": "Iram Mansoor (@iramsfoodstory)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQM-WPIkQls/",
+  "source_url_normalized": "https://instagram.com/reel/DQM-WPIkQls",
+  "submitted_url": "https://www.instagram.com/reel/DQM-WPIkQls/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:48:09+00:00",
+  "cover": "media/0173-s-mores-chocolate-chip-cookies.jpg",
+  "qr": "media/0173-s-mores-chocolate-chip-cookies-qr.svg"
+}

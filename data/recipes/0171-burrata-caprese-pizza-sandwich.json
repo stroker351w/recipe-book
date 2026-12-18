@@ -1,0 +1,75 @@
+{
+  "id": "0171-burrata-caprese-pizza-sandwich",
+  "seq": 171,
+  "title": "Burrata Caprese Pizza Sandwich",
+  "description": "A blistered, pizza-oven flatbread folded around fresh basil pesto, creamy burrata, peppery arugula and garlicky seared cherry tomatoes, finished with a drizzle of balsamic glaze. It's a taste of an Italian summer you can hold in your hands.",
+  "category": "Vegetarian Mains",
+  "servings": "2",
+  "prep_time": "20 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Pesto",
+      "items": [
+        "~2 cloves garlic, peeled",
+        "~1/4 tsp coarse salt",
+        "~2 tbsp pine nuts",
+        "~2 cups fresh basil leaves",
+        "~1/3 cup Parmesan cheese, finely grated",
+        "~1/4 cup extra-virgin olive oil"
+      ]
+    },
+    {
+      "section": "Seared Tomatoes",
+      "items": [
+        "~1 cup cherry tomatoes, halved",
+        "~3 tbsp olive oil",
+        "~2 cloves garlic, smashed",
+        "salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "~1 ball pizza dough (about 9 oz), at room temperature",
+        "~1 tbsp olive oil, for brushing",
+        "~1 cup arugula",
+        "1 ball burrata (about 8 oz)",
+        "~1 tbsp balsamic glaze",
+        "~1/4 tsp red pepper flakes",
+        "extra-virgin olive oil, for drizzling",
+        "flaky salt and black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Add the garlic and salt to a mortar and pound into a paste.",
+    "Add the pine nuts and pound until mostly crushed.",
+    "Add the basil a handful at a time and grind until finely broken down.",
+    "Grate in the Parmesan, stir in the olive oil, and grind into a thick pesto.",
+    "Heat the olive oil in a skillet over medium-high heat with the smashed garlic.",
+    "Add the tomatoes cut side down and sear for 2 to 3 minutes until blistered and softened; season with salt and pepper.",
+    "Stretch the pizza dough into a long oval on a floured surface.",
+    "Bake in a very hot pizza oven (or a 550°F oven on a preheated pizza stone) for 1 to 3 minutes until puffed and charred in spots.",
+    "Brush the warm crust with olive oil.",
+    "Spread the pesto over the crust and top with arugula.",
+    "Tear open the burrata and spread it over the arugula.",
+    "Spoon the seared tomatoes over the burrata.",
+    "Drizzle with olive oil and balsamic glaze, then sprinkle with red pepper flakes, flaky salt and black pepper.",
+    "Fold the crust over the fillings, cut in half, and serve right away."
+  ],
+  "tips": [
+    "Pounding the pesto in a mortar and pestle gives a coarser, more fragrant texture than a blender.",
+    "No pizza oven? Bake the dough on a preheated pizza stone or steel at your oven's highest setting until puffed and spotted.",
+    "Leave one side of the crust bare when topping so it folds easily into a sandwich."
+  ],
+  "creator": "Yarin Danieli",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DND1RnkxSdc/",
+  "source_url_normalized": "https://instagram.com/reel/DND1RnkxSdc",
+  "submitted_url": "https://www.instagram.com/reel/DND1RnkxSdc/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:47:17+00:00",
+  "cover": "media/0171-burrata-caprese-pizza-sandwich.jpg",
+  "qr": "media/0171-burrata-caprese-pizza-sandwich-qr.svg"
+}
