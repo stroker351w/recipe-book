@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from common import CONFIG, VOLUMES_FILE, load_json, load_recipes, save_json  # noqa: E402
 
-SIZE = int(CONFIG.get("volume_size", 50))
+SIZE = int(CONFIG.get("volume_size", 100))
 
 
 def _date_range(recipes):
