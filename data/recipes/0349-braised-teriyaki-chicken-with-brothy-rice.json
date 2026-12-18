@@ -1,0 +1,63 @@
+{
+  "id": "0349-braised-teriyaki-chicken-with-brothy-rice",
+  "seq": 349,
+  "title": "Braised Teriyaki Chicken with Brothy Rice",
+  "description": "Glossy teriyaki-braised chicken thighs and onions served over fluffy rice in a pool of rich, savory bone broth. It's a cozy, soul-warming bowl that's perfect for chilly fall evenings.",
+  "category": "Soups & Stews",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Teriyaki Chicken",
+      "items": [
+        "~2 lb boneless chicken thighs",
+        "~1 tbsp neutral oil",
+        "~1/2 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1/2 cup teriyaki sauce",
+        "~3 cloves garlic, smashed",
+        "1 medium yellow onion, sliced",
+        "~1/4 cup water or chicken broth"
+      ]
+    },
+    {
+      "section": "Bowls",
+      "items": [
+        "~4 cups cooked white rice",
+        "~4 cups chicken bone broth, hot",
+        "~2 green onions, sliced",
+        "~2 tbsp fresh cilantro, chopped",
+        "~1 tsp chili crisp or chili flakes, to taste",
+        "1 lemon, cut into wedges"
+      ]
+    }
+  ],
+  "steps": [
+    "Pat the chicken thighs dry and season with salt and pepper.",
+    "Heat the oil in a large skillet over medium-high heat.",
+    "Sear the chicken for 4–5 minutes per side until deeply browned.",
+    "Pour in the teriyaki sauce and add the garlic, turning the chicken to coat.",
+    "Add the sliced onion and the water or broth.",
+    "Cover, reduce heat to medium-low, and braise for 15–20 minutes until the chicken is tender and the sauce is thick and glossy, basting occasionally.",
+    "Rest the chicken for a few minutes, then slice it.",
+    "Heat the bone broth until steaming.",
+    "Pack rice into a small cup and turn it out into a shallow bowl.",
+    "Ladle hot bone broth around the rice.",
+    "Arrange the sliced chicken and braised onions beside the rice and spoon over some sauce.",
+    "Top with green onions, cilantro, and chili crisp, and serve with a lemon wedge."
+  ],
+  "tips": [
+    "Molding the rice in a small bowl before adding broth keeps it neat and lets it soak up the broth gradually.",
+    "A squeeze of lemon right before eating brightens the rich teriyaki and broth."
+  ],
+  "creator": "Ehigra Ohunyon",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1515422340609042&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1K5dcc2AiH",
+  "submitted_url": "https://www.facebook.com/share/r/1K5dcc2AiH/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:06:32+00:00",
+  "cover": "media/0349-braised-teriyaki-chicken-with-brothy-rice.jpg",
+  "qr": "media/0349-braised-teriyaki-chicken-with-brothy-rice-qr.svg"
+}

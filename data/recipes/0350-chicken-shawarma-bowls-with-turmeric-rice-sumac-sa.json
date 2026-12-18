@@ -1,0 +1,103 @@
+{
+  "id": "0350-chicken-shawarma-bowls-with-turmeric-rice-sumac-sa",
+  "seq": 350,
+  "title": "Chicken Shawarma Bowls with Turmeric Rice, Sumac Salad and Garlic White Sauce",
+  "description": "Warmly spiced, pan-seared shawarma chicken served over golden turmeric basmati rice with a bright sumac cucumber-tomato salad and a creamy garlic white sauce. It's a takeout favorite you can make at home for the whole family.",
+  "category": "Chicken & Poultry",
+  "servings": "3-4",
+  "prep_time": "30 min",
+  "cook_time": "40 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "4-5 boneless skinless chicken thighs (or breasts)",
+        "4-5 tbsp olive oil, plus ~1 tbsp for the pan",
+        "3 tbsp lemon juice",
+        "4-6 cloves garlic, minced or grated",
+        "2 tsp salt",
+        "1 tbsp onion powder",
+        "1 tsp garlic powder",
+        "1 tsp allspice",
+        "2-3 tsp tomato paste (optional)",
+        "2-3 bay leaves",
+        "2-3 tsp baharat (or use the spices below)",
+        "1 tsp black pepper",
+        "1 tbsp paprika",
+        "1 tbsp ground cumin",
+        "1 tbsp ground coriander",
+        "1/2 tsp cinnamon",
+        "1-2 tsp turmeric",
+        "1/2 tsp ground cloves"
+      ]
+    },
+    {
+      "section": "Rice",
+      "items": [
+        "1 1/4 cups basmati rice",
+        "2 cups water",
+        "1 tsp chicken bouillon powder",
+        "1 tsp turmeric",
+        "1/2 tsp paprika",
+        "1 tsp onion powder",
+        "1-2 tsp ghee",
+        "~1 tbsp lemon juice"
+      ]
+    },
+    {
+      "section": "Salad",
+      "items": [
+        "4 baby cucumbers, sliced",
+        "2 cups cherry tomatoes",
+        "1 large red onion, sliced",
+        "~2 tbsp olive oil",
+        "Salt and pepper, to taste",
+        "1 tsp sumac",
+        "~2 tbsp fresh parsley, chopped"
+      ]
+    },
+    {
+      "section": "White Sauce",
+      "items": [
+        "1/2 cup mayonnaise",
+        "1 cup whole-milk Greek yogurt",
+        "4-5 cloves garlic, minced",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper",
+        "1 lemon, juiced",
+        "1 tsp white vinegar",
+        "2-3 tsp olive oil",
+        "1 tbsp parsley, chopped",
+        "1 tsp dried oregano"
+      ]
+    }
+  ],
+  "steps": [
+    "Pat the chicken very dry and place it in a large bowl.",
+    "Add all the chicken marinade ingredients and massage them into the chicken.",
+    "Cover and marinate for at least 1 hour, ideally overnight in the fridge.",
+    "Heat an oiled pan over medium-high heat and cook the chicken 3-5 minutes per side until fully cooked and charred in spots; set aside.",
+    "Rinse the rice under cold water until the water runs clear.",
+    "Add the rice, water, bouillon powder, turmeric, paprika and onion powder to a pot and bring to a rolling boil.",
+    "Cover, reduce the heat to the lowest setting and cook for 20 minutes.",
+    "Turn off the heat and let the rice steam, covered, for 10 minutes.",
+    "Add the ghee and lemon juice and fluff gently with a fork.",
+    "For the salad, toss the cucumbers, tomatoes, red onion, olive oil, salt, pepper, sumac and parsley together gently.",
+    "For the white sauce, stir all the sauce ingredients together until smooth and creamy.",
+    "Slice the chicken and serve over the rice with the salad, drizzled with white sauce."
+  ],
+  "tips": [
+    "Chicken thighs are recommended, but chicken breasts work just as well.",
+    "If you can't find baharat, use the listed individual spices instead.",
+    "Marinate overnight for the most flavorful chicken."
+  ],
+  "creator": "Marisa Kapeal",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1270179011867516&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1MwLRT5yR6",
+  "submitted_url": "https://www.facebook.com/share/r/1MwLRT5yR6/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:07:03+00:00",
+  "cover": "media/0350-chicken-shawarma-bowls-with-turmeric-rice-sumac-sa.jpg",
+  "qr": "media/0350-chicken-shawarma-bowls-with-turmeric-rice-sumac-sa-qr.svg"
+}

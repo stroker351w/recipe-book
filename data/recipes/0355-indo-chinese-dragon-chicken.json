@@ -1,0 +1,70 @@
+{
+  "id": "0355-indo-chinese-dragon-chicken",
+  "seq": 355,
+  "title": "Indo-Chinese Dragon Chicken",
+  "description": "Crispy, peppery fried chicken thighs tossed in a glossy sweet, tangy and spicy sauce with garlic, ginger and peppers. This beloved Indo-Chinese fusion dish beats any takeaway and comes together quickly in your own kitchen.",
+  "category": "Chicken & Poultry",
+  "servings": "3-4",
+  "prep_time": "20 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1.1 lb (500 g) boneless chicken thighs, cut into bite-sized pieces",
+        "2 tsp black peppercorns, cracked",
+        "1 tsp red chili flakes",
+        "1 tbsp ginger, finely chopped",
+        "1 tbsp garlic, finely chopped",
+        "2 tbsp all-purpose flour",
+        "2 tbsp cornstarch",
+        "1 tsp salt",
+        "1 large egg",
+        "~2 cups vegetable oil, for shallow frying"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "3-4 tbsp vegetable oil",
+        "2 tbsp garlic, chopped",
+        "1 tbsp ginger, chopped",
+        "1 mild green chili, thinly sliced",
+        "1/2 red bell pepper, diced",
+        "1/2 green bell pepper, diced",
+        "1 tsp black peppercorns, cracked",
+        "2 tbsp red chili paste",
+        "4 tbsp tomato ketchup",
+        "1 tbsp dark soy sauce",
+        "2 tbsp fresh cilantro, finely chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Cut the chicken thighs into bite-sized pieces.",
+    "In a bowl, combine the chicken with the cracked pepper, chili flakes, garlic, ginger, salt, flour, cornstarch and egg.",
+    "Mix well until every piece has a thin coating of batter.",
+    "Heat the frying oil in a pan over medium heat; it should not be too hot.",
+    "Carefully add the chicken in batches without overcrowding the pan and fry for 5-6 minutes until crusty and cooked through.",
+    "Drain the chicken of excess oil and cut a piece open to make sure it is not raw in the middle.",
+    "In a clean pan over medium heat, heat 3-4 tbsp vegetable oil.",
+    "Add the garlic, ginger, green chili and bell peppers and sauté over medium-high heat for 30-40 seconds without browning.",
+    "Add the cracked pepper, red chili paste, ketchup and dark soy sauce and cook for 30-40 seconds.",
+    "Add the fried chicken and toss to coat in the sauce for no more than about 1 minute to keep the crust crisp.",
+    "Add the chopped cilantro, toss well and serve hot."
+  ],
+  "tips": [
+    "Chicken breast works if you prefer it, but thighs have more flavor and don't overcook easily; bone-in chicken can also be used.",
+    "Keep the frying oil at medium heat so the chicken develops a good crust while cooking through without burning.",
+    "Don't cook the chicken in the sauce longer than a minute or so, or it will lose its crust."
+  ],
+  "creator": "Swadish",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1261782962425979&_rdr",
+  "source_url_normalized": "https://facebook.com/share/v/1JXNYijpUW",
+  "submitted_url": "https://www.facebook.com/share/v/1JXNYijpUW/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:09:19+00:00",
+  "cover": "media/0355-indo-chinese-dragon-chicken.jpg",
+  "qr": "media/0355-indo-chinese-dragon-chicken-qr.svg"
+}

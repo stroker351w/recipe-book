@@ -1,0 +1,58 @@
+{
+  "id": "0356-griddle-beef-fried-rice",
+  "seq": 356,
+  "title": "Griddle Beef Fried Rice",
+  "description": "A takeout-style beef fried rice made entirely on a flat-top griddle, with seared seasoned steak, fluffy eggs, sweet onion and plenty of scallions in a savory oyster and dark soy glaze. It makes enough to enjoy again tomorrow.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4-5",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "2 cups cooked white rice, day-old and chilled",
+        "3/4 cup beef steak, cut into bite-size cubes",
+        "~1 tsp all-purpose seasoning",
+        "5 eggs, beaten",
+        "1 yellow onion, diced",
+        "2 1/2 tbsp garlic, minced",
+        "1 tsp ginger, minced",
+        "3/4 cup scallions, sliced, whites and greens separated",
+        "4 tbsp butter",
+        "3 tbsp oyster sauce",
+        "3 tbsp dark soy sauce",
+        "2 tbsp olive oil",
+        "2 tbsp avocado oil",
+        "kosher salt, to taste",
+        "black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the cubed steak with all-purpose seasoning, salt and pepper.",
+    "Preheat the griddle to medium-high and add some of the oil.",
+    "Add the diced onion and cook, stirring, until softened and lightly golden, about 4-5 minutes; push to the side.",
+    "Add more oil and the steak in a single layer; sear until browned on all sides, about 3-4 minutes, then push aside.",
+    "Pour the beaten eggs onto the griddle with a little butter and scramble until just set; move them in with the beef.",
+    "Melt the remaining butter and add the garlic, ginger and scallion whites; cook until fragrant, about 1 minute.",
+    "Spread the cold rice over the garlic mixture, breaking up clumps, and season with salt and pepper.",
+    "Drizzle the oyster sauce and dark soy sauce over the rice and toss until evenly coated and heated through, about 3-4 minutes.",
+    "Fold in the onion, beef and eggs, add the scallion greens, and toss everything together for 1-2 minutes.",
+    "Taste, adjust seasoning, and serve hot."
+  ],
+  "tips": [
+    "Use day-old, air-chilled rice so the grains stay separate and fry instead of turning mushy.",
+    "Keep the scallion whites and greens separate: whites cook with the aromatics, greens go in at the end for freshness.",
+    "Make a big batch on purpose and enjoy leftovers the next day."
+  ],
+  "creator": "The Prince Eats",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1115999381221259&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1EUSHQRpQp",
+  "submitted_url": "https://www.facebook.com/share/r/1EUSHQRpQp/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:10:01+00:00",
+  "cover": "media/0356-griddle-beef-fried-rice.jpg",
+  "qr": "media/0356-griddle-beef-fried-rice-qr.svg"
+}

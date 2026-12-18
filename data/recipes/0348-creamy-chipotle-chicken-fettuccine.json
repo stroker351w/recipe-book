@@ -1,0 +1,90 @@
+{
+  "id": "0348-creamy-chipotle-chicken-fettuccine",
+  "seq": 348,
+  "title": "Creamy Chipotle Chicken Fettuccine",
+  "description": "Smoky, spice-rubbed seared chicken breast served over fettuccine tossed in a rich, creamy chipotle-Parmesan sauce. It's a cozy weeknight dinner with a gentle kick of heat.",
+  "category": "Pasta & Noodles",
+  "servings": "6",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1.5 lb boneless skinless chicken breasts",
+        "1/2 tbsp olive oil",
+        "1 tsp chipotle powder",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "1 tsp chili powder",
+        "1 tsp dried oregano",
+        "1 tsp ground coriander",
+        "1 tsp salt",
+        "1/2 tsp black pepper",
+        "1 tbsp butter, for cooking",
+        "1 tbsp olive oil, for cooking"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "16 oz fettuccine",
+        "3 tbsp unsalted butter",
+        "1/2 yellow onion, diced",
+        "7 cloves garlic, minced",
+        "2 tbsp tomato paste",
+        "3 tbsp chipotle sauce",
+        "2 cups heavy cream",
+        "1/4 cup chicken stock",
+        "1 tsp garlic powder",
+        "1 tsp chipotle powder",
+        "1 tsp onion powder",
+        "1 tsp chili powder",
+        "1 tsp smoked paprika",
+        "1 tsp dried oregano",
+        "1/2 tsp ground cumin",
+        "1/2 tsp ground coriander (optional)",
+        "1 cup Parmesan cheese, freshly grated",
+        "1/3 cup Mexican 3-cheese blend (chihuahua, oaxaca, cotija)",
+        "Juice of 1/2 lemon",
+        "Salt and pepper to taste"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "Grated Parmesan cheese, to taste",
+        "Chopped fresh parsley, to taste",
+        "Crushed red pepper flakes, to taste (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Place the chicken in a bowl, drizzle with 1/2 tbsp olive oil, and season with the chipotle powder, garlic powder, onion powder, chili powder, oregano, coriander, salt, and pepper. Toss to coat.",
+    "Heat 1 tbsp butter and 1 tbsp olive oil in a large skillet over medium-high heat.",
+    "Sear the chicken 5-7 minutes per side until deeply browned and cooked through (165°F). Transfer to a board and rest.",
+    "Meanwhile, cook the fettuccine in salted boiling water until al dente, then drain.",
+    "In the same skillet over medium heat, melt 3 tbsp butter and sauté the onion 3-4 minutes until softened.",
+    "Add the garlic and cook 1 minute until fragrant.",
+    "Stir in the tomato paste and chipotle sauce and cook 1-2 minutes.",
+    "Pour in the heavy cream and chicken stock, then stir in the garlic powder, chipotle powder, onion powder, chili powder, smoked paprika, oregano, cumin, and coriander.",
+    "Simmer 3-5 minutes until slightly thickened.",
+    "Stir in the Parmesan and Mexican cheese until melted and smooth, then add the lemon juice and season with salt and pepper.",
+    "Add the fettuccine and toss with tongs until fully coated.",
+    "Slice the chicken and arrange over the pasta. Garnish with Parmesan, parsley, and red pepper flakes."
+  ],
+  "tips": [
+    "Use the same skillet for the sauce so the browned spice bits from the chicken flavor it.",
+    "Reserve a splash of pasta water to loosen the sauce if it gets too thick.",
+    "The coriander in the sauce and the red pepper flakes are optional; skip them for a milder dish."
+  ],
+  "creator": "The Sapor",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1986117315389686&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1FA5hcajAS",
+  "submitted_url": "https://www.facebook.com/share/r/1FA5hcajAS/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:06:12+00:00",
+  "cover": "media/0348-creamy-chipotle-chicken-fettuccine.jpg",
+  "qr": "media/0348-creamy-chipotle-chicken-fettuccine-qr.svg"
+}

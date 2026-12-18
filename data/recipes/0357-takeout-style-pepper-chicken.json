@@ -1,0 +1,81 @@
+{
+  "id": "0357-takeout-style-pepper-chicken",
+  "seq": 357,
+  "title": "Takeout-Style Pepper Chicken",
+  "description": "Tender seared chicken thigh strips and crisp-tender peppers tossed in a glossy, savory black pepper sauce. It's a perfect at-home takeout dinner served over fluffy white rice.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "45 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chicken Marinade",
+      "items": [
+        "~1.5 lb boneless skinless chicken thighs, sliced into strips",
+        "~2 tbsp light soy sauce (or Shaoxing wine)",
+        "~1 tbsp ginger and garlic paste",
+        "~1 tsp black pepper",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp onion powder",
+        "~1 tsp chicken bouillon powder",
+        "~1 tsp sugar"
+      ]
+    },
+    {
+      "section": "Pepper Sauce",
+      "items": [
+        "~3/4 cup chicken stock",
+        "~1 tbsp dark soy sauce",
+        "~1 tbsp rice vinegar",
+        "~2 tbsp oyster sauce",
+        "~1 tsp black pepper",
+        "~1/4 tsp MSG",
+        "~1 tsp sugar"
+      ]
+    },
+    {
+      "section": "Stir-Fry",
+      "items": [
+        "~2 tbsp neutral oil",
+        "1 red bell pepper, sliced into strips",
+        "1 green bell pepper, sliced into strips",
+        "1 orange bell pepper, sliced into strips",
+        "1 onion, sliced into strips",
+        "4 green onions, cut into strips, whites and greens separated",
+        "~1/4 cup chicken broth, for deglazing",
+        "~1 tbsp cornstarch mixed with 2 tbsp water",
+        "Cooked white rice, for serving",
+        "Sliced green onions, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Slice the chicken thighs into strips and place in a bowl.",
+    "Add light soy sauce, ginger and garlic paste, black pepper, garlic powder, onion powder, chicken bouillon and sugar; mix well.",
+    "Marinate for at least 30 minutes.",
+    "Meanwhile, slice the bell peppers, onion and green onions into strips and set aside.",
+    "Whisk together chicken stock, dark soy sauce, rice vinegar, oyster sauce, black pepper, MSG and sugar; set the sauce aside.",
+    "Heat oil in a pan over medium-high heat and sear the chicken on both sides until about three-quarters cooked through, then remove.",
+    "Add the peppers, onion and green onion whites to the pan and cook until tender.",
+    "Add a splash of broth to deglaze, scraping up the browned bits.",
+    "Return the chicken to the pan and toss with the vegetables.",
+    "Pour in the sauce, bring to a simmer and reduce by about half.",
+    "Stir in the cornstarch slurry, then add the green onion greens.",
+    "Simmer until the sauce thickens and the chicken is cooked through.",
+    "Serve over white rice, topped with extra sauce and sliced green onions."
+  ],
+  "tips": [
+    "Only cook the chicken about three-quarters of the way when searing; it finishes cooking in the sauce and stays tender.",
+    "Deglaze with broth to collect the fond from the pan for extra flavor in the sauce.",
+    "Shaoxing wine can stand in for light soy sauce in the marinade."
+  ],
+  "creator": "Cameron Oshodi",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1890746815508486&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1EdjrM7DbV",
+  "submitted_url": "https://www.facebook.com/share/r/1EdjrM7DbV/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:10:36+00:00",
+  "cover": "media/0357-takeout-style-pepper-chicken.jpg",
+  "qr": "media/0357-takeout-style-pepper-chicken-qr.svg"
+}
