@@ -1,0 +1,52 @@
+{
+  "id": "0109-s-mores-cookie-dough-croissants",
+  "seq": 109,
+  "title": "S'mores Cookie Dough Croissants",
+  "description": "Flaky puff pastry rolled up with a layer of chocolate chip cookie dough, baked golden with a gooey chocolate center, then crowned with toasted marshmallow fluff. A fun, over-the-top treat that tastes just like a campfire s'more.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Croissants",
+      "items": [
+        "1 sheet (~10 oz) round puff pastry, thawed",
+        "~10 oz chocolate chip cookie dough",
+        "~1/3 cup chocolate hazelnut spread or chopped chocolate (optional, for a gooey center)",
+        "1 egg, beaten"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~1 1/2 cups marshmallow fluff or meringue"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F and line a baking sheet with parchment paper.",
+    "Unroll the puff pastry into a round on a lightly floured surface.",
+    "Press the cookie dough into a thin, even layer over the pastry, leaving a 1-inch border around the edge.",
+    "Cut the round into 8 wedges with a pizza cutter.",
+    "If using, add a small spoonful of chocolate spread or chocolate at the wide end of each wedge.",
+    "Roll each wedge up from the wide end toward the point to form a croissant.",
+    "Place the croissants on the baking sheet and brush with beaten egg.",
+    "Bake for ~18 to 22 minutes, until puffed and deep golden brown.",
+    "Let cool slightly, then pipe marshmallow fluff in a zigzag along the top of each croissant.",
+    "Toast the marshmallow with a kitchen torch until golden and serve warm."
+  ],
+  "tips": [
+    "No torch? Broil the topped croissants for 30 to 60 seconds, watching closely so the marshmallow doesn't burn.",
+    "Serve warm so the chocolate center stays gooey and melty."
+  ],
+  "creator": "Micah Stewart",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DLm_LBlOeGp/",
+  "source_url_normalized": "https://instagram.com/reel/DLm_LBlOeGp",
+  "submitted_url": "https://www.instagram.com/reel/DLm_LBlOeGp/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:13:33+00:00",
+  "cover": "media/0109-s-mores-cookie-dough-croissants.jpg",
+  "qr": "media/0109-s-mores-cookie-dough-croissants-qr.svg"
+}

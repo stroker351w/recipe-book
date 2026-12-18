@@ -1,0 +1,56 @@
+{
+  "id": "0108-poutine-shot-glasses",
+  "seq": 108,
+  "title": "Poutine Shot Glasses",
+  "description": "A playful Canada Day twist on poutine: cheese curds molded into shot glasses, coated in crispy potato flakes, fried golden and filled with hot brown gravy. Sip the gravy, then eat the glass.",
+  "category": "Appetizers & Snacks",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Shot Glasses",
+      "items": [
+        "~1 lb cheese curds",
+        "~1 cup all-purpose flour",
+        "~3 large eggs",
+        "~2 cups instant potato flakes",
+        "~2 qt vegetable oil, for frying"
+      ]
+    },
+    {
+      "section": "Gravy",
+      "items": [
+        "~1 tbsp vegetable oil",
+        "1 packet (~1 oz) brown gravy mix",
+        "~1 cup water",
+        "~1 tbsp chopped chives, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Pack cheese curds tightly into a silicone shot glass mold and freeze until firm, about 2 hours.",
+    "Unmold the frozen cheese shot glasses.",
+    "Dredge each shot glass in flour, shaking off the excess.",
+    "Dip in beaten egg, letting the excess drip off.",
+    "Press into potato flakes to coat all over.",
+    "Heat oil in a deep fryer to 350°F.",
+    "Fry the shot glasses in batches until deep golden and crispy, about 2-3 minutes.",
+    "Meanwhile, make the gravy: heat oil in a skillet over medium, whisk in the gravy mix and water, and simmer until thickened, 2-3 minutes.",
+    "Drain the shot glasses briefly, then fill with hot gravy and garnish with chives.",
+    "Drink the gravy, then eat the glass."
+  ],
+  "tips": [
+    "A silicone shot glass mold is needed to shape the cheese; you can use it to make all sorts of edible shot glasses.",
+    "Keep the cheese well frozen before frying so it holds its shape and doesn't leak in the oil."
+  ],
+  "creator": "Josh Elkin",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DLkni59pAmy/",
+  "source_url_normalized": "https://instagram.com/reel/DLkni59pAmy",
+  "submitted_url": "https://www.instagram.com/reel/DLkni59pAmy/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:13:16+00:00",
+  "cover": "media/0108-poutine-shot-glasses.jpg",
+  "qr": "media/0108-poutine-shot-glasses-qr.svg"
+}

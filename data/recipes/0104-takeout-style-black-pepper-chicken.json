@@ -1,0 +1,71 @@
+{
+  "id": "0104-takeout-style-black-pepper-chicken",
+  "seq": 104,
+  "title": "Takeout-Style Black Pepper Chicken",
+  "description": "Crispy, juicy chicken thigh bites tossed with charred onion and bell pepper in a glossy, savory soy-oyster sauce with a generous kick of black pepper. A mall food court favorite you can make at home in about 15 minutes.",
+  "category": "Chicken & Poultry",
+  "servings": "3-4",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~1.5 lb boneless skinless chicken thighs, cut into bite-size pieces",
+        "~1 tbsp light soy sauce",
+        "~1 tbsp oyster sauce",
+        "~1 tsp sesame oil",
+        "~1/2 tsp chicken bouillon powder",
+        "~3 tbsp cornstarch"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "~2 tbsp light soy sauce",
+        "~1 tbsp dark soy sauce",
+        "~2 tbsp oyster sauce",
+        "~1 tbsp Shaoxing wine",
+        "~1 tbsp honey",
+        "~1/2 cup chicken stock",
+        "~1 tsp cornstarch"
+      ]
+    },
+    {
+      "section": "Stir-Fry",
+      "items": [
+        "~2 cups neutral oil, for shallow frying",
+        "1/2 onion, roughly chopped",
+        "1 green bell pepper, roughly chopped",
+        "~4 cloves garlic, roughly chopped",
+        "~1-2 tsp freshly cracked black pepper, or to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Slice the chicken thighs into bite-size pieces and place in a bowl.",
+    "Add light soy sauce, oyster sauce, sesame oil, chicken powder and cornstarch; mix well and set aside.",
+    "In a separate bowl, whisk together light soy sauce, dark soy sauce, oyster sauce, Shaoxing wine, honey, chicken stock and cornstarch for the sauce.",
+    "Roughly chop the onion and bell pepper, and roughly chop the garlic.",
+    "Heat a wok and add about 1 inch of oil.",
+    "Carefully drop in the chicken piece by piece and shallow fry until golden and lightly crispy, about 4-5 minutes; remove to a rack.",
+    "Pour off most of the oil, leaving about 1 tbsp in the wok.",
+    "Add the onion, bell pepper and garlic and cook over medium-high heat until charred and slightly softened, 2-3 minutes.",
+    "Stir the sauce and pour it in; cook about 30 seconds until glossy and thickened.",
+    "Return the chicken to the wok, add a generous amount of freshly cracked black pepper, and toss to coat. Serve immediately."
+  ],
+  "tips": [
+    "To prep the bell pepper with almost no waste, cut off the top, pull out the stem and ribs, then slice.",
+    "The sauce is ready when it turns glossy, about 30 seconds after adding it to the hot wok.",
+    "Be generous with freshly cracked black pepper; it is the star of the dish."
+  ],
+  "creator": "iankyo",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7516925783286271246/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7516925783286271246",
+  "submitted_url": "https://www.tiktokv.com/share/video/7516925783286271246/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:12:08+00:00",
+  "cover": "media/0104-takeout-style-black-pepper-chicken.jpg",
+  "qr": "media/0104-takeout-style-black-pepper-chicken-qr.svg"
+}

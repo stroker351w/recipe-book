@@ -1,0 +1,77 @@
+{
+  "id": "0111-takeout-style-beef-and-broccoli",
+  "seq": 111,
+  "title": "Takeout-Style Beef and Broccoli",
+  "description": "Tender, velvety slices of eye of round and crisp-bright broccoli tossed in a glossy, savory soy-oyster sauce. A better-than-takeout stir-fry that makes eating your vegetables easy.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "35 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Beef and Marinade",
+      "items": [
+        "~1 lb beef eye of round, sliced very thin against the grain",
+        "~1/4 tsp baking soda",
+        "~1 tbsp cornstarch",
+        "~1 tbsp Chinese light soy sauce",
+        "~1 tbsp oyster sauce",
+        "~1/4 tsp salt",
+        "~2 tbsp beef broth"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "~3/4 cup beef bone broth",
+        "~2 tbsp Chinese light soy sauce",
+        "~1 tsp dark soy sauce",
+        "~2 tbsp oyster sauce",
+        "~1 tbsp Shaoxing wine",
+        "~1 tsp sesame oil",
+        "~2 cloves garlic, grated",
+        "~1 tsp fresh ginger, grated",
+        "~1 tbsp brown sugar",
+        "~1/8 tsp white pepper",
+        "~1 tbsp cornstarch mixed with 2 tbsp water, for slurry"
+      ]
+    },
+    {
+      "section": "Vegetables and Frying",
+      "items": [
+        "~1 lb broccoli, cut into bite-size florets",
+        "~2 green onions, thinly sliced",
+        "~1/2 cup neutral oil, for shallow frying",
+        "Sesame seeds, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Slice the eye of round very thin against the grain.",
+    "In a bowl, combine the beef with baking soda, cornstarch, light soy sauce, oyster sauce, salt and beef broth; mix until fully coated.",
+    "Marinate on the counter for about 20 minutes.",
+    "Meanwhile, cut the broccoli into small, even florets and thinly slice the green onions.",
+    "Whisk together the bone broth, light soy sauce, dark soy sauce, oyster sauce, Shaoxing wine, sesame oil, garlic, ginger, brown sugar and white pepper to make the sauce.",
+    "Bring a wok of water to a boil and blanch the broccoli for about 45 seconds, until bright green; remove and drain.",
+    "Dump the water, dry the wok, and add a generous amount of oil over high heat.",
+    "Shallow fry the beef in batches until browned, then transfer to a wire rack.",
+    "Pour out the oil, add the sauce to the empty wok and bring to a simmer.",
+    "Drizzle in the cornstarch slurry, stirring, until the sauce is thick and glossy.",
+    "Return the beef and broccoli to the wok and toss to coat.",
+    "Garnish with green onions and sesame seeds and serve."
+  ],
+  "tips": [
+    "Slice the beef as thin as possible; baking soda and cornstarch in the marinade keep it tender.",
+    "Fry the beef in batches so you don't overcrowd the pan.",
+    "Pull the broccoli as soon as it turns bright green, about 45 seconds, so it stays crisp."
+  ],
+  "creator": "iankyo",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7492447136106253611/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7492447136106253611",
+  "submitted_url": "https://www.tiktokv.com/share/video/7492447136106253611/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:14:26+00:00",
+  "cover": "media/0111-takeout-style-beef-and-broccoli.jpg",
+  "qr": "media/0111-takeout-style-beef-and-broccoli-qr.svg"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "0103-budget-beijing-beef",
+  "seq": 103,
+  "title": "Budget Beijing Beef",
+  "description": "Crispy, tender strips of thinly sliced beef tossed with onion and bell pepper in a sticky, sweet-and-tangy sauce, just like your favorite takeout. Using an inexpensive cut like round and a baking soda marinade keeps it tender and affordable.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "3",
+  "prep_time": "20 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Beef and Marinade",
+      "items": [
+        "~1 lb beef round, sliced thin against the grain",
+        "~1 tbsp light soy sauce",
+        "~1 tbsp Shaoxing wine",
+        "~1/4 tsp salt",
+        "~1/4 tsp white pepper",
+        "~1/2 tsp baking soda",
+        "~2 tbsp water",
+        "~1/4 cup cornstarch"
+      ]
+    },
+    {
+      "section": "Vegetables",
+      "items": [
+        "1/2 onion, roughly chopped",
+        "1 bell pepper, roughly chopped",
+        "~4 cloves garlic, roughly chopped"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "~2 tbsp soy sauce",
+        "~2 tbsp hoisin sauce",
+        "~1 tbsp oyster sauce",
+        "~3 tbsp ketchup",
+        "~1 tsp sriracha",
+        "~1 tbsp distilled white vinegar",
+        "~2 tbsp brown sugar",
+        "~2 tbsp sweet chili sauce"
+      ]
+    },
+    {
+      "section": "For Frying and Serving",
+      "items": [
+        "~1 cup neutral oil, for shallow frying",
+        "Cooked white rice, for serving",
+        "~1 tsp toasted sesame seeds"
+      ]
+    }
+  ],
+  "steps": [
+    "Slice the beef fairly thin against the grain.",
+    "Add light soy sauce, Shaoxing wine, salt, white pepper, and baking soda to the beef and mix.",
+    "Add a splash of water and mix until absorbed.",
+    "Coat the beef with cornstarch and let it marinate for ~15 minutes.",
+    "Roughly chop the onion, bell pepper, and garlic.",
+    "Whisk together soy sauce, hoisin, oyster sauce, ketchup, sriracha, vinegar, brown sugar, and sweet chili sauce.",
+    "Heat the oil in a wok over high heat until ripping hot.",
+    "Shallow fry the beef in batches for about 1 1/2 minutes until crisp, then remove to a rack.",
+    "Pour off all but ~1 tbsp of the oil.",
+    "Stir-fry the onion, bell pepper, and garlic until fragrant.",
+    "Pour in the sauce and simmer until nicely reduced and glossy.",
+    "Return the beef to the wok and toss to coat.",
+    "Serve over a bed of rice and finish with toasted sesame seeds."
+  ],
+  "tips": [
+    "Skip pricey flank or skirt steak; a tougher, cheaper cut like round works great when sliced thin against the grain and tenderized with baking soda.",
+    "Don't overcrowd the wok when frying, or the beef will steam instead of crisp.",
+    "No sweet chili sauce? Use a bit more brown sugar instead."
+  ],
+  "creator": "iankyo",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7504688482162412843/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7504688482162412843",
+  "submitted_url": "https://www.tiktokv.com/share/video/7504688482162412843/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:11:46+00:00",
+  "cover": "media/0103-budget-beijing-beef.jpg",
+  "qr": "media/0103-budget-beijing-beef-qr.svg"
+}

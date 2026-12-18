@@ -1,0 +1,61 @@
+{
+  "id": "0110-chicken-parmesan-garlic-bread-boats",
+  "seq": 110,
+  "title": "Chicken Parmesan Garlic Bread Boats",
+  "description": "Crispy Parmesan-crusted chicken tucked into hollowed-out Texas toast garlic bread, topped with marinara and melty mozzarella. These handheld chicken parm sliders make a fun, crowd-pleasing finger food.",
+  "category": "Chicken & Poultry",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Crispy Chicken",
+      "items": [
+        "1 lb chicken cutlets",
+        "1 cup Italian-seasoned panko bread crumbs",
+        "1/2 cup grated Parmesan cheese",
+        "1 tsp salt and pepper",
+        "1 egg, beaten",
+        "~2 cups vegetable oil, for frying"
+      ]
+    },
+    {
+      "section": "Garlic Bread Boats",
+      "items": [
+        "8 pieces Texas Toast garlic bread",
+        "3/4 cup pasta sauce",
+        "8 slices mozzarella pear (fresh mozzarella)",
+        "~1 tsp Italian seasoning",
+        "~2 tbsp balsamic sandwich dressing, optional",
+        "Fresh basil leaves, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix the panko, Parmesan, salt, and pepper in a shallow dish.",
+    "Dip each chicken cutlet into the beaten egg and let the excess drip off.",
+    "Coat the chicken completely in the panko mixture.",
+    "Fry the cutlets in oil heated to 350°F until golden and cooked through, about 3 to 4 minutes per side (or air fry or bake instead).",
+    "Bake the Texas toast at 400°F for 6 minutes, or until crispy.",
+    "Press down the center of each toast slice with the back of a spoon to hollow out a boat.",
+    "Slice the chicken into bite-size strips and stuff them into the bread boats.",
+    "Top each with a spoonful of pasta sauce and a slice of mozzarella.",
+    "Sprinkle with Italian seasoning.",
+    "Bake at 350°F for 5 minutes, or until the cheese has melted.",
+    "Serve right away with fresh basil and a drizzle of balsamic sandwich dressing, if desired."
+  ],
+  "tips": [
+    "The chicken can be deep fried at 350°F, air fried, or baked depending on preference.",
+    "Use the back of a spoon to press a well into the toasted garlic bread so the fillings stay put.",
+    "Serve immediately while the cheese is hot and stretchy."
+  ],
+  "creator": "Carl Ol'Boy (@cookingwithcarrrl)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DLfUAbfMXKk/",
+  "source_url_normalized": "https://instagram.com/reel/DLfUAbfMXKk",
+  "submitted_url": "https://www.instagram.com/reel/DLfUAbfMXKk/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:13:47+00:00",
+  "cover": "media/0110-chicken-parmesan-garlic-bread-boats.jpg",
+  "qr": "media/0110-chicken-parmesan-garlic-bread-boats-qr.svg"
+}

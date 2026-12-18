@@ -1,0 +1,54 @@
+{
+  "id": "0105-griddle-scrambled-chocolate-chip-cookies-with-ice",
+  "seq": 105,
+  "title": "Griddle Scrambled Chocolate Chip Cookies with Ice Cream",
+  "description": "Chocolate chip cookie dough is spread on a hot griddle, flipped and scrambled into crispy, gooey cookie crumbles. It's served warm in bowls with vanilla ice cream and your favorite toppings for a fun summertime party dessert.",
+  "category": "Desserts",
+  "servings": "10",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Cookies",
+      "items": [
+        "~2 lb chocolate chip cookie dough",
+        "~1 tbsp butter or neutral oil, for the griddle"
+      ]
+    },
+    {
+      "section": "For Serving",
+      "items": [
+        "~1/2 gallon vanilla ice cream",
+        "~1/2 cup caramel sauce",
+        "~1/2 cup hot fudge sauce",
+        "~1/2 cup chocolate syrup",
+        "~1/2 cup toffee bits",
+        "~1/2 cup mini M&M's",
+        "~1/2 cup chopped chocolate"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat a flat-top griddle over low heat and lightly grease the surface.",
+    "Crumble the cookie dough onto the griddle and spread it into an even layer.",
+    "Cook on low heat until the bottom is golden brown, about 4 to 5 minutes.",
+    "Flip the cookie over in sections with a spatula and start scrambling it into chunks.",
+    "Cook a few minutes more until browned and set but still soft in the middle.",
+    "Move the cookie crumbles off the heat to a cooler part of the griddle.",
+    "Scoop the warm cookie crumbles into bowls.",
+    "Top each bowl with a scoop of vanilla ice cream and your choice of sauces and toppings, then serve right away."
+  ],
+  "tips": [
+    "Keep the heat low so the cookie browns without burning before the center cooks.",
+    "Set up a topping bar with caramel, hot fudge, candies and toffee so guests can build their own bowls."
+  ],
+  "creator": "Blackstone Steen",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DLjCY3EojkN/",
+  "source_url_normalized": "https://instagram.com/reel/DLjCY3EojkN",
+  "submitted_url": "https://www.instagram.com/reel/DLjCY3EojkN/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:12:24+00:00",
+  "cover": "media/0105-griddle-scrambled-chocolate-chip-cookies-with-ice.jpg",
+  "qr": "media/0105-griddle-scrambled-chocolate-chip-cookies-with-ice-qr.svg"
+}
