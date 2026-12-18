@@ -1,0 +1,64 @@
+{
+  "id": "0339-creamy-boursin-chicken-rigatoni",
+  "seq": 339,
+  "title": "Creamy Boursin Chicken Rigatoni",
+  "description": "Paprika-spiced chicken and rigatoni tossed in a rich, creamy tomato sauce made with garlic-and-herb Boursin and Parmesan. It's a cozy weeknight pasta that comes together in one pan while the pasta boils.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Seasoning",
+      "items": [
+        "2 tsp paprika",
+        "1 tsp black pepper",
+        "1 tsp Italian seasoning",
+        "1 tsp garlic granules",
+        "1 tsp onion salt",
+        "1 tsp red chili flakes"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "2 chicken breasts, diced",
+        "~1 tbsp olive oil",
+        "1 brown onion, diced",
+        "1.5 tbsp tomato paste",
+        "1 tsp garlic, minced",
+        "~3/4 cup + 1 tbsp (200 ml) chicken stock",
+        "~1/4 cup (60 g) low-fat cream cheese",
+        "~1.75 oz (50 g) Boursin garlic and herb cheese",
+        "~1/4 cup (25 g) grated Parmesan",
+        "~5.6 oz (160 g) dried rigatoni",
+        "~2 tbsp fresh parsley, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Toss the diced chicken with the paprika, black pepper, Italian seasoning, garlic granules and onion salt, saving the chili flakes for later.",
+    "Heat the oil in a large skillet over medium-high heat and fry the chicken for 5-6 minutes until almost cooked through, then set aside.",
+    "In the same pan, cook the onion over medium heat until softened, about 5 minutes.",
+    "Stir in the tomato paste and garlic and cook for 2 minutes.",
+    "Add the chicken stock, cream cheese and Boursin and bring to a gentle simmer, stirring until smooth.",
+    "Meanwhile, cook the pasta in salted boiling water according to package directions.",
+    "About 5 minutes before the pasta is done, stir the Parmesan into the sauce, then return the chicken to the pan to finish cooking.",
+    "Drain the pasta and add it to the sauce with the parsley and chili flakes.",
+    "Stir thoroughly to coat and serve hot."
+  ],
+  "tips": [
+    "Keep the chili flakes out of the chicken seasoning and sprinkle them over at the end so you can control the heat.",
+    "Serve with garlic bread for mopping up the sauce.",
+    "Splash in a little pasta water if the sauce gets too thick."
+  ],
+  "creator": "Chrisinthekitchen",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1082021841328206&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1EpGLy7LBs",
+  "submitted_url": "https://www.facebook.com/share/r/1EpGLy7LBs/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:01:53+00:00",
+  "cover": "media/0339-creamy-boursin-chicken-rigatoni.jpg",
+  "qr": "media/0339-creamy-boursin-chicken-rigatoni-qr.svg"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "0342-garlic-beef-stir-fry-noodles",
+  "seq": 342,
+  "title": "Garlic Beef Stir-Fry Noodles",
+  "description": "Juicy seared sirloin and crisp-tender vegetables tossed with plenty of spaghetti in a glossy, savory garlic stir-fry sauce. It's a satisfying weeknight dinner that comes together in about 30 minutes.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Beef Marinade",
+      "items": [
+        "1–1¼ lb boneless sirloin steak, thinly sliced",
+        "1 tsp soy sauce",
+        "1 tsp extra virgin olive oil",
+        "½ tsp garlic powder",
+        "½ tsp freshly cracked black pepper"
+      ]
+    },
+    {
+      "section": "Noodles & Vegetables",
+      "items": [
+        "14–16 oz (400–450 g) spaghetti",
+        "½ red bell pepper, thinly sliced",
+        "½ yellow bell pepper, thinly sliced",
+        "1 cup cremini mushrooms, chopped",
+        "1 medium yellow onion, thinly sliced",
+        "1–2 green onions, chopped",
+        "5 cloves garlic, minced",
+        "1 tbsp fresh ginger, grated (optional)",
+        "2–3 tbsp neutral oil, divided",
+        "~2 tbsp fresh parsley, chopped, for garnish"
+      ]
+    },
+    {
+      "section": "Garlic Stir-Fry Sauce",
+      "items": [
+        "1 cup low-sodium beef or chicken broth",
+        "3 tbsp soy sauce",
+        "2 tbsp dark soy sauce (optional, to taste)",
+        "1 tbsp oyster sauce",
+        "2 tbsp brown sugar",
+        "1 tbsp Shaoxing cooking wine (optional)",
+        "1 tbsp rice vinegar",
+        "1 tsp toasted sesame oil",
+        "2 tsp cornstarch",
+        "2 tbsp cold water or broth",
+        "¼–½ cup reserved pasta water, if needed"
+      ]
+    }
+  ],
+  "steps": [
+    "Toss the sliced beef with soy sauce, olive oil, garlic powder and black pepper; marinate 15–20 minutes.",
+    "Cook the spaghetti until just shy of al dente, reserve 1 cup pasta water, then drain and set aside.",
+    "Whisk together the broth, soy sauce, dark soy sauce (if using), oyster sauce, brown sugar, Shaoxing wine, rice vinegar and sesame oil.",
+    "Stir the cornstarch into the cold water or broth to make a slurry; set aside.",
+    "Heat a little oil in a large wok or deep skillet over medium-high heat and stir-fry the onion, bell peppers and mushrooms until cooked to your liking; remove and set aside.",
+    "Add more oil to the same pan and sear the beef in batches, 1–2 minutes per side; remove and set aside.",
+    "Reduce heat to medium, add a little more oil, and sauté the garlic and ginger for 30–45 seconds.",
+    "Pour in the sauce and simmer 3–5 minutes.",
+    "Lower heat to medium-low and stir in the cornstarch slurry until the sauce turns glossy, then reduce heat to low.",
+    "Add the spaghetti and toss 2–3 minutes until coated and glossy.",
+    "Return the beef and vegetables, add the green onions, and toss 1–2 minutes until the beef is cooked through, loosening with reserved pasta water if needed.",
+    "Garnish with chopped parsley and serve hot."
+  ],
+  "tips": [
+    "Taste the sauce before adding dark soy sauce; only add it if you want more saltiness and deeper color.",
+    "Sear the beef in batches and only briefly so it stays juicy; it finishes cooking when tossed back in at the end.",
+    "Undercook the pasta slightly since it keeps cooking as it soaks up the sauce."
+  ],
+  "creator": "Marisa Kapeal",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1554467343386258&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/18zMWiUoAG",
+  "submitted_url": "https://www.facebook.com/share/r/18zMWiUoAG/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:03:04+00:00",
+  "cover": "media/0342-garlic-beef-stir-fry-noodles.jpg",
+  "qr": "media/0342-garlic-beef-stir-fry-noodles-qr.svg"
+}

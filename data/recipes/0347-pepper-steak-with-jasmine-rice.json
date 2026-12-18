@@ -1,0 +1,67 @@
+{
+  "id": "0347-pepper-steak-with-jasmine-rice",
+  "seq": 347,
+  "title": "Pepper Steak with Jasmine Rice",
+  "description": "Tender seared steak simmered with crisp-tender red and green peppers, onions and diced tomatoes in a savory beef broth gravy thickened with a light roux. It's cozy comfort food, perfect spooned over fluffy jasmine rice.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Pepper Steak",
+      "items": [
+        "~1.5 lb sirloin or flank steak, thinly sliced",
+        "~1/2 tsp salt",
+        "~1/2 tsp black pepper",
+        "~1 tsp garlic powder",
+        "~1 tbsp soy sauce or Worcestershire sauce",
+        "~2 tbsp olive oil, divided",
+        "1 red bell pepper, cut into chunks",
+        "1 orange or yellow bell pepper, cut into chunks",
+        "1 green bell pepper, cut into chunks",
+        "1 large onion, cut into wedges",
+        "1 (14.5 oz) can diced tomatoes",
+        "~1 1/2 cups beef broth"
+      ]
+    },
+    {
+      "section": "Roux",
+      "items": [
+        "~2 tbsp olive oil",
+        "~2 tbsp all-purpose flour"
+      ]
+    },
+    {
+      "section": "Rice",
+      "items": [
+        "~2 cups jasmine rice",
+        "~3 cups water"
+      ]
+    }
+  ],
+  "steps": [
+    "Rinse the jasmine rice, then cook it with the water according to package directions; keep warm.",
+    "Season the sliced steak with salt, pepper, garlic powder and soy or Worcestershire sauce.",
+    "Heat 1 tbsp olive oil in a large pan over medium-high heat and sear the steak in batches until browned, 3 to 4 minutes; transfer to a plate.",
+    "Add the remaining oil to the pan and sauté the peppers and onion over medium-high heat for 3 to 4 minutes, until lightly charred but still al dente; set aside.",
+    "In the same pot over medium heat, whisk the olive oil and flour together and cook for 1 to 2 minutes to make a light roux.",
+    "Slowly whisk in the beef broth, then add the diced tomatoes and bring to a simmer.",
+    "Return the steak to the pot and simmer on low for 15 to 20 minutes, until tender and the sauce thickens.",
+    "Stir in the sautéed peppers and onions and simmer 2 to 3 minutes more, just until heated through.",
+    "Taste and adjust seasoning, then serve over or alongside jasmine rice."
+  ],
+  "tips": [
+    "Add the peppers and onions near the end so they stay al dente rather than soft.",
+    "Enjoy it without rice for a lighter, lower-carb meal."
+  ],
+  "creator": "Michella Rache Nash",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1340958611347892&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/14s6evHQQoV",
+  "submitted_url": "https://www.facebook.com/share/r/14s6evHQQoV/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:05:12+00:00",
+  "cover": "media/0347-pepper-steak-with-jasmine-rice.jpg",
+  "qr": "media/0347-pepper-steak-with-jasmine-rice-qr.svg"
+}

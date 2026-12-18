@@ -1,0 +1,72 @@
+{
+  "id": "0346-chicken-tom-yum-fried-rice-khao-pad-tom-yum",
+  "seq": 346,
+  "title": "Chicken Tom Yum Fried Rice (Khao Pad Tom Yum)",
+  "description": "All the bold, spicy and sour flavors of Thai tom yum soup packed into a quick, easy-to-eat wok-fried rice with tender chicken, lemongrass and lime leaves. Perfect for a fast lunch that travels well to your desk.",
+  "category": "Chicken & Poultry",
+  "servings": "1",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Protein & Base",
+      "items": [
+        "5 oz (150 g) chicken, cut into bite-sized pieces",
+        "~1 1/2 cups (200 g) cold cooked rice",
+        "1 tbsp oil"
+      ]
+    },
+    {
+      "section": "Aromatics",
+      "items": [
+        "1 stalk lemongrass, sliced",
+        "3–4 slices galangal",
+        "3–4 kaffir lime leaves",
+        "3–5 Thai chilies, smashed or sliced",
+        "1 tbsp garlic, minced"
+      ]
+    },
+    {
+      "section": "Seasoning",
+      "items": [
+        "1 1/2 tbsp Thai chili paste (nam prik pao)",
+        "1 tbsp fish sauce",
+        "1 1/2 tbsp lime juice",
+        "1/2 tsp sugar"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~2 tbsp cilantro or green onions, chopped",
+        "~1/2 cucumber, sliced",
+        "~1 lime wedge, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the oil in a wok over medium-high heat.",
+    "Stir-fry the garlic and chilies for 30 seconds.",
+    "Add the chicken and cook until mostly white.",
+    "Toss in the lemongrass, galangal and kaffir lime leaves and stir-fry for 1 minute until fragrant.",
+    "Stir in the Thai chili paste until it coats everything evenly.",
+    "Turn the heat to high, add the cold rice and break up any clumps.",
+    "Drizzle the fish sauce and sugar around the edges of the wok and toss for 1 minute.",
+    "Turn off the heat, add the lime juice and toss well.",
+    "Garnish with cilantro or green onions and serve hot with cucumber slices and a lime wedge."
+  ],
+  "tips": [
+    "Never add the lime juice over high heat; stir it in after the heat is off to keep it bright and tangy.",
+    "Use cold, day-old rice so it fries up separate instead of clumping.",
+    "Squeeze extra lime over the top before eating if you like it more sour."
+  ],
+  "creator": "Skeeteats",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2592658921197138&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1CHAPNoNxh",
+  "submitted_url": "https://www.facebook.com/share/r/1CHAPNoNxh/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:04:50+00:00",
+  "cover": "media/0346-chicken-tom-yum-fried-rice-khao-pad-tom-yum.jpg",
+  "qr": "media/0346-chicken-tom-yum-fried-rice-khao-pad-tom-yum-qr.svg"
+}
