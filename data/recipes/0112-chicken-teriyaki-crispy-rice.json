@@ -1,0 +1,65 @@
+{
+  "id": "0112-chicken-teriyaki-crispy-rice",
+  "seq": 112,
+  "title": "Chicken Teriyaki Crispy Rice",
+  "description": "Golden pan-fried squares of seasoned sushi rice topped with a creamy teriyaki chicken mixture, spicy mayo and fresh jalapeño. A seafood-free take on the classic spicy tuna crispy rice from sushi restaurants.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Crispy Rice",
+      "items": [
+        "1 1/4 cups sushi rice (dry)",
+        "1 1/2 tbsp rice vinegar",
+        "1 1/2 tsp sugar or monkfruit sweetener",
+        "1 pinch salt",
+        "~1/2 cup high-heat cooking oil, for frying"
+      ]
+    },
+    {
+      "section": "Chicken Teriyaki Topping",
+      "items": [
+        "2 cups cooked chicken, chopped",
+        "6-8 tbsp teriyaki sauce, plus more for drizzling",
+        "3-4 tbsp whipped cream cheese",
+        "2 scallions, chopped",
+        "1 tbsp spicy mayo, plus more for drizzling"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~1 jalapeño, thinly sliced"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the sushi rice according to the package directions.",
+    "Stir the rice vinegar, sugar and salt into the cooked rice.",
+    "Line a 10x6-inch or 8x8-inch pan with plastic wrap or parchment paper.",
+    "Once the rice has cooled a bit, spread it evenly in the pan and press it down firmly into the corners.",
+    "Refrigerate the rice overnight.",
+    "Carefully cut the chilled rice into squares, wiping the knife with a wet paper towel between cuts.",
+    "Heat the oil in a skillet over medium-high heat.",
+    "Fry the rice squares for about 3-4 minutes, turning, until golden on all sides; transfer to a paper towel to drain.",
+    "In a mixing bowl, combine the chicken, scallions, spicy mayo and the smaller amounts of teriyaki sauce and cream cheese; stir, adding more teriyaki and cream cheese as needed.",
+    "Spoon the chicken mixture onto each crispy rice square.",
+    "Drizzle with spicy mayo and teriyaki sauce, and top each with a jalapeño slice."
+  ],
+  "tips": [
+    "Start with less teriyaki sauce and cream cheese, then add more; teriyaki sauces vary in thickness, so adjust to get a creamy, spreadable topping.",
+    "Watch the rice closely while frying and pull it as soon as it's golden, since it can burn quickly.",
+    "Chilling the pressed rice overnight helps the squares hold together when cut and fried."
+  ],
+  "creator": "Kristen Jorgensen (thedailykale)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DLq5RlMRSWk/",
+  "source_url_normalized": "https://instagram.com/reel/DLq5RlMRSWk",
+  "submitted_url": "https://www.instagram.com/reel/DLq5RlMRSWk/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:14:47+00:00",
+  "cover": "media/0112-chicken-teriyaki-crispy-rice.jpg",
+  "qr": "media/0112-chicken-teriyaki-crispy-rice-qr.svg"
+}

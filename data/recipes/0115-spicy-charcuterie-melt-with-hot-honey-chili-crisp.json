@@ -1,0 +1,60 @@
+{
+  "id": "0115-spicy-charcuterie-melt-with-hot-honey-chili-crisp",
+  "seq": 115,
+  "title": "Spicy Charcuterie Melt with Hot Honey Chili Crisp Aioli",
+  "description": "A golden, crispy sourdough grilled cheese piled high with cured meats, creamy burrata, sun-dried tomatoes and a sweet-heat chili crisp aioli. It's an indulgent, gooey melt that tastes like a charcuterie board in sandwich form.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "1",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Hot Honey Chili Crisp Aioli",
+      "items": [
+        "~3 tbsp mayonnaise",
+        "~1 tbsp chili crisp",
+        "~1 tsp hot honey",
+        "~1 small clove garlic, grated (optional)"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "2 thick slices sourdough bread",
+        "~2 tbsp olive oil",
+        "~2 slices provolone or Swiss cheese",
+        "~2 oz prosciutto",
+        "~2 oz bresaola or other thinly sliced cured beef",
+        "~2 oz burrata, torn",
+        "~2 tbsp sun-dried tomatoes, chopped",
+        "~2 tbsp grated Parmesan cheese"
+      ]
+    }
+  ],
+  "steps": [
+    "Stir the mayonnaise, chili crisp, hot honey and garlic together in a small bowl until smooth.",
+    "Heat the olive oil in a nonstick skillet over medium heat.",
+    "Add the bread slices and toast until golden on the bottom, about 2 to 3 minutes.",
+    "Flip one slice and spread the toasted side generously with the aioli.",
+    "Layer on the cheese slices, prosciutto and bresaola.",
+    "Top with torn burrata, sun-dried tomatoes and a sprinkle of Parmesan.",
+    "Spread aioli on the toasted side of the second slice and place it on top, aioli side down.",
+    "Sprinkle some Parmesan into the pan around the sandwich to form a crispy cheese edge.",
+    "Cook over medium-low heat, flipping once, until both sides are deeply golden and the cheese is melted, about 3 to 4 minutes per side.",
+    "Slice in half and serve hot."
+  ],
+  "tips": [
+    "Toast one side of each bread slice before assembling so the inside stays crisp and holds up to the fillings.",
+    "Keep the heat medium-low after assembling so the cheese melts fully before the bread burns.",
+    "Swap in salami, soppressata or other favorite cured meats to suit your charcuterie board."
+  ],
+  "creator": "Sam Schnur (@thenaughtyfork)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DKcjvtaR4f4/",
+  "source_url_normalized": "https://instagram.com/reel/DKcjvtaR4f4",
+  "submitted_url": "https://www.instagram.com/reel/DKcjvtaR4f4/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:15:42+00:00",
+  "cover": "media/0115-spicy-charcuterie-melt-with-hot-honey-chili-crisp.jpg",
+  "qr": "media/0115-spicy-charcuterie-melt-with-hot-honey-chili-crisp-qr.svg"
+}

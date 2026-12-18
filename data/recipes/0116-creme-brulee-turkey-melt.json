@@ -1,0 +1,59 @@
+{
+  "id": "0116-creme-brulee-turkey-melt",
+  "seq": 116,
+  "title": "Crème Brûlée Turkey Melt",
+  "description": "A sweet-and-salty grilled sandwich of sourdough dipped in sweet cream, layered with three cheeses, turkey and applewood smoked bacon, then torched for a crackly caramelized crust. It eats like a whole charcuterie board between two slices of bread.",
+  "category": "Breakfast & Brunch",
+  "servings": "1",
+  "prep_time": "10 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Sweet Cream",
+      "items": [
+        "~1/4 cup heavy cream",
+        "~1 large egg yolk",
+        "~1 tbsp granulated sugar",
+        "~1/4 tsp vanilla extract"
+      ]
+    },
+    {
+      "section": "Sandwich",
+      "items": [
+        "2 slices sourdough bread",
+        "~1 tbsp butter, for the pan",
+        "~1/4 cup shredded cheddar cheese",
+        "~1/4 cup shredded Gruyère or Swiss cheese",
+        "~2 slices American cheese",
+        "~3 oz thinly sliced deli turkey",
+        "~2 slices applewood smoked bacon, cooked crisp",
+        "~2 tbsp granulated sugar, for brûléeing"
+      ]
+    }
+  ],
+  "steps": [
+    "Whisk the heavy cream, egg yolk, sugar and vanilla together in a shallow dish to make the sweet cream.",
+    "Lightly dip or brush both sides of each sourdough slice with the sweet cream.",
+    "Melt the butter in a nonstick skillet over medium-low heat.",
+    "Place one bread slice in the pan and top with a slice of American cheese, the shredded cheeses, turkey, bacon and the remaining American cheese.",
+    "Cover with the second slice of bread and cook 3 to 4 minutes until golden underneath.",
+    "Flip carefully and cook another 3 to 4 minutes until golden and the cheese is fully melted.",
+    "Transfer the sandwich to a heatproof surface and sprinkle the top evenly with sugar.",
+    "Torch the sugar with a kitchen torch until deeply caramelized.",
+    "Let the sandwich cool for 1 to 2 minutes so the sugar crust hardens and turns crunchy, then slice and serve."
+  ],
+  "tips": [
+    "Only lightly coat the bread in the sweet cream, enough for a French toast texture without making it soggy.",
+    "Let the torched top cool briefly before cutting so the sugar sets into a crackly crème brûlée shell.",
+    "Cook over medium-low heat so the cheese melts fully before the custardy bread burns."
+  ],
+  "creator": "Sam Schnur (@thenaughtyfork)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DLxO9M5R-NZ/",
+  "source_url_normalized": "https://instagram.com/reel/DLxO9M5R-NZ",
+  "submitted_url": "https://www.instagram.com/reel/DLxO9M5R-NZ/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:16:18+00:00",
+  "cover": "media/0116-creme-brulee-turkey-melt.jpg",
+  "qr": "media/0116-creme-brulee-turkey-melt-qr.svg"
+}
