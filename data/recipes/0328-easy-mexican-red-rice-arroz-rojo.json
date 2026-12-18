@@ -1,0 +1,46 @@
+{
+  "id": "0328-easy-mexican-red-rice-arroz-rojo",
+  "seq": 328,
+  "title": "Easy Mexican Red Rice (Arroz Rojo)",
+  "description": "Fluffy, golden-red Mexican rice made the easy way with toasted jasmine rice and tomato and chicken bouillon, simmered with onion and jalapeño. It's a simple, flavorful side for any Mexican meal.",
+  "category": "Side Dishes",
+  "servings": "6",
+  "prep_time": "5 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~2 tbsp vegetable oil",
+        "2 cups jasmine rice",
+        "3 tbsp tomato bouillon powder",
+        "1 1/2 tbsp chicken bouillon powder",
+        "4 cups water",
+        "1 piece white onion (~1/4 onion)",
+        "1 whole jalapeño"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the oil in a medium pot over medium heat.",
+    "Add the rice and fry, stirring often, until well toasted and lightly golden, about 5 to 8 minutes.",
+    "Sprinkle in the tomato bouillon and chicken bouillon and stir to coat the rice.",
+    "Pour in the water and stir well.",
+    "Add the onion piece and whole jalapeño.",
+    "Bring to a boil, then cover, reduce heat to low and cook for 25 minutes until the liquid is absorbed.",
+    "Remove the onion and jalapeño if desired, fluff the rice with a fork and serve."
+  ],
+  "tips": [
+    "Toast the rice well before adding liquid; the more toasted it is, the better the flavor and the less it sticks to the pan.",
+    "The tomato and chicken bouillon combination is the key to the color and flavor, so no fresh tomato is needed."
+  ],
+  "creator": "Jesus Zambrano",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1118050384240134&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1KLfyctgir",
+  "submitted_url": "https://www.facebook.com/share/r/1KLfyctgir/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:56:34+00:00",
+  "cover": "media/0328-easy-mexican-red-rice-arroz-rojo.jpg",
+  "qr": "media/0328-easy-mexican-red-rice-arroz-rojo-qr.svg"
+}

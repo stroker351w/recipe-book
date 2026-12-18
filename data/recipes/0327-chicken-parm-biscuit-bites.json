@@ -1,0 +1,48 @@
+{
+  "id": "0327-chicken-parm-biscuit-bites",
+  "seq": 327,
+  "title": "Chicken Parm Biscuit Bites",
+  "description": "Crispy chicken bites nestled in golden biscuit cups with marinara and melty mozzarella, finished with parmesan and fresh parsley. A crowd-pleasing appetizer that also makes an easy weeknight dinner.",
+  "category": "Appetizers & Snacks",
+  "servings": "12-16 bites",
+  "prep_time": "10 min",
+  "cook_time": "17 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "12-16 frozen breaded chicken bites",
+        "1 can (16 oz) homestyle refrigerated biscuits",
+        "1/2 cup shredded mozzarella",
+        "1/2 cup marinara, plus more warmed for topping",
+        "~1 tsp Italian seasoning",
+        "~2 tbsp grated parmesan, for topping",
+        "~1 tbsp fresh parsley, chopped, for topping",
+        "~Cooking spray, for greasing the pan"
+      ]
+    }
+  ],
+  "steps": [
+    "Air fry the chicken bites at 350°F for 8 minutes.",
+    "Preheat the oven to 375°F and grease a 12-cup muffin pan.",
+    "Split each biscuit in half and press one half into each muffin cup to form a small cup.",
+    "Spread a thin layer of marinara in the bottom of each biscuit cup.",
+    "Place one chicken bite in each cup.",
+    "Tuck mozzarella around each chicken bite and sprinkle with Italian seasoning.",
+    "Bake at 375°F for 8-9 minutes, until the biscuits are golden and the cheese is melted.",
+    "Top each bite with a spoonful of warm marinara, grated parmesan and chopped parsley, then serve."
+  ],
+  "tips": [
+    "Splitting the biscuits makes 12-16 bites; you'll have leftover dough if making only 12.",
+    "Warm the marinara for topping so the bites stay hot when served."
+  ],
+  "creator": "Sheila Williams (@shewillevolve)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DdIC4tGhlaV/",
+  "source_url_normalized": "https://instagram.com/reel/DdIC4tGhlaV",
+  "submitted_url": "https://www.instagram.com/reel/DdIC4tGhlaV/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:56:13+00:00",
+  "cover": "media/0327-chicken-parm-biscuit-bites.jpg",
+  "qr": "media/0327-chicken-parm-biscuit-bites-qr.svg"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "0324-garlic-butter-spaghetti-with-crispy-garlic-chips-a",
+  "seq": 324,
+  "title": "Garlic Butter Spaghetti with Crispy Garlic Chips and Toasted Breadcrumbs",
+  "description": "A simple, deeply garlicky pasta made with garlic-infused butter and olive oil, finished with golden garlic chips, crunchy breadcrumbs and fresh parsley. It's pantry cooking at its most comforting.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Garlic Chips",
+      "items": [
+        "~1 whole head garlic, cloves peeled",
+        "~1/3 cup olive oil",
+        "~2 tbsp butter"
+      ]
+    },
+    {
+      "section": "Breadcrumbs",
+      "items": [
+        "~1/2 cup panko breadcrumbs",
+        "~1 tbsp garlic oil (from the garlic chips)",
+        "pinch salt"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~8 oz thin spaghetti or angel hair",
+        "~3 tbsp butter",
+        "~4 cloves garlic, thinly sliced",
+        "~1/2 tsp red pepper flakes",
+        "~1/2 cup reserved pasta water",
+        "~1/4 cup grated Parmesan",
+        "~2 tbsp fresh parsley, chopped",
+        "salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Peel the garlic cloves; slice a few large cloves into thin rounds for chips and thinly slice the rest for the sauce.",
+    "Heat the olive oil and butter in a small saucepan over medium-low heat.",
+    "Fry the garlic rounds gently, about 3–5 minutes, until light golden and crisp; remove to a paper towel and reserve the garlic oil.",
+    "Toast the panko in a dry skillet with a spoonful of the garlic oil over medium heat, stirring, about 3 minutes until golden; season with salt and set aside.",
+    "Cook the pasta in well-salted boiling water until just al dente; reserve about 1/2 cup pasta water before draining.",
+    "In a large skillet over medium-low heat, melt the butter with a splash of garlic oil, then add the sliced garlic and red pepper flakes and cook 1–2 minutes until fragrant.",
+    "Add the drained pasta and a splash of pasta water and toss until glossy and coated.",
+    "Add the Parmesan, parsley and half the toasted breadcrumbs and toss again, adding more pasta water as needed.",
+    "Top with the garlic chips and remaining breadcrumbs and serve right away."
+  ],
+  "tips": [
+    "Fry the garlic chips over gentle heat and pull them as soon as they turn light golden, since they keep browning and turn bitter quickly.",
+    "Save the garlic-infused oil; it flavors both the breadcrumbs and the pasta sauce."
+  ],
+  "creator": "MICHAEL FINCH",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DdoYVe1vSd8/",
+  "source_url_normalized": "https://instagram.com/reel/DdoYVe1vSd8",
+  "submitted_url": "https://www.instagram.com/reel/DdoYVe1vSd8/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:55:04+00:00",
+  "cover": "media/0324-garlic-butter-spaghetti-with-crispy-garlic-chips-a.jpg",
+  "qr": "media/0324-garlic-butter-spaghetti-with-crispy-garlic-chips-a-qr.svg"
+}

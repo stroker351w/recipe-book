@@ -1,0 +1,80 @@
+{
+  "id": "0321-queso-steak-fajita-rice",
+  "seq": 321,
+  "title": "Queso Steak Fajita Rice",
+  "description": "A cozy one-pan dinner of tomato-simmered fajita rice with tender peppers and onions, topped with seared steak and a blanket of warm queso. It's an easy weeknight meal the whole family will love.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4-6",
+  "prep_time": "15 min",
+  "cook_time": "35 min",
+  "ingredients": [
+    {
+      "section": "Fajita Rice",
+      "items": [
+        "~1 tbsp olive oil",
+        "2 bell peppers, sliced",
+        "1 medium white onion, sliced",
+        "1/4 cup water",
+        "1 cup white rice",
+        "1 packet taco seasoning (or homemade mix below)",
+        "1 (8 oz) can tomato sauce",
+        "2 cups chicken broth"
+      ]
+    },
+    {
+      "section": "Steak and Topping",
+      "items": [
+        "2 lb strip steak or flank steak, thinly sliced",
+        "~1 tbsp olive oil",
+        "1 container (~15 oz) queso, warmed",
+        "~1/4 cup fresh cilantro, chopped, for garnish"
+      ]
+    },
+    {
+      "section": "Homemade Seasoning (optional, instead of packet)",
+      "items": [
+        "1 tbsp chili powder",
+        "1/2 tbsp cumin",
+        "1 tsp paprika",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "Salt and pepper, to taste"
+      ]
+    },
+    {
+      "section": "Optional Steak Marinade",
+      "items": [
+        "Salt and pepper, to taste",
+        "1 tbsp minced garlic",
+        "1 tbsp olive oil",
+        "1 tbsp lime juice"
+      ]
+    }
+  ],
+  "steps": [
+    "If marinating, toss the steak with salt, pepper, garlic, olive oil and lime juice and let it sit for as long as you have.",
+    "Heat olive oil in a large lidded pan over medium heat and sauté the sliced peppers and onion for about 5 minutes.",
+    "Add 1/4 cup water, cover, and cook on medium until the vegetables are soft, about 2 minutes more.",
+    "Stir in the rice and toast for about 1 minute.",
+    "Add the taco seasoning and stir to coat.",
+    "Pour in the tomato sauce and chicken broth and stir.",
+    "Cover and simmer on low for 12-15 minutes, until the rice is fully cooked.",
+    "Meanwhile, heat a little olive oil in a separate pan over medium-high heat and sear the steak to your preferred doneness.",
+    "Arrange the cooked steak over the fajita rice.",
+    "Pour the warmed queso over the top, sprinkle with cilantro, and serve."
+  ],
+  "tips": [
+    "Skip the water-and-lid step if you prefer firmer, crisper vegetables.",
+    "Adjust the seasoning to the amount of steak you use; 2 lb feeds a family.",
+    "Marinating the steak is optional but adds extra flavor."
+  ],
+  "creator": "Tastes with Tiffany Cole",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1391338782522731&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1SHBfE7N8j",
+  "submitted_url": "https://www.facebook.com/share/r/1SHBfE7N8j/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:53:44+00:00",
+  "cover": "media/0321-queso-steak-fajita-rice.jpg",
+  "qr": "media/0321-queso-steak-fajita-rice-qr.svg"
+}
