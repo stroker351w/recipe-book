@@ -1,0 +1,68 @@
+{
+  "id": "0380-slow-cooker-birria-ramen",
+  "seq": 380,
+  "title": "Slow Cooker Birria Ramen",
+  "description": "Tender, chile-rich slow cooker birria shredded over instant ramen simmered in its savory broth. It's finished with onion, cilantro, queso fresco and a squeeze of lime for a cozy, crowd-pleasing bowl.",
+  "category": "Pasta & Noodles",
+  "servings": "2 bowls ramen (plus extra birria for ~8)",
+  "prep_time": "20 min",
+  "cook_time": "7 hr",
+  "ingredients": [
+    {
+      "section": "Birria",
+      "items": [
+        "4 lb beef roast, cubed",
+        "~2 tbsp olive oil",
+        "~1 tbsp Dan-O's SPG Trio seasoning (salt, pepper and garlic)",
+        "1 onion, diced",
+        "1 tbsp minced garlic",
+        "1 Birria Bomb",
+        "1 can (4 oz) mild chopped green chiles",
+        "32 oz beef broth (such as Kettle & Fire)"
+      ]
+    },
+    {
+      "section": "Ramen",
+      "items": [
+        "2 packages Maruchan chicken ramen, with seasoning packets",
+        "1 cup birria broth from the slow cooker",
+        "2 cups water"
+      ]
+    },
+    {
+      "section": "Toppings",
+      "items": [
+        "~1 cup shredded birria",
+        "~1/4 cup white onion, finely chopped",
+        "~2 tbsp fresh cilantro, chopped",
+        "~1/4 cup queso fresco, crumbled",
+        "1 lime, cut into wedges"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the cubed beef all over with the SPG seasoning.",
+    "Heat the olive oil in a large skillet over medium-high heat and sear the beef in batches until browned on all sides.",
+    "Transfer the seared beef to a slow cooker and add the diced onion, minced garlic, Birria Bomb, green chiles and beef broth.",
+    "Cover and cook on HIGH for 6 to 8 hours, until the beef is fork-tender.",
+    "Shred the beef in the slow cooker and stir it back into the broth.",
+    "Cover and cook 30 minutes more.",
+    "For the ramen, add 1 cup birria broth and 2 cups water to a skillet, stir in the ramen chicken seasoning packets and bring to a boil.",
+    "Add the ramen noodles and cook 2 to 3 minutes, or according to package directions, until tender.",
+    "Divide the noodles and broth between bowls and top with shredded birria.",
+    "Garnish with chopped onion, cilantro, crumbled queso fresco and a squeeze of lime juice."
+  ],
+  "tips": [
+    "The beef is ready when it pulls apart easily with a fork.",
+    "Leftover birria is great in tacos or rice bowls."
+  ],
+  "creator": "Lynsey Belloso",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2155791021726650&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1Kvemt8wQG",
+  "submitted_url": "https://www.facebook.com/share/r/1Kvemt8wQG/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T21:22:42+00:00",
+  "cover": "media/0380-slow-cooker-birria-ramen.jpg",
+  "qr": "media/0380-slow-cooker-birria-ramen-qr.svg"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "0374-spooky-face-cherry-pie",
+  "seq": 374,
+  "title": "Spooky Face Cherry Pie",
+  "description": "A classic double-crust cherry pie with a playful Halloween twist: the top crust is sculpted into a creepy face with cherry-filled eyes and lips. It bakes up golden and flaky with a jammy, deep-red filling that's hauntingly delicious.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "45 min",
+  "cook_time": "1 hr",
+  "ingredients": [
+    {
+      "section": "Crust",
+      "items": [
+        "2 ~9-inch pie crusts (homemade or store-bought), chilled",
+        "~1 egg, beaten with 1 tbsp water, for egg wash"
+      ]
+    },
+    {
+      "section": "Cherry Filling",
+      "items": [
+        "~5 cups pitted cherries (fresh or frozen, thawed)",
+        "~3/4 cup granulated sugar",
+        "~1/4 cup cornstarch",
+        "~1 tbsp lemon juice",
+        "~1/2 tsp vanilla extract",
+        "~1 pinch salt"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Toss the cherries with sugar, cornstarch, lemon juice, vanilla and salt until evenly coated.",
+    "Fit one pie crust into a 9-inch pie pan and spoon in the cherry filling.",
+    "Lay the second crust over the filling.",
+    "Sculpt a face into the top crust: press in eye sockets and cut small eye holes, shape a nose from a small piece of dough, and form lips or little dough teeth with a slit for the mouth.",
+    "Trim the edges, then seal and crimp them with a fork.",
+    "Brush the top crust all over with egg wash.",
+    "Dab a little cherry juice onto the eyes and lips for a spooky effect.",
+    "Place the pie on a parchment-lined baking sheet and bake at 400°F for ~20 minutes.",
+    "Reduce the heat to 375°F and bake ~35 to 40 minutes more, until the crust is deep golden and the filling bubbles through the openings.",
+    "Cool at least 2 to 3 hours before slicing so the filling sets."
+  ],
+  "tips": [
+    "The eye and mouth openings double as steam vents, so no extra slits are needed.",
+    "Bake on a lined sheet pan to catch any bubbling cherry juice.",
+    "Tent the edges with foil if they brown too quickly."
+  ],
+  "creator": "Sue Mun (littlebbanghouse)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/Dd_y3n6xY9W/",
+  "source_url_normalized": "https://instagram.com/reel/Dd_y3n6xY9W",
+  "submitted_url": "https://www.instagram.com/reel/Dd_y3n6xY9W/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:20:08+00:00",
+  "cover": "media/0374-spooky-face-cherry-pie.jpg",
+  "qr": "media/0374-spooky-face-cherry-pie-qr.svg"
+}

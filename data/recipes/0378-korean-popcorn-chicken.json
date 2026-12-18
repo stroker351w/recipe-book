@@ -1,0 +1,70 @@
+{
+  "id": "0378-korean-popcorn-chicken",
+  "seq": 378,
+  "title": "Korean Popcorn Chicken",
+  "description": "Bite-sized chicken thighs double-fried until shatteringly crisp, then tossed in a sticky, sweet-spicy gochujang glaze. A crowd-pleasing Korean fried chicken that's perfect over rice or as a snack.",
+  "category": "Chicken & Poultry",
+  "servings": "2-3",
+  "prep_time": "40 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1 1/3 lbs boneless, skinless chicken thighs, cut into bite-sized pieces",
+        "1 tbsp rice wine",
+        "2 tsp ginger powder",
+        "1/2 tsp fine sea salt",
+        "1/4 tsp ground black pepper",
+        "1 cup potato starch",
+        "~6 cups cooking oil for deep frying (such as rice bran oil)"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "5 tbsp tomato sauce or ketchup",
+        "1 1/2 tbsp gochujang (Korean chili paste)",
+        "2 tbsp honey",
+        "2 tbsp dark brown sugar",
+        "1 tbsp soy sauce",
+        "2 tsp sesame oil",
+        "1 tsp minced garlic"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "~2 green onions, finely chopped",
+        "~1 tsp sesame seeds"
+      ]
+    }
+  ],
+  "steps": [
+    "Place the chicken pieces in a large bowl with the rice wine, ginger powder, salt, and pepper, and toss until evenly combined.",
+    "Cover and refrigerate for 30 minutes.",
+    "Coat the chicken thoroughly in potato starch, working in 4 to 5 batches so every piece is evenly coated.",
+    "Heat the oil in a deep saucepan or wok to 350°F.",
+    "Fry the chicken in batches without overcrowding until golden and cooked through, about 2 to 3 minutes per batch, then drain on paper towels.",
+    "Raise the oil temperature to 375°F.",
+    "Fry the chicken a second time in batches for 1 to 2 minutes until extra crisp, then drain on paper towels.",
+    "Stir together all the sauce ingredients in a bowl.",
+    "Pour the sauce into a skillet over medium heat, bring to a boil, and cook for 1 to 2 minutes, stirring constantly, until slightly thickened.",
+    "Add the double-fried chicken and toss quickly until evenly coated.",
+    "Garnish with green onions and sesame seeds and serve immediately."
+  ],
+  "tips": [
+    "Double frying, first at 350°F and then at 375°F, gives the crispiest coating that holds up under the sauce.",
+    "Toss the chicken in the sauce at the last minute and serve right away so it stays crunchy.",
+    "Ketchup works in place of tomato sauce."
+  ],
+  "creator": "Zach Choi ASMR",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1931984341580184&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1Cj4nJbZQU",
+  "submitted_url": "https://www.facebook.com/share/r/1Cj4nJbZQU/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T21:21:45+00:00",
+  "cover": "media/0378-korean-popcorn-chicken.jpg",
+  "qr": "media/0378-korean-popcorn-chicken-qr.svg"
+}
