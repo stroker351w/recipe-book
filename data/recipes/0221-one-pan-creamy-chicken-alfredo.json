@@ -1,0 +1,63 @@
+{
+  "id": "0221-one-pan-creamy-chicken-alfredo",
+  "seq": 221,
+  "title": "One-Pan Creamy Chicken Alfredo",
+  "description": "Golden seared chicken tossed with pasta cooked right in a garlicky Parmesan cream sauce, all in one pan. A cozy, comforting weeknight classic with minimal cleanup.",
+  "category": "Pasta & Noodles",
+  "servings": "2-3",
+  "prep_time": "5 min",
+  "cook_time": "18 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1 large chicken breast (10-12 oz)",
+        "salt, to taste",
+        "black pepper, to taste",
+        "~1 tbsp olive oil",
+        "1 small knob butter"
+      ]
+    },
+    {
+      "section": "Sauce and Pasta",
+      "items": [
+        "3-4 cloves garlic, minced",
+        "2 cups milk",
+        "1 cup chicken broth",
+        "8 oz dry pasta (fettuccine, penne, or rigatoni)",
+        "1/2 cup freshly grated Parmesan",
+        "2-3 tbsp cream cheese or mascarpone (optional)",
+        "1 tiny pinch nutmeg (optional)",
+        "~2 tbsp fresh parsley, chopped",
+        "salt and pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the chicken breast on both sides with salt and pepper.",
+    "Heat olive oil and a small knob of butter in a large pan over medium-high heat.",
+    "Sear the chicken until golden and cooked through, 3-4 minutes per side.",
+    "Remove the chicken and slice it, leaving the browned bits in the pan.",
+    "Lower the heat to medium and add a touch more butter if the pan looks dry.",
+    "Sauté the garlic for 20-30 seconds until fragrant but not browned.",
+    "Pour in the milk and chicken broth, season with a bit more salt and pepper, and bring to a gentle simmer.",
+    "Add the dry pasta straight into the pan and cook 8-12 minutes, stirring frequently so it doesn't stick.",
+    "Stir in the Parmesan, cream cheese or mascarpone, and a tiny pinch of nutmeg until the sauce is smooth and glossy.",
+    "Return the sliced chicken to the pan, toss gently, and warm through for 1-2 minutes.",
+    "Finish with chopped parsley and serve."
+  ],
+  "tips": [
+    "If the liquid reduces too quickly while the pasta cooks, add a splash of water.",
+    "Keep the browned bits from searing the chicken in the pan; they add lots of flavor to the sauce.",
+    "Cream cheese or mascarpone is optional but makes the sauce extra creamy."
+  ],
+  "creator": "alexcookjoy",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7573143557289102624/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7573143557289102624",
+  "submitted_url": "https://www.tiktokv.com/share/video/7573143557289102624/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:11:14+00:00",
+  "cover": "media/0221-one-pan-creamy-chicken-alfredo.jpg",
+  "qr": "media/0221-one-pan-creamy-chicken-alfredo-qr.svg"
+}

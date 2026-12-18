@@ -1,0 +1,66 @@
+{
+  "id": "0223-classic-french-onion-soup-with-gruyere-crust",
+  "seq": 223,
+  "title": "Classic French Onion Soup with Gruyère Crust",
+  "description": "Deeply caramelized onions simmered in rich beef stock with a splash of bourbon and white wine, crowned with toasted baguette and bubbling Swiss and Gruyère. A cozy bistro classic worth every minute of stirring.",
+  "category": "Soups & Stews",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "2 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Soup",
+      "items": [
+        "9 yellow onions, thinly sliced",
+        "4 tbsp olive oil",
+        "~1 tbsp kosher salt, plus more to taste",
+        "1/4 lb (1 stick) butter",
+        "10 cloves garlic, finely chopped",
+        "1 tbsp black pepper (or white pepper)",
+        "~2 oz bourbon",
+        "~2 oz white wine",
+        "~4 qt good-quality beef stock",
+        "1 bunch fresh thyme",
+        "3 bay leaves"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "1 baguette, sliced and toasted",
+        "~6 slices Swiss cheese",
+        "~1 1/2 cups Gruyère cheese, grated"
+      ]
+    }
+  ],
+  "steps": [
+    "Slice the onions thinly and evenly so they cook at the same rate.",
+    "Heat the olive oil in a large pot and add the onions with a fistful of salt.",
+    "Cook over low-medium heat, stirring every 5 minutes, until soft and lightly golden.",
+    "Add the butter and raise the heat to high.",
+    "Once the onions start to take on color, stir occasionally until deeply caramelized and brown.",
+    "Add the garlic and pepper and cook for 2 minutes.",
+    "Deglaze with the bourbon and white wine, scraping up the browned bits from the bottom of the pot, and cook for 2 minutes more.",
+    "Pour in the beef stock and add the thyme and bay leaves.",
+    "Cover and simmer over medium heat for 30 minutes.",
+    "Uncover and simmer over medium heat for another 30 minutes.",
+    "Remove the thyme stems and bay leaves, then taste and add more salt if needed.",
+    "Ladle the soup into oven-safe soup crocks and top each with toasted baguette slices.",
+    "Cover with Swiss cheese and Gruyère.",
+    "Broil until the cheese is melted, bubbling and browned in spots, or brown it with a kitchen torch."
+  ],
+  "tips": [
+    "Caramelize slowly at low-medium heat first, then finish on high with butter for deep color and flavor.",
+    "Use the best beef stock you can find; it makes up most of the soup's flavor.",
+    "No broiler-safe crocks? A kitchen torch melts and browns the cheese just as well."
+  ],
+  "creator": "Arya Hamedani (@aryahungry_)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DTDzGGUklsN/",
+  "source_url_normalized": "https://instagram.com/reel/DTDzGGUklsN",
+  "submitted_url": "https://www.instagram.com/reel/DTDzGGUklsN/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:11:57+00:00",
+  "cover": "media/0223-classic-french-onion-soup-with-gruyere-crust.jpg",
+  "qr": "media/0223-classic-french-onion-soup-with-gruyere-crust-qr.svg"
+}
