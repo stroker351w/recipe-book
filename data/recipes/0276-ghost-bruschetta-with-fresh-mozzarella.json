@@ -1,0 +1,55 @@
+{
+  "id": "0276-ghost-bruschetta-with-fresh-mozzarella",
+  "seq": 276,
+  "title": "Ghost Bruschetta with Fresh Mozzarella",
+  "description": "Classic tomato-basil bruschetta topped with little mozzarella ghosts and balsamic glaze eyes. It's a festive, no-fuss appetizer for a Halloween party or a cozy fall weekend snack.",
+  "category": "Appetizers & Snacks",
+  "servings": "8-10",
+  "prep_time": "20 min",
+  "cook_time": "5 min",
+  "ingredients": [
+    {
+      "section": "Bruschetta",
+      "items": [
+        "4 Roma tomatoes, diced",
+        "1 clove garlic, minced",
+        "1/4 cup fresh basil, thinly sliced",
+        "1 tbsp olive oil",
+        "1 tsp balsamic vinegar",
+        "Salt, to taste",
+        "Black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "1 French baguette, sliced into rounds",
+        "1 (16 oz) package fresh mozzarella slices",
+        "~2 tbsp balsamic glaze"
+      ]
+    }
+  ],
+  "steps": [
+    "Dice the tomatoes and add them to a bowl with the minced garlic.",
+    "Add the sliced basil, olive oil and balsamic vinegar.",
+    "Season with salt and pepper and stir to combine.",
+    "Toast the baguette slices in a 400°F oven for ~5 minutes until lightly golden.",
+    "Cut each mozzarella slice into a ghost shape, rounding the top and notching a wavy edge along the bottom.",
+    "Spoon the tomato mixture onto each toasted bread slice.",
+    "Top each with a mozzarella ghost.",
+    "Dot two eyes on each ghost with balsamic glaze and serve."
+  ],
+  "tips": [
+    "Pre-sliced fresh mozzarella makes cutting the ghost shapes quick and even.",
+    "A squeeze-bottle balsamic glaze makes neat, round dots for the eyes."
+  ],
+  "creator": "Amanda Russell",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DbOifTPPmM6/",
+  "source_url_normalized": "https://instagram.com/reel/DbOifTPPmM6",
+  "submitted_url": "https://www.instagram.com/reel/DbOifTPPmM6/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:31:57+00:00",
+  "cover": "media/0276-ghost-bruschetta-with-fresh-mozzarella.jpg",
+  "qr": "media/0276-ghost-bruschetta-with-fresh-mozzarella-qr.svg"
+}

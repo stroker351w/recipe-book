@@ -1,0 +1,56 @@
+{
+  "id": "0279-one-pot-french-onion-mac-and-cheese",
+  "seq": 279,
+  "title": "One-Pot French Onion Mac and Cheese",
+  "description": "Deeply caramelized onions, beef broth, and a blend of nutty gruyère and sharp cheddar turn classic mac and cheese into a cozy, French onion soup-inspired one-pot dinner. Crispy bacon and a broiled cheesy top make it extra indulgent.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "40 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1/2 lb (240 g) sliced bacon",
+        "3 sweet onions, thinly sliced",
+        "2 tbsp olive oil",
+        "2 tbsp butter",
+        "1 tsp salt",
+        "2 tbsp water, plus more as needed for deglazing",
+        "3 cloves garlic, minced",
+        "1 tsp fresh rosemary, finely chopped",
+        "1 tsp fresh thyme, finely chopped",
+        "3-4 cups beef broth",
+        "10-12 oz dry pasta, such as cavatappi or elbows",
+        "2 cups milk",
+        "6 oz cheddar, shredded",
+        "5 oz gruyère, shredded",
+        "1-2 oz gruyère, shredded, for topping",
+        "~2 green onions, thinly sliced, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the bacon in a large oven-safe skillet over medium heat until crisp, then remove, chop, and set aside.",
+    "Add the olive oil and butter to the pan, then add the sliced onions and salt.",
+    "Cook the onions over medium heat, letting them get a slight char on the bottom, then deglaze with a splash of water and scrape up the browned bits.",
+    "Repeat the char-and-deglaze process until the onions are deeply caramelized, about 15 minutes.",
+    "Add the garlic, rosemary, and thyme and toast for about 1 minute.",
+    "Pour in 3 cups of beef broth and add the pasta.",
+    "Bring to a simmer and cook, stirring occasionally, for about 10 minutes until the pasta is cooked through, adding more broth if it gets dry.",
+    "Stir in the milk, 5 oz gruyère, and cheddar until melted and creamy.",
+    "Stir in most of the chopped bacon.",
+    "Top with the remaining 1-2 oz gruyère and broil until bubbly and golden, 2-4 minutes.",
+    "Garnish with the remaining bacon and green onions and serve."
+  ],
+  "tips": [],
+  "creator": "zachs.foods",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7664647835589086495/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7664647835589086495",
+  "submitted_url": "https://www.tiktokv.com/share/video/7664647835589086495/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:32:56+00:00",
+  "cover": "media/0279-one-pot-french-onion-mac-and-cheese.jpg",
+  "qr": "media/0279-one-pot-french-onion-mac-and-cheese-qr.svg"
+}

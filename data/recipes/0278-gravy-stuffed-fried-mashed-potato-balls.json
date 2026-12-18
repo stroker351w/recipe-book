@@ -1,0 +1,57 @@
+{
+  "id": "0278-gravy-stuffed-fried-mashed-potato-balls",
+  "seq": 278,
+  "title": "Gravy-Stuffed Fried Mashed Potato Balls",
+  "description": "Crispy, golden mashed potato balls hide a frozen gravy cube that melts into a molten center, perfect alongside meatloaf and roasted carrots. A playful, gluten-free twist on classic comfort food.",
+  "category": "Side Dishes",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Gravy Cubes",
+      "items": [
+        "~1 1/2 cups gravy, cooled"
+      ]
+    },
+    {
+      "section": "Potato Balls",
+      "items": [
+        "~4 cups mashed potatoes, chilled"
+      ]
+    },
+    {
+      "section": "Breading",
+      "items": [
+        "~1 cup cornstarch or gluten-free flour",
+        "~3 large eggs, beaten",
+        "~1 1/2 cups gluten-free breadcrumbs or crushed crackers",
+        "~6 cups neutral oil, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "Pour gravy into an ice cube tray and freeze until solid, at least 4 hours or overnight.",
+    "Scoop about 1/2 cup chilled mashed potatoes and flatten it in your palm.",
+    "Place a frozen gravy cube in the center and wrap the potatoes around it, rolling into a sealed ball.",
+    "Repeat with remaining potatoes and gravy cubes.",
+    "Roll each ball in cornstarch, dip in beaten egg, then coat thoroughly in breadcrumbs.",
+    "Heat oil in a deep pot to 350°F.",
+    "Fry the balls a few at a time for 3 to 4 minutes until deep golden brown and the gravy inside has melted.",
+    "Drain on a paper towel-lined plate and serve hot."
+  ],
+  "tips": [
+    "Use chilled, stiff mashed potatoes so the balls hold their shape around the gravy cube.",
+    "Make sure the potato fully seals the gravy cube so it doesn't leak while frying.",
+    "Serve with meatloaf and roasted carrots for a full comfort-food plate."
+  ],
+  "creator": "markchrispy",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7652137653852278023/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7652137653852278023",
+  "submitted_url": "https://www.tiktokv.com/share/video/7652137653852278023/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:32:36+00:00",
+  "cover": "media/0278-gravy-stuffed-fried-mashed-potato-balls.jpg",
+  "qr": "media/0278-gravy-stuffed-fried-mashed-potato-balls-qr.svg"
+}
