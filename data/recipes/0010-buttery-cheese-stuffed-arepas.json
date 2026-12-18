@@ -1,0 +1,55 @@
+{
+  "id": "0010-buttery-cheese-stuffed-arepas",
+  "seq": 10,
+  "title": "Buttery Cheese-Stuffed Arepas",
+  "description": "Golden, crisp-edged corn cakes made from just masarepa, water and a touch of garlic, split open and stuffed with butter and melty queso. A simple, comforting breakfast that doubles as a canvas for any filling you love.",
+  "category": "Breakfast & Brunch",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Arepas",
+      "items": [
+        "2 cups pre-cooked white cornmeal (masarepa, such as P.A.N.)",
+        "~1 tsp garlic powder",
+        "~1 tsp salt",
+        "2 1/2 cups warm water"
+      ]
+    },
+    {
+      "section": "Filling",
+      "items": [
+        "~2 tbsp butter, softened",
+        "~4 oz queso blanco or semisoft white cheese, sliced or shredded",
+        "Garlic salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Add 2 cups masarepa to a large bowl and season with garlic powder and salt.",
+    "Pour in 2 1/2 cups water and squeeze and knead with your hands until combined.",
+    "Let the dough rest for 5 minutes to hydrate; it should look and feel like play dough.",
+    "Divide the dough into balls about the size of a small fist.",
+    "Flatten each ball between your palms into a disc about 3/4 inch thick, smoothing any cracks at the edges.",
+    "Heat a cast-iron skillet over medium-low heat and add the arepas.",
+    "Cook on low for about 10 minutes, then flip and cook the other side about 10 minutes more, until golden spots form and they sound hollow when tapped.",
+    "Split each hot arepa open with a knife, leaving one side attached like a pocket.",
+    "Spread butter inside, stuff with cheese and sprinkle with garlic salt.",
+    "Serve warm while the cheese melts."
+  ],
+  "tips": [
+    "The dough should feel like play dough; add a splash more water if it cracks, or a little more masarepa if sticky.",
+    "Cook low and slow so the inside cooks through before the outside burns.",
+    "Arepas are a blank canvas: fill them with eggs, shredded meat, avocado or beans instead of cheese."
+  ],
+  "creator": "chefbrad_",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7461226257619995947/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7461226257619995947",
+  "submitted_url": "https://www.tiktokv.com/share/video/7461226257619995947/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:34:49+00:00",
+  "cover": "media/0010-buttery-cheese-stuffed-arepas.jpg",
+  "qr": "media/0010-buttery-cheese-stuffed-arepas-qr.svg"
+}

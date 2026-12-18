@@ -1,0 +1,52 @@
+{
+  "id": "0005-classic-homemade-sourdough-boule",
+  "seq": 5,
+  "title": "Classic Homemade Sourdough Boule",
+  "description": "A crackly, golden-crusted sourdough loaf with a chewy, open crumb, made from just flour, water, salt and an active starter. It takes patience, but slicing into your own homemade loaf is worth every minute.",
+  "category": "Breads & Baking",
+  "servings": "1 loaf (about 10 slices)",
+  "prep_time": "30 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~1/2 cup (100 g) active sourdough starter, bubbly and fed",
+        "~1 1/2 cups (350 g) lukewarm water",
+        "~4 cups (500 g) bread flour, plus more for dusting",
+        "~2 tsp (10 g) fine sea salt",
+        "~1 tbsp rice flour or semolina, for dusting"
+      ]
+    }
+  ],
+  "steps": [
+    "Stir the active starter into the lukewarm water in a large bowl until mostly dissolved.",
+    "Add the flour and mix with a dough whisk or wooden spoon until no dry flour remains.",
+    "Cover and rest the shaggy dough for 30 to 60 minutes.",
+    "Sprinkle in the salt and squeeze and fold it into the dough until fully combined.",
+    "Over the next 2 hours, perform 4 sets of stretch-and-folds about 30 minutes apart, keeping the bowl covered between sets.",
+    "Cover and let the dough bulk ferment at room temperature until it has risen by about 50 to 75 percent and looks airy, 4 to 8 hours depending on warmth.",
+    "Turn the dough out onto a lightly floured counter and divide with a bench scraper if making more than one loaf.",
+    "Shape into a tight round boule by folding the edges into the center, flipping it over and dragging it toward you to build surface tension.",
+    "Place seam-side up in a floured banneton or towel-lined bowl, cover and refrigerate overnight, 8 to 16 hours.",
+    "Place a Dutch oven with its lid in the oven and preheat to 500°F for 45 minutes.",
+    "Turn the cold dough out onto parchment, dust with rice flour and score the top with a razor blade or lame.",
+    "Lower the dough on its parchment into the hot Dutch oven, cover and bake 20 minutes.",
+    "Remove the lid, reduce the heat to 450°F and bake 20 to 25 minutes more until deep golden brown.",
+    "Cool on a rack for at least 1 hour before slicing."
+  ],
+  "tips": [
+    "Bake from cold straight out of the fridge; chilled dough is much easier to score cleanly.",
+    "The bread is done when it is deeply browned and sounds hollow when tapped on the bottom (about 205 to 210°F inside).",
+    "Let the loaf cool fully before cutting, or the crumb will be gummy."
+  ],
+  "creator": "Madi & Annie (two.sisters.homestead)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DE0s4wYhxRd/",
+  "source_url_normalized": "https://instagram.com/reel/DE0s4wYhxRd",
+  "submitted_url": "https://www.instagram.com/reel/DE0s4wYhxRd/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:33:03+00:00",
+  "cover": "media/0005-classic-homemade-sourdough-boule.jpg",
+  "qr": "media/0005-classic-homemade-sourdough-boule-qr.svg"
+}

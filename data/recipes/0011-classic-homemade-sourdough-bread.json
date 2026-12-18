@@ -1,0 +1,47 @@
+{
+  "id": "0011-classic-homemade-sourdough-bread",
+  "seq": 11,
+  "title": "Classic Homemade Sourdough Bread",
+  "description": "A simple, forgiving sourdough dough made with an active starter, bread flour, water and salt, strengthened with coil folds for chewy, tangy loaves. It's proof that you don't need perfection to bake great bread.",
+  "category": "Breads & Baking",
+  "servings": "2 loaves",
+  "prep_time": "30 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "725 g (about 3 cups) warm filtered water",
+        "250 g (about 1 cup) active sourdough starter",
+        "30 g (about 5 tsp) fine salt",
+        "1000 g (about 8 cups) bread flour"
+      ]
+    }
+  ],
+  "steps": [
+    "Pour the warm filtered water into a large bowl.",
+    "Add the active sourdough starter and whisk until the mixture is milky and well combined.",
+    "Add the salt and bread flour.",
+    "Mix with a dough whisk or spatula, then by hand, until no dry flour remains and a shaggy dough forms.",
+    "Cover the bowl and let the dough rest for 1 hour.",
+    "Do a set of coil folds: lift the dough from the middle, let the ends fold underneath, rotate the bowl and repeat several times.",
+    "Cover and rest 30 minutes, then repeat the coil folds. Do 4 sets in total with 30-minute rests in between.",
+    "After the last set, cover and let the dough rise on the counter for 2 to 4 hours, until it has risen a bit.",
+    "Divide the dough in half and shape each piece into a tight ball. Place them in floured proofing baskets.",
+    "~Proof the shaped loaves, then bake in a preheated Dutch oven at ~450°F, covered for ~20 min and uncovered for ~20–25 min more, until deep golden brown."
+  ],
+  "tips": [
+    "Don't stress if your starter weighs a little under 250 g. The creator used 235 g and the bread still turned out well.",
+    "Be gentle with the dough during the coil folds so you don't tear it.",
+    "Doing extra coil folds on the first set helps speed up gluten development."
+  ],
+  "creator": "okaycoolgigi",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7442019376099855646/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7442019376099855646",
+  "submitted_url": "https://www.tiktokv.com/share/video/7442019376099855646/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:35:20+00:00",
+  "cover": "media/0011-classic-homemade-sourdough-bread.jpg",
+  "qr": "media/0011-classic-homemade-sourdough-bread-qr.svg"
+}

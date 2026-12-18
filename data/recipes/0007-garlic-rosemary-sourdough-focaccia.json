@@ -1,0 +1,64 @@
+{
+  "id": "0007-garlic-rosemary-sourdough-focaccia",
+  "seq": 7,
+  "title": "Garlic Rosemary Sourdough Focaccia",
+  "description": "A crisp-edged, airy sourdough focaccia studded with fresh garlic and garden rosemary and finished with a savory blend of dried herbs and spices. It is a slow, mostly hands-off bread that bakes up golden and fragrant.",
+  "category": "Breads & Baking",
+  "servings": "12",
+  "prep_time": "20 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Dough",
+      "items": [
+        "~1/4 cup (50 g) active sourdough starter",
+        "~1 1/2 cups (375 g) water",
+        "~4 cups (500 g) bread flour",
+        "~2 tsp (10 g) salt"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~1/4 cup olive oil, divided, for the pan and drizzling",
+        "~8 cloves garlic, roughly chopped",
+        "~2 sprigs fresh rosemary, leaves picked",
+        "~1/2 tsp flaky sea salt",
+        "~1/2 tsp red pepper flakes",
+        "~1/2 tsp dried oregano",
+        "~1/2 tsp dried thyme",
+        "~1/4 tsp garlic powder",
+        "~1/4 tsp paprika"
+      ]
+    }
+  ],
+  "steps": [
+    "In a large container, stir the sourdough starter into the water.",
+    "Add the flour and salt and mix by hand until no dry flour remains and a shaggy, sticky dough forms.",
+    "Cover with a damp cheesecloth or towel and let rise on the counter for 12 to 18 hours.",
+    "Pour olive oil into a 9x13-inch pan.",
+    "Turn the dough into the pan and flip it so both sides are coated in oil.",
+    "Cover and let rise for another 2 hours.",
+    "Preheat the oven to 425°F.",
+    "Drizzle the dough with more olive oil and press your fingertips all over it to make deep dimples.",
+    "Press the chopped garlic into the dimples.",
+    "Scatter the fresh rosemary over the top.",
+    "Sprinkle with the dried herbs, spices and flaky salt.",
+    "Bake at 425°F for about 25 minutes, until deep golden brown.",
+    "Let cool slightly, then slice and serve."
+  ],
+  "tips": [
+    "The long 12 to 18 hour counter rise is what builds the sourdough flavor and the open, airy crumb.",
+    "Bake until the top is deep golden brown with crisp edges.",
+    "The recipe is based on the Basic No-Knead Focaccia from the Artisan Sourdough Made Easy cookbook."
+  ],
+  "creator": "Molly Maung (littlecajunhouse)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/C90kzQSJu7X/",
+  "source_url_normalized": "https://instagram.com/reel/C90kzQSJu7X",
+  "submitted_url": "https://www.instagram.com/reel/C90kzQSJu7X/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:33:49+00:00",
+  "cover": "media/0007-garlic-rosemary-sourdough-focaccia.jpg",
+  "qr": "media/0007-garlic-rosemary-sourdough-focaccia-qr.svg"
+}

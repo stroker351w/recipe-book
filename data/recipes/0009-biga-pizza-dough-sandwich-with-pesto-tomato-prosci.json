@@ -1,0 +1,74 @@
+{
+  "id": "0009-biga-pizza-dough-sandwich-with-pesto-tomato-prosci",
+  "seq": 9,
+  "title": "Biga Pizza-Dough Sandwich with Pesto, Tomato, Prosciutto and Burrata",
+  "description": "Airy, blistered pizza dough made with a long-fermented biga, folded around pesto, juicy tomato, prosciutto, tender greens and creamy burrata. It's light and easy to digest, and it makes a stunning homemade sandwich.",
+  "category": "Breads & Baking",
+  "servings": "3",
+  "prep_time": "30 min (plus 24+ hr fermentation)",
+  "cook_time": "5 min",
+  "ingredients": [
+    {
+      "section": "Biga",
+      "items": [
+        "500 g (~4 cups) 00 or all-purpose flour",
+        "250 ml (~1 cup) cool water",
+        "3 g fresh yeast (or 1.2 g / ~1/3 tsp dry yeast)"
+      ]
+    },
+    {
+      "section": "Dough",
+      "items": [
+        "80 ml (~1/3 cup) cool water",
+        "13 g (~2 1/4 tsp) fine salt",
+        "~1 tbsp olive oil",
+        "~2 tbsp semolina, for dusting"
+      ]
+    },
+    {
+      "section": "Filling (per sandwich)",
+      "items": [
+        "~3 tbsp pesto (fig leaf pesto or any pesto)",
+        "1 large tomato, sliced",
+        "~2 oz prosciutto, thinly sliced",
+        "1 burratina (~4 oz), torn",
+        "~1 cup mâche or arugula",
+        "~1 tbsp extra-virgin olive oil",
+        "Black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix the flour, 250 ml cool water and yeast into a shaggy biga.",
+    "Cover and rest the biga 18 hr at about 64°F, or 36 to 48 hr in the fridge.",
+    "Let the fermented biga sit 1 hr at room temperature before kneading.",
+    "Cut the biga into small pieces in a dough tray.",
+    "Add the 80 ml water and the salt all at once and knead until smooth.",
+    "Drizzle the dough with olive oil and perform a set of stretch-and-folds.",
+    "Rest 30 min, then perform a second set of folds.",
+    "Rest the dough another 30 min under an upturned bowl.",
+    "Divide the dough into 3 portions and shape into tight balls.",
+    "Place the balls in a covered tray and let them proof 3 to 6 hr at room temperature (60 to 79°F).",
+    "Dust a dough ball with semolina and stretch it into an oval.",
+    "Drizzle with olive oil, fold it in half and transfer it to a pizza peel.",
+    "Bake in a very hot pizza oven at about 750°F for about 70 seconds until puffed and blistered.",
+    "Open the baked bread and spread the inside with pesto.",
+    "Layer on tomato slices and prosciutto.",
+    "Top with mâche, torn burrata, a drizzle of olive oil and black pepper.",
+    "Fold closed, slice in half and serve."
+  ],
+  "tips": [
+    "In a hurry: mix the dough 15 min (preferably in a stand mixer), triple the yeast and rest 3 hr instead of the long ferment.",
+    "Shaped dough balls keep up to 24 hr in the fridge.",
+    "Swap arugula for mâche for more bite, and skip the prosciutto for a vegetarian version."
+  ],
+  "creator": "Gabriel Reboul (@pizzagabriel_official)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DABdsusM-YG/",
+  "source_url_normalized": "https://instagram.com/reel/DABdsusM-YG",
+  "submitted_url": "https://www.instagram.com/reel/DABdsusM-YG/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:34:31+00:00",
+  "cover": "media/0009-biga-pizza-dough-sandwich-with-pesto-tomato-prosci.jpg",
+  "qr": "media/0009-biga-pizza-dough-sandwich-with-pesto-tomato-prosci-qr.svg"
+}

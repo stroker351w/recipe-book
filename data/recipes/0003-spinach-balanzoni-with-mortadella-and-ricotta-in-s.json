@@ -1,0 +1,68 @@
+{
+  "id": "0003-spinach-balanzoni-with-mortadella-and-ricotta-in-s",
+  "seq": 3,
+  "title": "Spinach Balanzoni with Mortadella and Ricotta in Sage Butter",
+  "description": "Oversized green tortellini made from spinach egg dough, filled with a creamy blend of mortadella, ricotta, Parmigiano and nutmeg. They're finished in a nutty sage brown butter with toasted hazelnuts for a cozy, elegant Bolognese-style dish.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "1 hr 15 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Spinach Egg Dough",
+      "items": [
+        "~2 cups (250 g) all-purpose or 00 flour, plus more for dusting",
+        "~2 large eggs",
+        "~3 oz (85 g) fresh spinach, blanched, squeezed dry and pureed"
+      ]
+    },
+    {
+      "section": "Filling",
+      "items": [
+        "~1 cup (250 g) ricotta, drained",
+        "~5 oz (150 g) mortadella, finely chopped",
+        "~3/4 cup (60 g) grated Parmigiano-Reggiano",
+        "~1/4 tsp freshly grated nutmeg",
+        "Salt to taste"
+      ]
+    },
+    {
+      "section": "Sage Butter",
+      "items": [
+        "~6 tbsp unsalted butter",
+        "~10 fresh sage leaves",
+        "~2 tbsp hazelnuts, toasted and roughly chopped",
+        "Grated Parmigiano-Reggiano, to serve"
+      ]
+    }
+  ],
+  "steps": [
+    "Mound the flour, add the eggs and spinach puree, and mix into a dough.",
+    "Knead for about 10 minutes until smooth, then wrap and rest for 30 minutes.",
+    "Finely chop the mortadella with a large knife until almost paste-like.",
+    "Mix the mortadella with the ricotta, Parmigiano and nutmeg; season with salt.",
+    "Roll the dough into a thin sheet on a floured surface.",
+    "Cut the sheet into squares about 3 inches wide.",
+    "Place a heaping teaspoon of filling in the center of each square.",
+    "Fold each square into a triangle, pressing out air and sealing the edges.",
+    "Bring the two bottom corners together around your finger and pinch to seal into a balanzoni shape.",
+    "Cook the balanzoni in salted boiling water for 3 to 4 minutes until tender.",
+    "Meanwhile, melt the butter in a skillet over medium heat with the sage leaves until fragrant and lightly golden.",
+    "Add the drained balanzoni to the sage butter and toss gently, adding a splash of pasta water if needed.",
+    "Plate, scatter with toasted hazelnuts and finish with grated Parmigiano."
+  ],
+  "tips": [
+    "Balanzoni are essentially oversized tortellini, so use larger squares than for regular tortellini.",
+    "Squeeze the blanched spinach very dry so the dough doesn't get sticky.",
+    "Keep finished pasta on a floured board so it doesn't stick before cooking."
+  ],
+  "creator": "ari (aripastaclub)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DEc3czUsX8b/",
+  "source_url_normalized": "https://instagram.com/reel/DEc3czUsX8b",
+  "submitted_url": "https://www.instagram.com/reel/DEc3czUsX8b/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:32:21+00:00",
+  "cover": "media/0003-spinach-balanzoni-with-mortadella-and-ricotta-in-s.jpg",
+  "qr": "media/0003-spinach-balanzoni-with-mortadella-and-ricotta-in-s-qr.svg"
+}
