@@ -1,0 +1,79 @@
+{
+  "id": "0300-chili-crisp-chicken-fettuccine-alfredo",
+  "seq": 300,
+  "title": "Chili Crisp Chicken Fettuccine Alfredo",
+  "description": "A silky, smoky Alfredo sauce warmed up with chili oil and paprika, tossed with fettuccine and golden pan-seared chicken. It's cozy, creamy weeknight comfort with a gentle kick.",
+  "category": "Pasta & Noodles",
+  "servings": "3",
+  "prep_time": "40 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1 chicken breast, halved lengthwise into even thickness",
+        "Salt, to taste",
+        "1 tsp smoked paprika",
+        "1 tsp garlic powder",
+        "1/2 tsp ground black pepper",
+        "1 tbsp oil, for marinating",
+        "2 tbsp oil, for cooking"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "4 tbsp butter",
+        "1 tbsp chili oil (chili crisp)",
+        "2 tsp all-purpose flour",
+        "1 1/2 cups heavy whipping cream, room temperature",
+        "Salt, to taste",
+        "1 tsp garlic powder",
+        "1/2 tsp ground black pepper",
+        "1 tsp dried parsley",
+        "1 tsp smoked paprika",
+        "3/4 cup freshly grated Parmesan cheese",
+        "2 tsp lemon juice"
+      ]
+    },
+    {
+      "section": "To Assemble",
+      "items": [
+        "9 oz fettuccine",
+        "1 cup reserved pasta water",
+        "Extra Parmesan, parsley or black pepper, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Pat the chicken dry and season with salt, pepper, garlic powder and smoked paprika.",
+    "Add 1 tbsp oil, mix well and marinate for 30 minutes.",
+    "Bring a large pot of generously salted water to a boil and cook the fettuccine until al dente.",
+    "Reserve 1 cup pasta water, then drain the pasta.",
+    "Heat 2 tbsp oil in a pan over medium-high heat and cook the chicken 4–5 minutes per side until cooked through.",
+    "Remove the chicken, let it rest, then slice.",
+    "In the same pan, melt the butter, add the chili oil and cook for 30 seconds.",
+    "Add the flour and whisk constantly for 30–40 seconds without browning.",
+    "Pour in the cream and stir in salt, garlic powder, black pepper, dried parsley and smoked paprika.",
+    "Simmer gently for 3–4 minutes, stirring, until slightly thickened.",
+    "Reduce heat to low and stir in the Parmesan until melted and smooth.",
+    "Stir in the lemon juice, then taste and adjust salt or lemon.",
+    "Add the fettuccine and toss gently, adding pasta water a little at a time until the sauce is silky and coats the pasta.",
+    "Add the sliced chicken, toss again and simmer on low for 1–2 minutes.",
+    "Garnish with extra Parmesan, parsley or a pinch of black pepper and serve."
+  ],
+  "tips": [
+    "Use room-temperature cream so the sauce stays smooth and doesn't split.",
+    "Cook the flour only until the raw taste is gone; don't let it brown.",
+    "Add the Parmesan over low heat to keep the sauce from turning grainy."
+  ],
+  "creator": "Im’s foodstory",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1681289396476897&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/14piDBNgE3Q",
+  "submitted_url": "https://www.facebook.com/share/r/14piDBNgE3Q/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:41:57+00:00",
+  "cover": "media/0300-chili-crisp-chicken-fettuccine-alfredo.jpg",
+  "qr": "media/0300-chili-crisp-chicken-fettuccine-alfredo-qr.svg"
+}

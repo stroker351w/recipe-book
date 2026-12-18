@@ -1,0 +1,66 @@
+{
+  "id": "0305-one-pot-creamy-tomato-mini-meatball-pasta",
+  "seq": 305,
+  "title": "One-Pot Creamy Tomato Mini Meatball Pasta",
+  "description": "Tender mini meatballs and little shell pasta simmer together in a rich, creamy tomato sauce infused with white wine and parmesan rind. It's a cozy, family-favorite weeknight dinner with only one pot to wash.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Mini Meatballs",
+      "items": [
+        "~1 lb ground beef (or beef and pork mix)",
+        "~1/3 cup breadcrumbs",
+        "~1/4 cup grated parmesan",
+        "1 large egg",
+        "~1 clove garlic, minced",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~2 tbsp olive oil",
+        "1 small yellow onion, finely diced",
+        "~3 cloves garlic, minced",
+        "~3 tbsp tomato paste",
+        "~1/2 cup dry white wine",
+        "~12 oz small shell pasta (such as pipe rigate or mini shells)",
+        "~4 cups chicken stock",
+        "1 parmesan rind",
+        "~1/2 cup heavy cream",
+        "Salt and black pepper, to taste",
+        "Fresh basil, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Mix the ground meat, breadcrumbs, parmesan, egg, garlic, salt and pepper, then roll into small bite-size meatballs.",
+    "Heat the olive oil in a large deep pan over medium-high heat and brown the meatballs on all sides, about 5-6 minutes. Remove to a plate.",
+    "Reduce heat to medium, add the onion and garlic, and sauté until softened, about 3-4 minutes.",
+    "Stir in the tomato paste and cook until it deepens in color, about 2 minutes.",
+    "Deglaze with the white wine, scraping up the browned bits, and stir until it cooks off.",
+    "Add the pasta, pour in the chicken stock and drop in the parmesan rind.",
+    "Simmer, stirring often, until the pasta is al dente and the liquid has thickened, about 10-12 minutes.",
+    "Remove the parmesan rind and stir in the cream.",
+    "Return the meatballs to the pot and simmer for 2-3 minutes until heated through. Season with salt and pepper.",
+    "Serve topped with fresh basil."
+  ],
+  "tips": [
+    "Rolling the mini meatballs is a great job to get kids involved.",
+    "Stir the pasta often as it cooks in the stock so it doesn't stick; add a splash more stock if it gets too thick before the pasta is al dente.",
+    "Store-bought mini meatballs work as a shortcut."
+  ],
+  "creator": "Brita (britacooks)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DbrDJXMRb3z/",
+  "source_url_normalized": "https://instagram.com/reel/DbrDJXMRb3z",
+  "submitted_url": "https://www.instagram.com/reel/DbrDJXMRb3z/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:43:57+00:00",
+  "cover": "media/0305-one-pot-creamy-tomato-mini-meatball-pasta.jpg",
+  "qr": "media/0305-one-pot-creamy-tomato-mini-meatball-pasta-qr.svg"
+}

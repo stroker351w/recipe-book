@@ -1,0 +1,68 @@
+{
+  "id": "0307-cinnamon-roll-apple-dip",
+  "seq": 307,
+  "title": "Cinnamon Roll Apple Dip",
+  "description": "A creamy, warmly spiced cream cheese dip with pecans, swirled with vanilla icing and caramel to look just like a cinnamon roll. Serve it with crisp apple slices for a sweet taste of fall.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "15 min",
+  "cook_time": "0 min",
+  "ingredients": [
+    {
+      "section": "Dip",
+      "items": [
+        "16 oz cream cheese, softened",
+        "3/4 cup powdered sugar",
+        "1/2 cup dark brown sugar, packed",
+        "2 tsp vanilla extract",
+        "2 tsp ground cinnamon",
+        "1 tsp ground nutmeg",
+        "1/2 tsp ground cloves",
+        "1/4 cup heavy cream",
+        "1/2 cup pecans, chopped (optional)"
+      ]
+    },
+    {
+      "section": "Icing",
+      "items": [
+        "1 cup powdered sugar",
+        "1 tsp vanilla extract",
+        "1-2 tbsp milk"
+      ]
+    },
+    {
+      "section": "Topping and Serving",
+      "items": [
+        "~1/4 cup caramel sauce",
+        "~1 pecan half or a few pieces, for garnish",
+        "2-3 apples, sliced, for dipping"
+      ]
+    }
+  ],
+  "steps": [
+    "In a large bowl, combine the softened cream cheese, powdered sugar, brown sugar, vanilla, cinnamon, nutmeg and cloves.",
+    "Beat with a hand mixer until smooth and well combined.",
+    "Add the heavy cream a little at a time, mixing as you go, until the dip is smooth and fluffy.",
+    "Fold in the chopped pecans, if using.",
+    "Spread the dip evenly into an 8x8-inch serving dish.",
+    "Use a small spatula to swirl a spiral pattern into the surface like a cinnamon roll.",
+    "Whisk the powdered sugar, vanilla and 1 tbsp milk in a small bowl, adding more milk as needed until the icing is thick but drizzles from a spoon.",
+    "Drizzle the icing along the spiral pattern.",
+    "Drizzle the caramel sauce along the same spiral and garnish the center with pecans.",
+    "Serve with sliced apples for dipping."
+  ],
+  "tips": [
+    "Use fully softened cream cheese; cold cream cheese leaves the dip chunky.",
+    "Add the heavy cream gradually so you can stop at the right creamy consistency.",
+    "Go easy on the cloves, as a little goes a long way."
+  ],
+  "creator": "Sarah marie (@sarahkrafft)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/Dcbw89Kh0qg/",
+  "source_url_normalized": "https://instagram.com/reel/Dcbw89Kh0qg",
+  "submitted_url": "https://www.instagram.com/reel/Dcbw89Kh0qg/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:44:51+00:00",
+  "cover": "media/0307-cinnamon-roll-apple-dip.jpg",
+  "qr": "media/0307-cinnamon-roll-apple-dip-qr.svg"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "0301-french-onion-chicken-pot-pie",
+  "seq": 301,
+  "title": "French Onion Chicken Pot Pie",
+  "description": "A cozy mashup of French onion soup and chicken pot pie, with deeply caramelized onions, shredded chicken and vegetables in a rich beef broth gravy under melty Gruyère and a golden puff pastry patchwork crust. It is pure comfort in a skillet.",
+  "category": "Chicken & Poultry",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "1 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "~3 tbsp butter",
+        "~3 large yellow onions, thinly sliced",
+        "~1 tsp kosher salt, plus more to taste",
+        "~2 large carrots, peeled and diced",
+        "~3 cloves garlic, minced",
+        "~4 sprigs fresh thyme",
+        "~1/3 cup all-purpose flour",
+        "~4 cups beef bone broth",
+        "~1 tbsp Worcestershire sauce",
+        "~3 cups shredded cooked chicken",
+        "~1 cup frozen peas",
+        "black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~1 1/2 cups shredded Gruyère cheese",
+        "1 sheet puff pastry (or pie dough), thawed",
+        "1 large egg, beaten",
+        "~1 tbsp fresh parsley, chopped",
+        "flaky sea salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter in a Dutch oven over medium heat and add the sliced onions with a pinch of salt.",
+    "Cook the onions, stirring occasionally, for ~40-45 minutes until deeply golden and caramelized, lowering the heat if they brown too fast.",
+    "Add the carrots, garlic and thyme and cook for ~5 minutes until fragrant and the carrots begin to soften.",
+    "Sprinkle in the flour and stir for 1-2 minutes to cook out the raw flour taste.",
+    "Slowly pour in the beef bone broth, stirring and scraping up the browned bits.",
+    "Stir in the Worcestershire sauce and simmer for ~10 minutes until thick and gravy-like.",
+    "Stir in the shredded chicken and frozen peas, then season with salt and pepper.",
+    "Preheat the oven to 400°F.",
+    "Transfer the filling to a 10- to 12-inch cast iron skillet and cover evenly with the shredded Gruyère.",
+    "Roll the puff pastry out slightly and cut it into squares about 2 inches wide.",
+    "Arrange the pastry squares over the filling in an overlapping patchwork pattern.",
+    "Brush the pastry with beaten egg.",
+    "Bake for ~25-30 minutes until the pastry is puffed and deep golden and the filling is bubbling.",
+    "Sprinkle with chopped parsley and flaky salt and serve warm."
+  ],
+  "tips": [
+    "Take your time caramelizing the onions; the deep color is what gives the pot pie its French onion soup flavor.",
+    "Rotisserie chicken is an easy shortcut for the shredded chicken.",
+    "Overlapping pastry squares give lots of crispy edges and make the pie easy to scoop."
+  ],
+  "creator": "Sue Mun (@littlebbanghouse)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DcWQXCxRoZX/",
+  "source_url_normalized": "https://instagram.com/reel/DcWQXCxRoZX",
+  "submitted_url": "https://www.instagram.com/reel/DcWQXCxRoZX/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:42:21+00:00",
+  "cover": "media/0301-french-onion-chicken-pot-pie.jpg",
+  "qr": "media/0301-french-onion-chicken-pot-pie-qr.svg"
+}

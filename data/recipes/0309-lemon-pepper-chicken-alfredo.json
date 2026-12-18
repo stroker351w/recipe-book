@@ -1,0 +1,69 @@
+{
+  "id": "0309-lemon-pepper-chicken-alfredo",
+  "seq": 309,
+  "title": "Lemon Pepper Chicken Alfredo",
+  "description": "Silky, cream-free lemon Alfredo made with butter, Parmesan and starchy pasta water, topped with golden seared lemon pepper chicken. It's an easy weeknight dinner that still feels special.",
+  "category": "Pasta & Noodles",
+  "servings": "3",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1 tbsp olive oil",
+        "2 boneless, skinless chicken breasts",
+        "Lemon pepper seasoning, to taste",
+        "Salt, to taste"
+      ]
+    },
+    {
+      "section": "Lemon Alfredo",
+      "items": [
+        "1/2 lb spaghetti or fettuccine",
+        "1 cup reserved pasta water",
+        "4 tbsp cold unsalted butter, cubed",
+        "Zest of 1 lemon",
+        "1/2 cup finely grated Parmesan or Pecorino"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "Black pepper, to taste",
+        "Grated Parmesan, to taste",
+        "Lemon zest, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Pat the chicken breasts dry and season both sides with lemon pepper seasoning and salt.",
+    "Heat the olive oil in a pan over medium heat.",
+    "Sear the chicken on both sides until golden and cooked through, about 5 to 7 minutes per side.",
+    "Transfer the chicken to a plate and let it rest.",
+    "Cook the pasta in salted boiling water until al dente.",
+    "Reserve 1 cup of the pasta water, then drain the pasta.",
+    "Add about 1/2 cup of the starchy pasta water to the pan you used for the chicken and bring it to a simmer.",
+    "Slowly add the cold butter cubes, stirring, until a sauce begins to form.",
+    "Add the drained pasta to the sauce and take the pan off the heat.",
+    "Add the lemon zest and Parmesan.",
+    "Toss until the sauce is glossy and silky, adding more pasta water as needed.",
+    "Slice the chicken.",
+    "Plate the pasta and top with the sliced chicken.",
+    "Spoon extra sauce over the chicken and garnish with black pepper, Parmesan and lemon zest."
+  ],
+  "tips": [
+    "Add the Parmesan off the heat so the sauce stays smooth instead of clumping.",
+    "Use cold butter and add it gradually to the starchy pasta water for a silky, emulsified sauce without any cream.",
+    "Pecorino works in place of Parmesan."
+  ],
+  "creator": "Brita (britacooks)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DcjuhdMR3Oj/",
+  "source_url_normalized": "https://instagram.com/reel/DcjuhdMR3Oj",
+  "submitted_url": "https://www.instagram.com/reel/DcjuhdMR3Oj/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:45:33+00:00",
+  "cover": "media/0309-lemon-pepper-chicken-alfredo.jpg",
+  "qr": "media/0309-lemon-pepper-chicken-alfredo-qr.svg"
+}
