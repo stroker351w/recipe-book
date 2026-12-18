@@ -1,0 +1,70 @@
+{
+  "id": "0226-pull-apart-cinnamon-sugar-loaf",
+  "seq": 226,
+  "title": "Pull-Apart Cinnamon Sugar Loaf",
+  "description": "Soft, buttery yeast dough layered with brown sugar and cinnamon, stacked into a loaf pan and baked until golden, then finished with a sweet white glaze. Every layer pulls away warm and gooey, like a cinnamon roll in loaf form.",
+  "category": "Breads & Baking",
+  "servings": "8",
+  "prep_time": "2 hr",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Dough",
+      "items": [
+        "3/4 cup warm milk",
+        "2 1/4 tsp active dry yeast",
+        "2 1/2 tbsp granulated sugar",
+        "5 tbsp unsalted butter, melted",
+        "1 large egg",
+        "3 cups all-purpose flour",
+        "1 1/2 tsp salt"
+      ]
+    },
+    {
+      "section": "Cinnamon Sugar Filling",
+      "items": [
+        "5 tbsp unsalted butter, softened",
+        "1/2 cup brown sugar",
+        "2 tsp ground cinnamon"
+      ]
+    },
+    {
+      "section": "Glaze",
+      "items": [
+        "~1 cup powdered sugar",
+        "~2 tbsp milk",
+        "~1/2 tsp vanilla extract"
+      ]
+    }
+  ],
+  "steps": [
+    "In a large bowl, combine the warm milk, yeast and sugar. Let sit 8 to 10 minutes, until foamy.",
+    "Whisk in the melted butter and egg until fully combined.",
+    "Add the flour and salt and mix until a soft dough forms.",
+    "Knead lightly until smooth.",
+    "Cover the bowl and let the dough rise in a warm place for 1 hour, or until doubled in size.",
+    "Roll the dough out into a large rectangle.",
+    "Spread the softened butter evenly over the surface.",
+    "Mix the brown sugar and cinnamon, then sprinkle evenly over the buttered dough.",
+    "Cut the dough into 3 long strips and stack them on top of each other.",
+    "Cut the stack into 6 to 8 pieces.",
+    "Line or grease a loaf pan and place the stacked pieces cut-side up in the pan.",
+    "Cover and let rise for 30 minutes. Preheat the oven to 375°F (190°C).",
+    "Bake for 25 to 30 minutes, until golden brown and baked through.",
+    "Whisk the powdered sugar, milk and vanilla into a smooth glaze and drizzle over the warm loaf before serving."
+  ],
+  "tips": [
+    "The yeast mixture should look foamy after 8 to 10 minutes; if it doesn't, your yeast may be inactive.",
+    "A pizza cutter makes quick, clean work of cutting the filled dough into strips and stacks.",
+    "Lining the loaf pan with parchment makes it easy to lift the finished loaf out for pulling apart."
+  ],
+  "creator": "cheff.omi",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7583714567973260558/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7583714567973260558",
+  "submitted_url": "https://www.tiktokv.com/share/video/7583714567973260558/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:13:39+00:00",
+  "cover": "media/0226-pull-apart-cinnamon-sugar-loaf.jpg",
+  "qr": "media/0226-pull-apart-cinnamon-sugar-loaf-qr.svg"
+}
