@@ -1,0 +1,68 @@
+{
+  "id": "0126-griddle-bbq-chicken-and-crispy-potatoes",
+  "seq": 126,
+  "title": "Griddle BBQ Chicken and Crispy Potatoes",
+  "description": "Crispy seasoned potato cubes topped with smoky honey BBQ chicken, melted mozzarella and fresh green onions. A quick, kid-approved weeknight dinner that comes together in under 30 minutes.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Potatoes",
+      "items": [
+        "5 small/medium potatoes, peeled and cut into bite-sized cubes",
+        "~2 tbsp olive oil, plus more as needed",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper",
+        "~1/2 tsp garlic powder",
+        "~1 tsp paprika"
+      ]
+    },
+    {
+      "section": "BBQ Chicken",
+      "items": [
+        "1 lb boneless skinless chicken breasts, cut into cubes",
+        "~1 tbsp olive oil",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper",
+        "1 tsp smoked paprika",
+        "1 tsp garlic powder",
+        "1 tsp onion powder",
+        "1 tbsp minced garlic",
+        "1/2 cup honey BBQ sauce (such as Buffalo Wild Wings), plus more for drizzling"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "1 cup shredded mozzarella cheese",
+        "2 green onions, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Peel, wash and cut the potatoes into bite-sized cubes.",
+    "Toss the potatoes in a bowl with olive oil, salt, pepper, garlic powder and paprika until evenly coated.",
+    "Heat a griddle over medium-high heat and add the potatoes. Cook about 20 minutes, flipping and stirring often and adding more oil as needed, until crispy and tender.",
+    "While the potatoes cook, season the cubed chicken in a bowl with salt, pepper, smoked paprika, garlic powder and onion powder.",
+    "When the potatoes are about halfway done, add the chicken to the other side of the griddle with a little oil over medium to medium-high heat. Cook, stirring, until cooked through (165°F).",
+    "Add the minced garlic and BBQ sauce to the chicken and stir until well coated, then turn off the heat on that side.",
+    "Mix or top the crispy potatoes with the BBQ chicken and sprinkle with the mozzarella.",
+    "Cover with a griddle dome for a few minutes until the cheese melts.",
+    "Transfer to a platter, drizzle with more BBQ sauce and sprinkle with green onions."
+  ],
+  "tips": [
+    "Cooking indoors: air fry the potatoes at 400°F for about 25 minutes and cook the chicken in a skillet.",
+    "Leftovers make great burritos the next day."
+  ],
+  "creator": "cookinginthemidwest",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7502822803968658719/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7502822803968658719",
+  "submitted_url": "https://www.tiktokv.com/share/video/7502822803968658719/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:22:13+00:00",
+  "cover": "media/0126-griddle-bbq-chicken-and-crispy-potatoes.jpg",
+  "qr": "media/0126-griddle-bbq-chicken-and-crispy-potatoes-qr.svg"
+}

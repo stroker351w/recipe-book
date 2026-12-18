@@ -1,0 +1,73 @@
+{
+  "id": "0125-upside-down-chocolate-ganache-s-mores-pie",
+  "seq": 125,
+  "title": "Upside-Down Chocolate Ganache S'mores Pie",
+  "description": "A buttery graham cracker shell filled with silky milk and dark chocolate ganache and a fluffy marshmallow meringue, chilled and flipped for a campfire-inspired dessert you can break into with a spoon.",
+  "category": "Desserts",
+  "servings": "6",
+  "prep_time": "30 min",
+  "cook_time": "10 min",
+  "ingredients": [
+    {
+      "section": "Crust",
+      "items": [
+        "2 1/4 cups graham cracker crumbs (about 16-18 full sheets)",
+        "1/3 cup packed light brown sugar",
+        "1/2 cup unsalted butter, melted",
+        "~1 pinch kosher salt"
+      ]
+    },
+    {
+      "section": "Chocolate Ganache Filling",
+      "items": [
+        "3.5 oz milk chocolate, finely chopped",
+        "6.5 oz dark chocolate, finely chopped",
+        "3/4 cup heavy cream",
+        "1 tsp pure vanilla paste or extract",
+        "1 pinch kosher salt"
+      ]
+    },
+    {
+      "section": "Marshmallow Meringue",
+      "items": [
+        "2 large egg whites",
+        "1/2 cup granulated sugar (or light brown sugar)",
+        "1/4 tsp fine salt",
+        "1 tsp pure vanilla paste or extract"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F.",
+    "Grind graham crackers into fine crumbs in a food processor.",
+    "Stir in the melted butter, brown sugar, and salt.",
+    "Press 3/4 of the crumb mixture evenly into the bottom and up the sides of a 6-inch springform pan; set the remaining crumbs aside for the top.",
+    "Bake the crust at 350°F for 10 minutes, then let it cool completely.",
+    "Place the chopped milk and dark chocolate in a heatproof bowl.",
+    "Heat the cream in a saucepan over medium heat until steaming and bubbling at the edges, without boiling.",
+    "Pour the hot cream over the chocolate and let sit for a few minutes, then stir until smooth.",
+    "Stir in the vanilla and a pinch of salt.",
+    "Pour the ganache into the cooled crust and chill for at least 1 hour.",
+    "Whip the egg whites in a stand mixer until frothy.",
+    "Slowly add the sugar a little at a time while continuing to beat.",
+    "Add the salt and vanilla and whip until stiff peaks form.",
+    "Dollop the meringue over the chilled ganache.",
+    "Sprinkle the remaining graham cracker crumbs on top and gently pat down.",
+    "Refrigerate the pie for 4 hours.",
+    "Release from the pan and flip upside down before serving."
+  ],
+  "tips": [
+    "For clean slices, warm a knife under hot water, dry it, then slice; otherwise just flip it over and break it open with a spoon.",
+    "Use a mix of about 3.5 oz milk chocolate and 6.5 oz dark chocolate for a balanced ganache.",
+    "Light brown sugar can be used instead of granulated sugar in the meringue."
+  ],
+  "creator": "jessiejanedaye",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7527860603545718030/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7527860603545718030",
+  "submitted_url": "https://www.tiktokv.com/share/video/7527860603545718030/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:21:47+00:00",
+  "cover": "media/0125-upside-down-chocolate-ganache-s-mores-pie.jpg",
+  "qr": "media/0125-upside-down-chocolate-ganache-s-mores-pie-qr.svg"
+}

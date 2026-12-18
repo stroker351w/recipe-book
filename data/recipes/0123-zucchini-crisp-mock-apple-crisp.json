@@ -1,0 +1,62 @@
+{
+  "id": "0123-zucchini-crisp-mock-apple-crisp",
+  "seq": 123,
+  "title": "Zucchini Crisp (Mock Apple Crisp)",
+  "description": "A clever way to use up oversized garden zucchini: simmered with lemon, brown sugar and warm spices, it tastes just like Granny Smith apples under a buttery cinnamon crumble. A cozy late-summer dessert that fools everyone.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "1 hr",
+  "ingredients": [
+    {
+      "section": "Crumble",
+      "items": [
+        "2 cups all-purpose flour",
+        "1 cup sugar",
+        "1/4 tsp ground cinnamon",
+        "1/4 tsp salt",
+        "3/4 cup cold butter, cubed",
+        "~1 tbsp butter or cooking spray, for greasing the pan"
+      ]
+    },
+    {
+      "section": "Zucchini Filling",
+      "items": [
+        "5 cups zucchini, peeled, seeded and cubed",
+        "1/3 cup lemon juice",
+        "1/2 cup brown sugar",
+        "1/2 tsp ground cinnamon",
+        "1/4 tsp ground nutmeg"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 375°F and grease a baking pan (~8x8 or 9x9 inch).",
+    "In a large bowl, combine the flour, sugar, cinnamon and salt.",
+    "Cut in the cold butter with your fingers until the mixture is crumbly.",
+    "Reserve 1 1/2 cups of the crumble for the topping.",
+    "Press the remaining crumble into the bottom of the greased pan.",
+    "Bake the crust for 8 to 12 minutes, then remove it from the oven.",
+    "Meanwhile, place the cubed zucchini and lemon juice in a saucepan and bring to a boil.",
+    "Reduce to a low simmer, cover and cook for 8 minutes.",
+    "Stir in the brown sugar, cinnamon and nutmeg.",
+    "Cover and simmer for another 5 to 8 minutes.",
+    "Spoon the zucchini filling over the baked crust.",
+    "Sprinkle the reserved crumble evenly over the top.",
+    "Bake for 35 to 40 minutes, until golden brown."
+  ],
+  "tips": [
+    "This is ideal for overgrown late-summer zucchini that are too big to enjoy otherwise.",
+    "Zucchini takes on whatever flavor it's cooked with, so the lemon juice and spices make it taste like Granny Smith apples.",
+    "Keep the butter cold and mix only until crumbly for the best texture."
+  ],
+  "creator": "barefoot.mimosas",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7522562467143126286/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7522562467143126286",
+  "submitted_url": "https://www.tiktokv.com/share/video/7522562467143126286/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:20:56+00:00",
+  "cover": "media/0123-zucchini-crisp-mock-apple-crisp.jpg",
+  "qr": "media/0123-zucchini-crisp-mock-apple-crisp-qr.svg"
+}

@@ -174,3 +174,17 @@ https://www.facebook.com/share/16bMNYYNfx/	failed	Couldn't download the video: E
 https://www.facebook.com/share/p/1Nc1pLQ1AA/	failed	Couldn't download the video: ERROR: [facebook] 2529744520725026: No video found. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-c
 https://www.instagram.com/reel/DLxO9M5R-NZ/	added	0116-creme-brulee-turkey-melt
 https://www.instagram.com/reel/DL9hu-Yqxuu/	added	0117-homemade-greek-yogurt-and-rough-puff-pastry
+https://www.facebook.com/share/1CnHQfSgSZ/	failed	Couldn't download the video: ERROR: Unsupported URL: https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fphoto.php%3Ffbid%3D1290827425736630%26set%3Da.259597185526331%26type%3D3%26rdid%3DN8XuSEqbN26cUDTu%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252F1CnHQfSgSZ%25
+https://www.facebook.com/share/r/1D3c7NggVb/	added	0119-crispy-cheese-eggs-with-tomato
+https://www.tiktokv.com/share/video/7517600048943992066/	added	0120-chocolate-dipped-pistachio-stroopwafels
+https://www.facebook.com/share/r/1BBDHX2tT7/	added	0121-crispy-pan-fried-turkish-borek-with-ground-beef-an
+https://www.tiktokv.com/share/video/7525490641409723703/	added	0122-steam-blanched-frozen-broccoli
+https://www.tiktokv.com/share/video/7521123588217277727/	failed	Command '['ffmpeg', '-y', '-loglevel', 'error', '-ss', '167.29', '-i', '/home/runner/work/recipe-book/recipe-book/.work/https-tiktokv-com-share-video-7521123588/video.mp4', '-frames:v', '1', '-vf', 'scale=768:-2', '-q:v', '4', '/home/runner/work/recipe-book/recipe-book/.work/https-tiktokv-com-share-
+https://www.tiktokv.com/share/video/7526468100644932887/	not_recipe	This is a fall-themed inspiration slideshow ('Recipes I want to make this fall, Part 2') that points viewers to a Pinterest link. No dish is cooked or assembled, and no ingredients or steps are shown.
+https://www.tiktokv.com/share/video/7522562467143126286/	added	0123-zucchini-crisp-mock-apple-crisp
+https://labellewinery.com/shop/pasta-making-cooking-techniques-class-derry-july-2025/?fbclid=IwQ0xDSwLhWZhleHRuA2FlbQIxMAABHm_5wmWQ5oSJRnAAUSqqGMIk8QSTxYMXF7k72nfeykwrocYfjR0HZfvZ-AcX_aem_fgPhiZUgKUt3RXN9PSUQzw	failed	Couldn't open the page: 404 Client Error: Not Found for url: https://labellewinery.com/shop/pasta-making-cooking-techniques-class-derry-july-2025/?fbclid=IwQ0xDSwLhWZhleHRuA2FlbQIxMAABHm_5wmWQ5oSJRnAAUSqqGMIk8QSTxYMXF7k72nfeykwrocYfjR0HZfvZ-AcX_aem_fgPhiZUgKUt3RXN9PSUQzw
+https://www.facebook.com/share/v/1DA2SJcV8L/	added	0124-chicken-and-shrimp-teriyaki-pineapple-bowls-with-p
+https://www.tiktokv.com/share/video/7527860603545718030/	added	0125-upside-down-chocolate-ganache-s-mores-pie
+https://www.tiktokv.com/share/video/7502822803968658719/	added	0126-griddle-bbq-chicken-and-crispy-potatoes
+https://www.facebook.com/share/p/16ZX9DodQT/	failed	Couldn't download the video: ERROR: [facebook] 2196559377533175: No video found. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-c
+https://www.tiktokv.com/share/video/7529711584537480503/	added	0127-fresh-egg-pasta-dough-from-scratch

@@ -1,0 +1,40 @@
+{
+  "id": "0120-chocolate-dipped-pistachio-stroopwafels",
+  "seq": 120,
+  "title": "Chocolate-Dipped Pistachio Stroopwafels",
+  "description": "Warm, gooey caramel stroopwafels half-dipped in silky melted chocolate and showered with crunchy chopped pistachios, just like the ones from Amsterdam's stroopwafel shops. It's an easy, indulgent treat that feels like a trip to the Netherlands.",
+  "category": "Desserts",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "5 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "4 large stroopwafels",
+        "~6 oz dark or milk chocolate, chopped",
+        "~1/2 cup shelled pistachios, finely chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the chocolate gently in a heatproof bowl over simmering water or in the microwave in 20-second bursts, stirring until smooth.",
+    "Warm each stroopwafel on a hot griddle or dry skillet over low heat for about 30 seconds per side, until the caramel filling softens.",
+    "Dip half of each warm stroopwafel into the melted chocolate, letting the excess drip off.",
+    "Immediately sprinkle the chocolate-coated half generously with chopped pistachios, pressing lightly so they stick.",
+    "Serve warm, or let the chocolate set on parchment before boxing or storing."
+  ],
+  "tips": [
+    "Warming the stroopwafel first makes the caramel filling soft and gooey, as the Amsterdam shop does.",
+    "Swap the pistachios for other toppings like mini marshmallows, caramel bits, hazelnuts, crushed Oreos, or freeze-dried raspberry or strawberry."
+  ],
+  "creator": "jakimovaite",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7517600048943992066/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7517600048943992066",
+  "submitted_url": "https://www.tiktokv.com/share/video/7517600048943992066/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:19:30+00:00",
+  "cover": "media/0120-chocolate-dipped-pistachio-stroopwafels.jpg",
+  "qr": "media/0120-chocolate-dipped-pistachio-stroopwafels-qr.svg"
+}

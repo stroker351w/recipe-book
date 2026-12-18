@@ -1,0 +1,43 @@
+{
+  "id": "0122-steam-blanched-frozen-broccoli",
+  "seq": 122,
+  "title": "Steam-Blanched Frozen Broccoli",
+  "description": "A simple homestead method for preserving fresh garden broccoli at its peak, so you can enjoy almost-fresh florets all winter long. Steam blanching locks in color, texture and nutrients for months in the freezer.",
+  "category": "Side Dishes",
+  "servings": "Varies",
+  "prep_time": "30 min",
+  "cook_time": "3 min per batch",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~2 lb fresh broccoli heads (full heads with tight buds)",
+        "~2 in water, for steaming"
+      ]
+    }
+  ],
+  "steps": [
+    "Harvest broccoli when the heads are full but the buds are still tight.",
+    "Break or cut the heads into smaller, bite-size florets.",
+    "Bring about 2 inches of water to a boil in a large pot fitted with a steamer insert.",
+    "Add the florets to the steamer basket in a single batch, cover, and steam blanch for 3 minutes.",
+    "Remove the broccoli and cool it quickly, ideally in a bowl of ice water.",
+    "Spread the florets on clean kitchen towels and let them drain and dry well.",
+    "Pack the florets into zip-top freezer bags or vacuum seal bags, removing as much air as possible.",
+    "Label the bags with contents and date, then freeze."
+  ],
+  "tips": [
+    "Blanching inactivates the enzyme lipoxygenase, which causes loss of color, texture and nutrients; blanched broccoli keeps 6-12 months in the freezer.",
+    "If you plan to use it within 3 months, you can skip blanching—just label unblanched bags so you eat those first.",
+    "A simple collapsible steamer insert in a regular pot works fine; no fancy steamer needed."
+  ],
+  "creator": "thehomesteadingrd",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7525490641409723703/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7525490641409723703",
+  "submitted_url": "https://www.tiktokv.com/share/video/7525490641409723703/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:20:10+00:00",
+  "cover": "media/0122-steam-blanched-frozen-broccoli.jpg",
+  "qr": "media/0122-steam-blanched-frozen-broccoli-qr.svg"
+}
