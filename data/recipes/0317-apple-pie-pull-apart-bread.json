@@ -1,0 +1,90 @@
+{
+  "id": "0317-apple-pie-pull-apart-bread",
+  "seq": 317,
+  "title": "Apple Pie Pull-Apart Bread",
+  "description": "A soft, buttery yeasted loaf layered with warmly spiced apple pie filling and finished with a sweet vanilla glaze. It's the coziest fall bake to pull apart and share.",
+  "category": "Breads & Baking",
+  "servings": "8",
+  "prep_time": "45 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Dough",
+      "items": [
+        "3 cups all-purpose flour (360 g)",
+        "5 tbsp unsalted butter, melted (70 g)",
+        "3 tbsp granulated sugar (38 g)",
+        "2 1/4 tsp active dry yeast (7 g)",
+        "1 tsp salt",
+        "1 large egg",
+        "3/4 cup warm milk (180 g)",
+        "1 tsp vanilla bean paste",
+        "1/2 tsp ground cinnamon",
+        "1/4 tsp ground nutmeg"
+      ]
+    },
+    {
+      "section": "Apple Pie Filling",
+      "items": [
+        "2 1/2 cups diced apples (about 300 g)",
+        "1/2 cup brown sugar (100 g)",
+        "3 tbsp unsalted butter (42 g)",
+        "1 tsp lemon juice",
+        "2 1/2 tsp cornstarch (8 g)",
+        "2 tsp water (10 g)"
+      ]
+    },
+    {
+      "section": "Spice Mix",
+      "items": [
+        "4 tbsp ground cinnamon (32 g)",
+        "2 tsp ground nutmeg",
+        "1 tsp ground allspice",
+        "1 tsp ground cardamom, optional",
+        "1/2 tsp ground ginger"
+      ]
+    },
+    {
+      "section": "Icing",
+      "items": [
+        "1 tbsp butter, melted",
+        "1 cup powdered sugar (120 g)",
+        "~1-2 tbsp heavy whipping cream, as needed",
+        "1/2 tsp vanilla bean paste"
+      ]
+    }
+  ],
+  "steps": [
+    "Combine the spice mix ingredients in a small bowl.",
+    "Add the diced apples, brown sugar, butter, lemon juice and the spice mix to a saucepan over medium heat.",
+    "Cook 5-7 minutes, stirring occasionally, until the apples soften and release their juices.",
+    "Stir the cornstarch into the water to make a slurry, then pour it into the apples while stirring.",
+    "Cook 1-2 minutes more until thickened, then remove from heat and cool completely.",
+    "In a large bowl, whisk the warm milk, sugar and yeast; let sit 5-10 minutes until foamy.",
+    "Add the melted butter, egg and vanilla bean paste and mix until combined.",
+    "Gradually add the flour, cinnamon, nutmeg and salt, mixing until a dough forms.",
+    "Knead on a lightly floured surface 5-7 minutes until smooth and elastic.",
+    "Place in a lightly greased bowl, cover and let rise in a warm spot about 1 hour, until doubled.",
+    "Roll the dough into a large rectangle and spread the cooled apple filling evenly over it.",
+    "Cut the dough into strips or squares and stack the pieces on top of one another.",
+    "Stand the stacks upright in a greased or parchment-lined loaf pan, cover and let rise 30-45 minutes.",
+    "Preheat the oven to 350°F.",
+    "Bake 30-35 minutes until golden brown and cooked through; let cool slightly.",
+    "Whisk the melted butter, powdered sugar and vanilla, adding cream a little at a time until drizzly.",
+    "Drizzle the icing over the warm loaf and serve."
+  ],
+  "tips": [
+    "Let the apple filling cool completely before spreading so it doesn't melt the dough.",
+    "The spice mix makes more than you need; store extra in a jar for other fall baking.",
+    "Lining the loaf pan with parchment makes it easy to lift the bread out."
+  ],
+  "creator": "cheff.omi",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7672807403422878990/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7672807403422878990",
+  "submitted_url": "https://www.tiktokv.com/share/video/7672807403422878990/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:50:43+00:00",
+  "cover": "media/0317-apple-pie-pull-apart-bread.jpg",
+  "qr": "media/0317-apple-pie-pull-apart-bread-qr.svg"
+}

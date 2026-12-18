@@ -489,3 +489,15 @@ https://www.facebook.com/share/r/1C6pFZw5A3/	added	0306-lemon-herb-chicken-caesa
 https://www.instagram.com/reel/Dcbw89Kh0qg/	added	0307-cinnamon-roll-apple-dip
 https://www.instagram.com/reel/Dcg0KdsplMX/	added	0308-jack-o-lantern-taco-stuffed-peppers
 https://www.instagram.com/reel/DcjuhdMR3Oj/	added	0309-lemon-pepper-chicken-alfredo
+https://www.facebook.com/share/r/1RJyVpbvdp/	added	0310-crispy-chicken-caesar-garlic-knot-sandwiches
+https://www.facebook.com/share/r/19QNU6Ro3w/	failed	Couldn't download the video: ERROR: Unsupported URL: https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D1020117994123765%26id%3D100081543975083%26rdid%3DqkKSF3pGfz4bW1PR%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fr%252F19QNU6Ro3w%252F
+https://www.facebook.com/share/r/1Ej3Scoj2n/	added	0311-creamy-tuscan-chicken-pasta
+https://www.instagram.com/reel/Dct0lIPyvQJ/	added	0312-crispy-chipotle-beef-tacos-with-chipotle-lime-crem
+https://www.tiktokv.com/share/video/7679964472852663565/	added	0313-one-pan-french-onion-mac-and-cheese
+https://www.tiktokv.com/share/video/7673909530643811615/	added	0314-caramel-apple-cheesecake-bars
+https://www.tiktokv.com/share/video/7667299466403417357/	added	0315-salted-caramel-apple-crumble-buns
+https://www.facebook.com/share/r/1DCgoZUJJX/	added	0316-creamy-chipotle-chicken-fettuccine
+https://www.tiktokv.com/share/video/7680965107169381663/	failed	Command '['ffmpeg', '-y', '-loglevel', 'error', '-ss', '140.10', '-i', '/home/runner/work/recipe-book/recipe-book/.work/https-tiktokv-com-share-video-7680965107/video.mp4', '-frames:v', '1', '-vf', 'scale=768:-2', '-q:v', '4', '/home/runner/work/recipe-book/recipe-book/.work/https-tiktokv-com-share-
+https://www.tiktokv.com/share/video/7662781077299154207/	failed	Command '['ffmpeg', '-y', '-loglevel', 'error', '-ss', '176.67', '-i', '/home/runner/work/recipe-book/recipe-book/.work/https-tiktokv-com-share-video-7662781077/video.mp4', '-frames:v', '1', '-vf', 'scale=768:-2', '-q:v', '4', '/home/runner/work/recipe-book/recipe-book/.work/https-tiktokv-com-share-
+https://www.tiktokv.com/share/video/7672807403422878990/	added	0317-apple-pie-pull-apart-bread
+https://www.tiktokv.com/share/video/7679106044861123854/	added	0318-crispy-corn-and-cheese-taco-shells-with-ham-and-cr

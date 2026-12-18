@@ -1,0 +1,81 @@
+{
+  "id": "0314-caramel-apple-cheesecake-bars",
+  "seq": 314,
+  "title": "Caramel Apple Cheesecake Bars",
+  "description": "A buttery brown sugar crust layered with creamy cheesecake, cinnamon-spiced apples and a crisp crumble, finished with a generous drizzle of caramel. These cozy bars are a perfect fall treat for sharing.",
+  "category": "Desserts",
+  "servings": "16",
+  "prep_time": "30 min",
+  "cook_time": "1 hr",
+  "ingredients": [
+    {
+      "section": "Crust & Crumble",
+      "items": [
+        "2 cups all-purpose flour, spooned and leveled",
+        "1/2 cup brown sugar, packed",
+        "1/4 cup granulated sugar",
+        "1/2 tsp ground cinnamon",
+        "1/4 tsp salt",
+        "1/4 tsp baking powder",
+        "10 tbsp unsalted butter, melted and slightly cooled",
+        "1 egg yolk"
+      ]
+    },
+    {
+      "section": "Spiced Apples",
+      "items": [
+        "2 cups diced apples (~2 apples)",
+        "2 tbsp brown sugar",
+        "1/2 tsp ground cinnamon",
+        "1/4 tsp ground nutmeg"
+      ]
+    },
+    {
+      "section": "Cheesecake Filling",
+      "items": [
+        "16 oz cream cheese, softened",
+        "1/2 cup granulated sugar",
+        "1/4 cup sour cream, room temperature",
+        "1 tsp vanilla extract",
+        "1 large egg, room temperature"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~1/3 cup caramel sauce, for drizzling"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line an 8x8-inch pan with parchment paper.",
+    "Whisk the flour, brown sugar, granulated sugar, cinnamon, salt and baking powder in a bowl.",
+    "Whisk the melted butter and egg yolk together, add to the dry ingredients, and toss with a fork until crumbly.",
+    "Press about half of the crumble mixture firmly into the prepared pan.",
+    "Bake the crust for 10-12 minutes until just set and lightly golden, then let it cool.",
+    "Toss the diced apples with brown sugar, cinnamon and nutmeg and set aside.",
+    "Beat the cream cheese and sugar until smooth.",
+    "Mix in the sour cream and vanilla.",
+    "Add the egg and mix on low speed or by hand until just combined.",
+    "Spread the filling evenly over the cooled crust.",
+    "Spoon the spiced apples over the filling.",
+    "Sprinkle the remaining crumble evenly over the top.",
+    "Reduce the oven to 325°F and bake for 35-45 minutes, until the center is slightly jiggly but not liquidy.",
+    "Cool at room temperature for at least 30 minutes, then chill for at least 3 hours.",
+    "Lift out of the pan, drizzle with caramel sauce, and cut into bars."
+  ],
+  "tips": [
+    "Spoon and level or weigh the flour (250g) rather than packing it, so the crumble stays tender.",
+    "The cheesecake is done when the center is slightly jiggly but not liquidy.",
+    "Mix the filling gently once the egg is added to avoid incorporating too much air and cracking."
+  ],
+  "creator": "audreybakes",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7673909530643811615/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7673909530643811615",
+  "submitted_url": "https://www.tiktokv.com/share/video/7673909530643811615/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:48:41+00:00",
+  "cover": "media/0314-caramel-apple-cheesecake-bars.jpg",
+  "qr": "media/0314-caramel-apple-cheesecake-bars-qr.svg"
+}

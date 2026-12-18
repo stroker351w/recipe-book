@@ -1,0 +1,89 @@
+{
+  "id": "0310-crispy-chicken-caesar-garlic-knot-sandwiches",
+  "seq": 310,
+  "title": "Crispy Chicken Caesar Garlic Knot Sandwiches",
+  "description": "Golden, Parmesan-crusted chicken cutlets layered with creamy Caesar-dressed romaine inside buttery, garlicky knot rolls. A hearty, crowd-pleasing sandwich that tastes like your favorite salad and chicken cutlet in one bite.",
+  "category": "Chicken & Poultry",
+  "servings": "6",
+  "prep_time": "50 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1.5 lb boneless skinless chicken breast, sliced thinly",
+        "1 tbsp olive oil",
+        "2 tsp garlic powder",
+        "~1 tsp onion powder",
+        "2 tsp dried oregano",
+        "1 tsp paprika",
+        "1/2 tsp MSG (optional)",
+        "Salt and pepper to taste"
+      ]
+    },
+    {
+      "section": "Breading",
+      "items": [
+        "1 cup all-purpose flour",
+        "3 eggs, beaten",
+        "1 1/2 cups panko bread crumbs",
+        "1/3 cup Parmesan cheese, shredded",
+        "~2 tbsp fresh parsley, chopped",
+        "Salt and pepper to taste",
+        "~1 1/2 cups neutral oil, for frying"
+      ]
+    },
+    {
+      "section": "Caesar Dressing and Salad",
+      "items": [
+        "1 cup mayonnaise",
+        "Juice of 1/2 lemon",
+        "1/2 cup Parmesan cheese, shredded",
+        "2 tbsp olive oil",
+        "1 tbsp Worcestershire sauce",
+        "1 tbsp Dijon mustard",
+        "1/2 tbsp garlic paste",
+        "1 tsp black pepper",
+        "1 tsp anchovy paste",
+        "3 cups romaine lettuce, chopped",
+        "Salt to taste"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "~6 garlic knot rolls, split",
+        "~1/4 cup Parmesan cheese, shredded, for topping",
+        "~1 tbsp fresh parsley, chopped, for topping"
+      ]
+    }
+  ],
+  "steps": [
+    "In a bowl, combine the sliced chicken with olive oil, garlic powder, onion powder, oregano, paprika, MSG if using, salt and pepper.",
+    "Cover and marinate in the fridge for at least 30 minutes, or up to overnight.",
+    "Set up 3 shallow dishes: flour in one, beaten eggs seasoned with salt and pepper in another, and panko mixed with Parmesan and parsley in the third.",
+    "Dredge each chicken piece in flour, then egg, then the panko-Parmesan mix, pressing to coat well.",
+    "Heat oil in a skillet to 350°F.",
+    "Fry the cutlets 3 to 4 minutes per side until golden and crispy.",
+    "Drain on a wire rack or paper towels.",
+    "In a large bowl, whisk together mayonnaise, Worcestershire, Dijon, lemon juice, anchovy paste, garlic paste, olive oil, Parmesan, black pepper and salt until smooth.",
+    "Set aside a few spoonfuls of dressing, then add the chopped romaine and toss until evenly coated.",
+    "Spread the reserved Caesar dressing on both cut sides of each garlic knot roll.",
+    "Layer the Caesar salad on the bottom roll and top with a crispy cutlet.",
+    "Sprinkle with extra Parmesan and parsley, add the top of the roll and serve hot."
+  ],
+  "tips": [
+    "Marinate the chicken overnight for the best flavor.",
+    "Homemade garlic knot rolls baked in ring molds and brushed with egg wash give the domed shape shown; store-bought rolls work too.",
+    "MSG is optional but adds extra savory depth to the chicken."
+  ],
+  "creator": "The Sapor",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2086115045286821&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1RJyVpbvdp",
+  "submitted_url": "https://www.facebook.com/share/r/1RJyVpbvdp/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:46:57+00:00",
+  "cover": "media/0310-crispy-chicken-caesar-garlic-knot-sandwiches.jpg",
+  "qr": "media/0310-crispy-chicken-caesar-garlic-knot-sandwiches-qr.svg"
+}
