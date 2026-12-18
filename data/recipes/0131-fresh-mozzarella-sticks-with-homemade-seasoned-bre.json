@@ -1,0 +1,78 @@
+{
+  "id": "0131-fresh-mozzarella-sticks-with-homemade-seasoned-bre",
+  "seq": 131,
+  "title": "Fresh Mozzarella Sticks with Homemade Seasoned Breadcrumbs",
+  "description": "Mozzarella sticks made from scratch with freshly stretched mozzarella, coated in garlicky, pecorino-seasoned breadcrumbs and fried in extra virgin olive oil until golden. Served with slow-simmered marinara, a snowfall of Parmigiano-Reggiano and crispy fried basil.",
+  "category": "Appetizers & Snacks",
+  "servings": "4",
+  "prep_time": "1 hr",
+  "cook_time": "15 min",
+  "ingredients": [
+    {
+      "section": "Fresh Mozzarella",
+      "items": [
+        "~1 lb mozzarella curd, at room temperature",
+        "~2 qt hot water (~180°F)",
+        "~1 tbsp kosher salt"
+      ]
+    },
+    {
+      "section": "Seasoned Breadcrumbs",
+      "items": [
+        "~4 cups day-old Italian bread, torn into chunks",
+        "~1 tsp granulated garlic",
+        "~1/2 cup grated pecorino Romano",
+        "~1 tsp dried oregano",
+        "~1/2 tsp crushed red chili flakes",
+        "~1/2 tsp kosher salt"
+      ]
+    },
+    {
+      "section": "Breading and Frying",
+      "items": [
+        "~1 cup all-purpose flour",
+        "4 large eggs",
+        "~1/4 cup milk",
+        "~1/2 tsp kosher salt",
+        "~1/4 tsp black pepper",
+        "~3 cups extra virgin olive oil, for frying"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~1 cup marinara sauce, warmed",
+        "~1/2 cup finely grated Parmigiano-Reggiano",
+        "~1 handful fresh basil leaves"
+      ]
+    }
+  ],
+  "steps": [
+    "Let the mozzarella curd sit out overnight so it comes up to room temperature.",
+    "Break the curd into the smallest pieces possible in a large heatproof bowl.",
+    "Pour the hot salted water over the curd and stir and fold until it melts into a smooth, stretchy mass.",
+    "Press the stretched mozzarella into an even layer in a small sheet pan and refrigerate until firm, about 1 hour.",
+    "Pulse the day-old bread in a food processor with the granulated garlic, pecorino, oregano, chili flakes and salt until fine crumbs form.",
+    "Whisk the eggs, milk, salt and pepper together in a shallow dish.",
+    "Cut the chilled mozzarella into sticks about 3/4 inch thick.",
+    "Dredge each stick in flour, dip in the egg wash, then press firmly into the seasoned breadcrumbs to coat.",
+    "Heat the olive oil in a heavy pan over medium-high heat to about 350°F.",
+    "Fry the sticks in batches until deep golden and crispy, about 1 to 2 minutes per side, then drain on paper.",
+    "Briefly fry the basil leaves in the hot oil until crisp, a few seconds, and drain.",
+    "Serve the mozzarella sticks with warm marinara, grated Parmigiano-Reggiano and the fried basil."
+  ],
+  "tips": [
+    "Letting the curd come to room temperature means the hot water won't shock it, giving a smoother stretch.",
+    "Use day-old bread for the crumbs; it grinds finer and toasts more evenly.",
+    "Make sure the mozzarella is well chilled before breading so the sticks hold their shape in the hot oil."
+  ],
+  "creator": "christian petroni",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DGTbqsTO7GC/",
+  "source_url_normalized": "https://instagram.com/reel/DGTbqsTO7GC",
+  "submitted_url": "https://www.instagram.com/reel/DGTbqsTO7GC/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:25:10+00:00",
+  "cover": "media/0131-fresh-mozzarella-sticks-with-homemade-seasoned-bre.jpg",
+  "qr": "media/0131-fresh-mozzarella-sticks-with-homemade-seasoned-bre-qr.svg"
+}
