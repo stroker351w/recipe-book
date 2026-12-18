@@ -1,0 +1,66 @@
+{
+  "id": "0236-air-fryer-char-siu-pork-chinese-bbq-pork",
+  "seq": 236,
+  "title": "Air Fryer Char Siu Pork (Chinese BBQ Pork)",
+  "description": "Tender, juicy pork shoulder in a sticky-sweet, lightly charred glaze, made easily at home in the air fryer. Serve it over rice with crisp cucumbers for a takeout-style favorite.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Marinade",
+      "items": [
+        "~3 tbsp soy sauce",
+        "~3 tbsp hoisin sauce",
+        "~3 tbsp honey",
+        "~2 tbsp sugar",
+        "~1 tbsp Shaoxing wine",
+        "~1 tsp five-spice powder",
+        "~2 cloves garlic, minced",
+        "~1 tsp red food coloring (optional)"
+      ]
+    },
+    {
+      "section": "Pork",
+      "items": [
+        "~2 lb boneless pork shoulder, cut into long strips about 2 inches thick"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "~4 cups cooked white rice",
+        "~1 cucumber, sliced",
+        "~2 tbsp chopped cilantro or green onion"
+      ]
+    }
+  ],
+  "steps": [
+    "Whisk the soy sauce, hoisin sauce, honey, sugar, Shaoxing wine, five-spice powder, garlic and food coloring (if using) in a bowl.",
+    "Set aside a few tablespoons of the marinade for basting.",
+    "Cut the pork shoulder into long, thick strips.",
+    "Add the pork to the remaining marinade and massage to coat well.",
+    "Cover and refrigerate for at least a few hours, or overnight for best results.",
+    "Preheat the air fryer to 380°F.",
+    "Place the pork strips in the basket in a single layer.",
+    "Air fry for about 25–30 minutes, flipping and basting with the reserved marinade twice.",
+    "Cook until the pork reaches 145°F or higher inside and has a slight char on the edges.",
+    "Rest the pork for 5 minutes, then slice.",
+    "Serve over rice with sliced cucumber and herbs."
+  ],
+  "tips": [
+    "Marinate overnight for the deepest flavor.",
+    "Pork shoulder keeps the meat juicy thanks to its marbling.",
+    "Basting twice during cooking builds the sticky glaze and caramelized char."
+  ],
+  "creator": "Herman at Home",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DWCV4XND5ej/",
+  "source_url_normalized": "https://instagram.com/reel/DWCV4XND5ej",
+  "submitted_url": "https://www.instagram.com/reel/DWCV4XND5ej/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:17:33+00:00",
+  "cover": "media/0236-air-fryer-char-siu-pork-chinese-bbq-pork.jpg",
+  "qr": "media/0236-air-fryer-char-siu-pork-chinese-bbq-pork-qr.svg"
+}

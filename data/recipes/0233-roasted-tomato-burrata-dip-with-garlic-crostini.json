@@ -1,0 +1,65 @@
+{
+  "id": "0233-roasted-tomato-burrata-dip-with-garlic-crostini",
+  "seq": 233,
+  "title": "Roasted Tomato Burrata Dip with Garlic Crostini",
+  "description": "Sweet cherry tomatoes roast until they burst into a garlicky, herby pool, then get topped with creamy burrata, parmesan and fresh basil. Scoop it all up with crispy garlic-butter crostini for a crowd-pleasing party appetizer.",
+  "category": "Appetizers & Snacks",
+  "servings": "6",
+  "prep_time": "15 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Tomato Dip",
+      "items": [
+        "2 pints grape or cherry tomatoes",
+        "1/2 tbsp olive oil",
+        "4 cloves garlic, minced or smashed",
+        "1 tsp dried oregano",
+        "1 tsp fresh parsley, chopped",
+        "1/2 tsp red pepper flakes",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "2 oz burrata (balls or stracciatella)",
+        "1/4 cup shredded parmesan",
+        "1 handful fresh basil, torn or sliced"
+      ]
+    },
+    {
+      "section": "Garlic Bread Crostini",
+      "items": [
+        "1 French baguette, sliced",
+        "4 tbsp unsalted butter, melted",
+        "2 cloves garlic, minced",
+        "1/4 tsp salt",
+        "1 tbsp fresh parsley and basil, chopped",
+        "2 tbsp grated parmesan"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F.",
+    "Spread the tomatoes in a single layer in a large baking dish and drizzle with olive oil.",
+    "Season with salt, pepper, red pepper flakes, garlic, parsley and oregano, and toss to coat.",
+    "Bake for 16–20 minutes, until the tomatoes burst, gently smashing them halfway through if needed.",
+    "Meanwhile, mix the melted butter, garlic, salt, herbs and parmesan in a small bowl.",
+    "Brush the garlic butter onto the baguette slices and arrange on a baking sheet.",
+    "Toast the crostini in the oven for 5–7 minutes, until golden.",
+    "Lightly mash the roasted tomatoes and drain off some of the liquid.",
+    "Top the hot tomatoes with parmesan, fresh basil and burrata.",
+    "Stir gently to swirl the burrata through and serve hot with the crostini for scooping."
+  ],
+  "tips": [
+    "Burrata balls or stracciatella (burrata filling) both work.",
+    "Gently smash the tomatoes halfway through baking if they haven't started to burst.",
+    "Drain some of the tomato liquid before adding the cheese so the dip stays scoopable."
+  ],
+  "creator": "Carly Roegner (@carlys_cookbook)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DTQLc0pEYNp/",
+  "source_url_normalized": "https://instagram.com/reel/DTQLc0pEYNp",
+  "submitted_url": "https://www.instagram.com/reel/DTQLc0pEYNp/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:16:36+00:00",
+  "cover": "media/0233-roasted-tomato-burrata-dip-with-garlic-crostini.jpg",
+  "qr": "media/0233-roasted-tomato-burrata-dip-with-garlic-crostini-qr.svg"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "0238-baked-ricotta-meatballs-in-tomato-sauce",
+  "seq": 238,
+  "title": "Baked Ricotta Meatballs in Tomato Sauce",
+  "description": "Big, tender meatballs made juicy with creamy ricotta, baked instead of fried, then simmered in a smooth tomato sauce and finished with Parmesan and fresh basil. A comforting Italian classic that's easy enough for a weeknight.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "45 min",
+  "ingredients": [
+    {
+      "section": "Meatballs",
+      "items": [
+        "~2 lb ground beef",
+        "~1 cup whole-milk ricotta",
+        "~3/4 cup plain breadcrumbs",
+        "~1/2 cup grated Parmesan cheese",
+        "2 large eggs, beaten",
+        "~2 cloves garlic, minced",
+        "~1/4 cup fresh parsley, finely chopped",
+        "~1 1/2 tsp salt",
+        "~1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Sauce and Serving",
+      "items": [
+        "~1 jar (24 oz) tomato sauce or passata",
+        "~1/2 cup ricotta or whole-milk yogurt, for the plate (optional)",
+        "~1/4 cup grated Parmesan cheese, for topping",
+        "~6 fresh basil leaves, thinly sliced"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F and line a baking sheet with parchment paper.",
+    "Place the ground beef in a large bowl and add the ricotta, breadcrumbs, Parmesan, eggs, garlic, parsley, salt and pepper.",
+    "Mix gently with your hands until just combined; do not overwork the meat.",
+    "Shape the mixture into 8 large meatballs and arrange them on the baking sheet.",
+    "Bake for about 25 minutes, until browned on the outside.",
+    "Warm the tomato sauce in a large skillet over medium heat.",
+    "Add the baked meatballs to the sauce, spoon sauce over the tops, and simmer on low for about 15 to 20 minutes until cooked through (160°F inside).",
+    "Sprinkle with grated Parmesan.",
+    "To serve, spread a little ricotta in a shallow bowl, ladle sauce around it, set a meatball in the center and garnish with basil."
+  ],
+  "tips": [
+    "Ricotta is the secret to extra-juicy, tender meatballs.",
+    "Baking instead of frying keeps it easier and less messy while still browning the meatballs.",
+    "Mix the meat only until combined to keep the meatballs soft."
+  ],
+  "creator": "Italy in Your Kitchen",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=2249711802467103&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1FcSiP52zR",
+  "submitted_url": "https://www.facebook.com/share/r/1FcSiP52zR/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:18:21+00:00",
+  "cover": "media/0238-baked-ricotta-meatballs-in-tomato-sauce.jpg",
+  "qr": "media/0238-baked-ricotta-meatballs-in-tomato-sauce-qr.svg"
+}

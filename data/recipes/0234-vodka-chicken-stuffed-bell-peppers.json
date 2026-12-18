@@ -1,0 +1,61 @@
+{
+  "id": "0234-vodka-chicken-stuffed-bell-peppers",
+  "seq": 234,
+  "title": "Vodka Chicken Stuffed Bell Peppers",
+  "description": "Roasted bell pepper halves filled with shredded chicken tossed in creamy vodka sauce and mozzarella, then baked under a crisp Parmesan breadcrumb topping. An easy, cozy weeknight dinner that pairs beautifully with a Caesar salad.",
+  "category": "Chicken & Poultry",
+  "servings": "1",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Filling",
+      "items": [
+        "1 bell pepper, halved and seeded",
+        "3/4 cup cooked chicken, chopped or shredded",
+        "1/2 cup shredded mozzarella",
+        "1 tsp grated Parmesan",
+        "1 heavy pinch garlic powder",
+        "1 heavy pinch paprika",
+        "1 heavy pinch dried oregano",
+        "Salt and black pepper, to taste",
+        "2-3 tbsp vodka sauce"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~2 tbsp shredded mozzarella",
+        "1 1/2 tbsp breadcrumbs",
+        "1 1/2 tbsp grated Parmesan",
+        "~1/4 tsp Italian seasoning",
+        "Fresh basil or parsley, for garnish (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 425°F and line a baking sheet with parchment paper.",
+    "Cut the bell pepper in half and remove the seeds and stem.",
+    "Place the pepper halves cut-side down on the lined pan and bake for 10 minutes.",
+    "In a bowl, mix the chicken, mozzarella, Parmesan, garlic powder, paprika, oregano, salt, pepper, and vodka sauce.",
+    "In a small bowl, mix the breadcrumbs, Parmesan, and Italian seasoning.",
+    "Turn the peppers cut-side up and fill them with the chicken mixture.",
+    "Top with extra mozzarella and sprinkle with the breadcrumb mixture.",
+    "Bake for 15-20 minutes, until the cheese is melted and the topping is golden.",
+    "Garnish with fresh basil or parsley and serve."
+  ],
+  "tips": [
+    "This makes 2 pepper halves; double or triple as needed.",
+    "Filling amounts may vary with the size of your peppers, so adjust as needed.",
+    "Serve with a Caesar salad on the side for a complete dinner."
+  ],
+  "creator": "The Daily Kale",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=791802963978865&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1GhTCaytsQ",
+  "submitted_url": "https://www.facebook.com/share/r/1GhTCaytsQ/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:16:54+00:00",
+  "cover": "media/0234-vodka-chicken-stuffed-bell-peppers.jpg",
+  "qr": "media/0234-vodka-chicken-stuffed-bell-peppers-qr.svg"
+}

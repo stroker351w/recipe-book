@@ -1,0 +1,77 @@
+{
+  "id": "0231-cheddar-broccoli-soup-twice-baked-potatoes",
+  "seq": 231,
+  "title": "Cheddar Broccoli Soup Twice-Baked Potatoes",
+  "description": "Crispy baked russet shells filled with creamy cheddar broccoli soup and crowned with piped bacon-chive mashed potatoes, then baked until golden. It's soup and a loaded potato in one, with no bowl to wash.",
+  "category": "Side Dishes",
+  "servings": "4",
+  "prep_time": "25 min",
+  "cook_time": "1 hr 35 min",
+  "ingredients": [
+    {
+      "section": "Potatoes",
+      "items": [
+        "4 large russet potatoes",
+        "~1 tbsp olive oil",
+        "~1 tsp kosher salt, for the skins",
+        "1 cup cooked bacon bits",
+        "1/2 cup chives, chopped",
+        "1/2 cup sour cream",
+        "2 tbsp garlic powder",
+        "2 tbsp onion powder",
+        "1/4 cup butter, softened",
+        "Salt and pepper to taste"
+      ]
+    },
+    {
+      "section": "Cheddar Broccoli Soup",
+      "items": [
+        "2 tbsp butter",
+        "1 cup onion, diced",
+        "3 cloves garlic, minced",
+        "1/4 cup all-purpose flour",
+        "2 cups evaporated milk",
+        "2 cups chicken stock",
+        "3 cups broccoli, chopped",
+        "2 cups sharp cheddar cheese, grated",
+        "1/4 cup hot sauce",
+        "Salt and pepper to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 425°F.",
+    "Poke a few holes in the potatoes, then rub them with olive oil and salt.",
+    "Bake the potatoes for 1 hour, until tender.",
+    "Let the potatoes cool slightly, then slice off the tops.",
+    "Scoop the insides into a bowl, leaving a sturdy shell.",
+    "Mix the scooped potato with the bacon, chives, sour cream, garlic powder, onion powder, softened butter, salt, and pepper.",
+    "Transfer the mashed potato mixture to a piping bag or zip-top bag and set aside.",
+    "Melt 2 tbsp butter in a medium soup pot over medium heat.",
+    "Add the onion and cook for about 5 minutes.",
+    "Add the garlic, salt, and pepper and cook for about 3 minutes more, until fragrant.",
+    "Stir in the flour and cook until it turns golden.",
+    "Slowly whisk in the evaporated milk and chicken stock.",
+    "Add the broccoli and simmer for 10 minutes.",
+    "Stir in the cheddar a handful at a time, adding more once each handful melts.",
+    "Stir in the hot sauce and season to taste with salt and pepper.",
+    "Increase the oven to 450°F.",
+    "Ladle the soup into the hollowed potatoes, filling them almost to the top.",
+    "Pipe the mashed potato mixture over the soup to cover.",
+    "Bake for about 10 minutes, until the tops are golden brown."
+  ],
+  "tips": [
+    "No piping bag? A zip-top bag with the corner snipped off works just as well.",
+    "The cheddar broccoli soup is great on its own if you want to skip the potato part.",
+    "Add the cheese gradually so it melts smoothly instead of clumping."
+  ],
+  "creator": "thejoshelkin",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7610844483910962439/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7610844483910962439",
+  "submitted_url": "https://www.tiktokv.com/share/video/7610844483910962439/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:16:02+00:00",
+  "cover": "media/0231-cheddar-broccoli-soup-twice-baked-potatoes.jpg",
+  "qr": "media/0231-cheddar-broccoli-soup-twice-baked-potatoes-qr.svg"
+}
