@@ -1,0 +1,75 @@
+{
+  "id": "0382-spicy-chicken-fusilli-with-calabrian-chili-cream-s",
+  "seq": 382,
+  "title": "Spicy Chicken Fusilli with Calabrian Chili Cream Sauce",
+  "description": "Golden pan-seared chicken breast sliced over fusilli tossed in a creamy, spicy tomato sauce with a kick of Calabrian chili. It's easy enough for a weeknight and special enough for date night.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "1 1/2 lb chicken breast",
+        "1 tbsp olive oil",
+        "1 tsp smoked paprika",
+        "1 tsp garlic powder",
+        "1 tsp Italian seasoning",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Pasta & Spicy Cream Sauce",
+      "items": [
+        "12 oz fusilli pasta",
+        "1 tbsp unsalted butter",
+        "1/2 medium yellow onion, diced",
+        "4 cloves garlic, minced",
+        "2 tbsp tomato paste",
+        "1-2 tbsp Calabrian chili paste",
+        "1 (15 oz) can crushed tomatoes",
+        "1/2 cup heavy whipping cream",
+        "1/2 cup freshly grated Parmesan",
+        "1/2 cup reserved pasta water",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "Fresh basil leaves",
+        "Freshly grated Parmesan, to taste",
+        "~1 tsp crushed red pepper flakes"
+      ]
+    }
+  ],
+  "steps": [
+    "Pat the chicken dry and season all over with smoked paprika, garlic powder, Italian seasoning, salt and pepper.",
+    "Heat the olive oil in a large skillet over medium-high heat.",
+    "Sear the chicken 5-7 minutes per side until well browned and cooked through to 165°F, then rest it on a cutting board.",
+    "Cook the fusilli in salted boiling water until al dente, reserving 1/2 cup pasta water before draining.",
+    "In the same skillet, melt the butter over medium heat and sauté the onion 4-5 minutes until soft and lightly golden.",
+    "Add the garlic and cook 30 seconds until fragrant.",
+    "Stir in the tomato paste and Calabrian chili paste and cook 1-2 minutes.",
+    "Add the crushed tomatoes, salt and pepper and simmer 5 minutes.",
+    "Stir in the heavy cream and Parmesan until smooth and creamy.",
+    "Add the drained pasta and splash in reserved pasta water as needed, tossing until the sauce coats the pasta.",
+    "Slice the chicken and serve over the pasta, topped with grated Parmesan, red pepper flakes and fresh basil."
+  ],
+  "tips": [
+    "For a smoother, restaurant-style sauce, blend the crushed tomatoes before adding the heavy cream.",
+    "Adjust the heat with 1 to 2 tbsp Calabrian chili paste depending on how spicy you like it."
+  ],
+  "creator": "joebaena",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktok.com/@joebaena/video/7719196804163570957?_r=1&_t=ZT-9CLFDLLA77V",
+  "source_url_normalized": "https://tiktok.com/t/ZT5bW5UfF",
+  "submitted_url": "https://www.tiktok.com/t/ZT5bW5UfF/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T22:46:30+00:00",
+  "cover": "media/0382-spicy-chicken-fusilli-with-calabrian-chili-cream-s.jpg",
+  "qr": "media/0382-spicy-chicken-fusilli-with-calabrian-chili-cream-s-qr.svg"
+}
