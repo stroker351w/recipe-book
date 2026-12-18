@@ -1,0 +1,64 @@
+{
+  "id": "0146-roasted-tomato-garlic-bread-with-burrata",
+  "seq": 146,
+  "title": "Roasted Tomato Garlic Bread with Burrata",
+  "description": "Crispy herbed garlic bread topped with creamy torn burrata and jammy, blistered roasted cherry tomatoes. A simple, stunning appetizer that tastes like summer.",
+  "category": "Appetizers & Snacks",
+  "servings": "2",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Roasted Tomatoes",
+      "items": [
+        "~2 cups cherry tomatoes",
+        "~2 tbsp olive oil",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Garlic Butter",
+      "items": [
+        "~4 tbsp unsalted butter, softened",
+        "~3 cloves garlic, minced",
+        "~2 tbsp fresh parsley, finely chopped",
+        "~1/4 tsp red pepper flakes",
+        "~1/4 tsp salt"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "1 large loaf rustic bread, halved lengthwise",
+        "~8 oz burrata",
+        "~6 fresh basil leaves",
+        "~1 tbsp honey or olive oil, for drizzling (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Place the cherry tomatoes in a cast-iron skillet, drizzle with olive oil, and season with salt and pepper.",
+    "Roast for 25 to 30 minutes, until the tomatoes are blistered, wrinkled and jammy.",
+    "Meanwhile, mix the softened butter with garlic, parsley, red pepper flakes and salt.",
+    "Spread the garlic butter generously over the cut sides of the bread.",
+    "Bake or broil the bread for 5 to 8 minutes, until golden and crisp at the edges.",
+    "Tear open the burrata and spread it over the warm garlic bread.",
+    "Spoon the roasted tomatoes and their juices over the burrata.",
+    "Top with fresh basil leaves, drizzle with honey or olive oil if using, slice and serve."
+  ],
+  "tips": [
+    "Roast the tomatoes until they collapse and turn jammy for the deepest, sweetest flavor.",
+    "Spread the burrata while the bread is still warm so it turns soft and creamy."
+  ],
+  "creator": "Lucie | butterhand",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1276357037232805&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1D5aFmnvut",
+  "submitted_url": "https://www.facebook.com/share/r/1D5aFmnvut/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:33:14+00:00",
+  "cover": "media/0146-roasted-tomato-garlic-bread-with-burrata.jpg",
+  "qr": "media/0146-roasted-tomato-garlic-bread-with-burrata-qr.svg"
+}

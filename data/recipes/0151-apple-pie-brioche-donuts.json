@@ -1,0 +1,72 @@
+{
+  "id": "0151-apple-pie-brioche-donuts",
+  "seq": 151,
+  "title": "Apple Pie Brioche Donuts",
+  "description": "Soft, airy brioche donuts rolled in sugar and filled with a tender cinnamon-brown sugar apple filling that tastes just like apple pie. A cozy fall treat that's well worth the effort.",
+  "category": "Desserts",
+  "servings": "12",
+  "prep_time": "45 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Apple Pie Filling",
+      "items": [
+        "~3 medium apples, peeled and finely diced",
+        "~1/3 cup packed brown sugar",
+        "~1 tsp ground cinnamon",
+        "~2 tbsp butter",
+        "~1/4 cup water",
+        "~1 tbsp cornstarch mixed with 2 tbsp water",
+        "~1 tsp lemon juice"
+      ]
+    },
+    {
+      "section": "Brioche Dough",
+      "items": [
+        "~3 1/2 cups bread flour",
+        "~1/4 cup granulated sugar",
+        "~2 1/4 tsp instant yeast",
+        "~1 tsp salt",
+        "~1/2 cup warm milk",
+        "~3 large eggs",
+        "~1/2 cup unsalted butter, softened"
+      ]
+    },
+    {
+      "section": "For Frying and Coating",
+      "items": [
+        "~6 cups neutral oil, for frying",
+        "~1 cup granulated sugar, for coating"
+      ]
+    }
+  ],
+  "steps": [
+    "Combine diced apples, brown sugar, cinnamon, butter, water and lemon juice in a saucepan.",
+    "Cover and cook over medium heat for ~10 minutes until the apples are tender.",
+    "Stir in the cornstarch slurry and simmer 1–2 minutes until thick and glossy, then let cool completely.",
+    "In a stand mixer with the dough hook, mix flour, sugar, yeast, salt, warm milk and eggs until a dough forms.",
+    "Add the softened butter a little at a time and knead ~10–15 minutes until smooth, glossy and elastic.",
+    "Cover and let the dough rise in a warm place ~1–1.5 hours until doubled.",
+    "Divide the dough into ~12 equal pieces and roll each into a smooth, tight ball.",
+    "Place each ball on its own square of parchment paper on a baking sheet.",
+    "Cover and proof ~45 minutes to 1 hour until puffy and the dough springs back slowly when pressed.",
+    "Heat the oil to ~350°F and fry the donuts on their parchment squares, removing the paper once released, ~1–2 minutes per side until deep golden.",
+    "Drain on a wire rack for a minute, then roll the warm donuts in granulated sugar.",
+    "Cut a slit into the side of each donut with a small knife.",
+    "Spoon or pipe the cooled apple pie filling into each donut, mounding some on top, and serve."
+  ],
+  "tips": [
+    "Proofing each dough ball on its own parchment square lets you lower them into the oil without deflating them.",
+    "Toss the donuts in sugar while still warm so it sticks.",
+    "Make sure the apple filling is fully cooled before filling the donuts."
+  ],
+  "creator": "gail ng ✿ baking & desserts",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=675238365621457&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/16JQSCksCB",
+  "submitted_url": "https://www.facebook.com/share/r/16JQSCksCB/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:35:56+00:00",
+  "cover": "media/0151-apple-pie-brioche-donuts.jpg",
+  "qr": "media/0151-apple-pie-brioche-donuts-qr.svg"
+}

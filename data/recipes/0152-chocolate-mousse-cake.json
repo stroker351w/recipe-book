@@ -1,0 +1,64 @@
+{
+  "id": "0152-chocolate-mousse-cake",
+  "seq": 152,
+  "title": "Chocolate Mousse Cake",
+  "description": "A tender, coffee-kissed chocolate sponge topped with a thick layer of silky custard-based chocolate mousse. It is chilled overnight and cut into neat, decadent squares.",
+  "category": "Desserts",
+  "servings": "9",
+  "prep_time": "30 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chocolate Sponge",
+      "items": [
+        "1 cup (125 g) all-purpose flour",
+        "~3 1/2 tbsp (20 g) unsweetened cocoa powder",
+        "1/3 cup (70 g) granulated sugar",
+        "1 tsp baking powder",
+        "1 pinch salt",
+        "1/4 cup (60 ml) neutral oil",
+        "1 large egg",
+        "1/2 cup (120 g) milk",
+        "1/2 cup (120 g) hot brewed coffee"
+      ]
+    },
+    {
+      "section": "Chocolate Mousse",
+      "items": [
+        "1/2 cup + 1 tbsp (130 g) milk",
+        "2 large egg yolks",
+        "5.6 oz (160 g) dark chocolate, chopped or chips",
+        "1 cup + 1 tbsp (250 g) cold heavy cream"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 340°F (170°C) and line an ~8-inch square pan with parchment.",
+    "Whisk together the flour, cocoa powder, sugar, baking powder and salt in a large bowl.",
+    "Add the egg, oil and milk and whisk until combined.",
+    "Whisk in the hot coffee until the batter is smooth and glossy.",
+    "Pour the batter into the pan and bake for about 15 minutes, until a toothpick comes out clean.",
+    "Let the sponge cool completely, leaving it in the pan (or in a cake frame) to hold the mousse.",
+    "For the mousse, whisk the egg yolks with the milk in a saucepan.",
+    "Cook over low heat, stirring constantly, until the custard thickens enough to coat the back of a spoon.",
+    "Strain the hot custard over the dark chocolate and stir until melted and smooth.",
+    "Whip the cold heavy cream to soft peaks.",
+    "Gently fold the whipped cream into the chocolate mixture until evenly combined.",
+    "Pour the mousse over the cooled sponge and smooth the top.",
+    "Refrigerate at least overnight until fully set, then cut into squares with a warm knife."
+  ],
+  "tips": [
+    "Let the sponge cool completely before adding the mousse so the cream doesn't melt.",
+    "Cook the custard gently over low heat and stop as soon as it coats the spoon to avoid scrambling the yolks.",
+    "Run your knife under hot water and wipe it between cuts for clean, sharp slices."
+  ],
+  "creator": "on_est_gourmands",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7551440769798851843/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7551440769798851843",
+  "submitted_url": "https://www.tiktokv.com/share/video/7551440769798851843/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:36:21+00:00",
+  "cover": "media/0152-chocolate-mousse-cake.jpg",
+  "qr": "media/0152-chocolate-mousse-cake-qr.svg"
+}
