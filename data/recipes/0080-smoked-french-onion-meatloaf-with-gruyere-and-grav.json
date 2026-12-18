@@ -1,0 +1,76 @@
+{
+  "id": "0080-smoked-french-onion-meatloaf-with-gruyere-and-grav",
+  "seq": 80,
+  "title": "Smoked French Onion Meatloaf with Gruyère and Gravy",
+  "description": "A big, hearty meatloaf stuffed and topped with Worcestershire-caramelized onions and melty Gruyère, smoked until juicy and finished with a simple beef gravy. It's all the cozy flavor of French onion soup in a comforting family dinner.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "12",
+  "prep_time": "30 min",
+  "cook_time": "2 hr",
+  "ingredients": [
+    {
+      "section": "Caramelized Onions",
+      "items": [
+        "4 yellow onions, sliced",
+        "3 tbsp butter",
+        "3 tbsp Worcestershire sauce",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Meatloaf",
+      "items": [
+        "5 lb ground beef chuck",
+        "2 cups panko bread crumbs",
+        "2 eggs",
+        "3 tbsp Worcestershire sauce",
+        "4 cloves garlic, minced",
+        "2 tbsp Italian seasoning",
+        "2 tbsp smoked paprika",
+        "~2 tbsp salt",
+        "~2 tbsp black pepper",
+        "1 lb Gruyère cheese, shredded",
+        "~2 tbsp fresh parsley, chopped, for garnish"
+      ]
+    },
+    {
+      "section": "Gravy",
+      "items": [
+        "2 tbsp butter",
+        "2 tbsp all-purpose flour",
+        "1 cup beef stock",
+        "salt and pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt 3 tbsp butter in a large pot or pan over medium-high heat.",
+    "Add the sliced onions, 3 tbsp Worcestershire, salt and pepper.",
+    "Cook, stirring often, until deeply caramelized, about 20 minutes, then set aside.",
+    "Preheat the smoker to 350°F.",
+    "In a large bowl, mix the ground beef, panko, eggs, 3 tbsp Worcestershire, garlic, Italian seasoning, smoked paprika, salt and pepper until combined.",
+    "Shape about two-thirds of the meat mixture into a large loaf on a sheet pan and press a deep cavity down the center.",
+    "Fill the cavity with half the caramelized onions and a generous handful of shredded Gruyère.",
+    "Cover the filling with the remaining meat mixture and seal the edges.",
+    "Top the loaf with more Gruyère and the remaining caramelized onions.",
+    "Smoke at 350°F until the internal temperature reaches 160°F, about 1 1/2 hours.",
+    "Meanwhile, melt 2 tbsp butter in the onion pot over medium heat and whisk in the flour; cook 1 to 2 minutes.",
+    "Slowly whisk in the beef stock and simmer until thickened, 3 to 5 minutes; season with salt and pepper.",
+    "Garnish the meatloaf with parsley, pour gravy over the top and slice to serve."
+  ],
+  "tips": [
+    "Cook to an internal temperature of 160°F; a loaf this size took about 1 1/2 hours.",
+    "Make the gravy in the same pot used for the onions to pick up all the caramelized bits.",
+    "No smoker? Bake in a 350°F oven to the same internal temperature."
+  ],
+  "creator": "Michael Duarte (@foodwithbearhands)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHqkZG3xWk2/",
+  "source_url_normalized": "https://instagram.com/reel/DHqkZG3xWk2",
+  "submitted_url": "https://www.instagram.com/reel/DHqkZG3xWk2/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:00:29+00:00",
+  "cover": "media/0080-smoked-french-onion-meatloaf-with-gruyere-and-grav.jpg",
+  "qr": "media/0080-smoked-french-onion-meatloaf-with-gruyere-and-grav-qr.svg"
+}

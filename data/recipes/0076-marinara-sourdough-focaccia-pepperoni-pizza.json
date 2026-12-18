@@ -1,0 +1,58 @@
+{
+  "id": "0076-marinara-sourdough-focaccia-pepperoni-pizza",
+  "seq": 76,
+  "title": "Marinara Sourdough Focaccia Pepperoni Pizza",
+  "description": "A thick, airy sourdough focaccia made with marinara sauce in place of water, then topped with more sauce, melty mozzarella and pepperoni for a deeply flavorful deep-dish style pizza. The tomato-infused crust bakes up golden with crispy, caramelized edges the whole family will fight over.",
+  "category": "Breads & Baking",
+  "servings": "8",
+  "prep_time": "30 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Focaccia Dough",
+      "items": [
+        "~2 cups (about 450 g) marinara sauce, room temperature",
+        "~1/2 cup (100 g) active sourdough starter",
+        "~4 cups (500 g) bread flour",
+        "~2 tsp salt",
+        "~3 tbsp olive oil, divided"
+      ]
+    },
+    {
+      "section": "Toppings",
+      "items": [
+        "~1 cup marinara sauce",
+        "~3 cups shredded mozzarella cheese (about 12 oz)",
+        "~1 package (6 oz) pepperoni slices"
+      ]
+    }
+  ],
+  "steps": [
+    "Add the marinara sauce and sourdough starter to a large bowl and stir to combine.",
+    "Add the flour and salt and mix with a wooden spoon until no dry flour remains.",
+    "Cover and rest 30 minutes, then perform 3 to 4 sets of stretch and folds about 30 minutes apart.",
+    "Cover and let the dough bulk ferment at room temperature until roughly doubled, about 8 to 12 hours (or overnight).",
+    "Coat a 9x13-inch pan with olive oil, transfer the dough to the pan and gently stretch it toward the corners.",
+    "Cover and let rise until puffy and nearly filling the pan, about 2 to 4 hours.",
+    "Preheat the oven to 425°F.",
+    "Spread the marinara sauce over the risen dough.",
+    "Shred the mozzarella and sprinkle it evenly over the sauce, all the way to the edges.",
+    "Arrange the pepperoni slices over the cheese.",
+    "Bake at 425°F for 25 to 30 minutes, until the cheese is bubbly and the edges are deeply browned and crispy.",
+    "Let cool in the pan for 5 to 10 minutes, then remove to a cutting board, slice and serve."
+  ],
+  "tips": [
+    "Swapping water for other flavorful liquids is an easy way to add flavor to sourdough focaccia; marinara gives the crust a savory tomato taste.",
+    "Spread the cheese to the very edges of the pan so it caramelizes into a crispy, lacy crust.",
+    "The same marinara focaccia base works great as a margherita pizza with fresh mozzarella and basil instead of pepperoni."
+  ],
+  "creator": "Emily Christensen (@countryroadssourdough)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHjCwiuOxsS/",
+  "source_url_normalized": "https://instagram.com/reel/DHjCwiuOxsS",
+  "submitted_url": "https://www.instagram.com/reel/DHjCwiuOxsS/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T18:59:00+00:00",
+  "cover": "media/0076-marinara-sourdough-focaccia-pepperoni-pizza.jpg",
+  "qr": "media/0076-marinara-sourdough-focaccia-pepperoni-pizza-qr.svg"
+}

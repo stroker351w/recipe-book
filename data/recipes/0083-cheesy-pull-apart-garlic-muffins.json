@@ -1,0 +1,50 @@
+{
+  "id": "0083-cheesy-pull-apart-garlic-muffins",
+  "seq": 83,
+  "title": "Cheesy Pull-Apart Garlic Muffins",
+  "description": "Melty string cheese wrapped in pizza dough, tossed with Parmesan, herbs and garlic butter, then baked into golden pull-apart muffins. They're perfect for sharing at holiday gatherings.",
+  "category": "Breads & Baking",
+  "servings": "12",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~1 lb pizza dough",
+        "6 sticks string cheese",
+        "~1/2 cup grated Parmesan cheese",
+        "~1/4 cup fresh parsley, chopped",
+        "~1/4 cup unsalted butter, melted",
+        "~3 cloves garlic, minced",
+        "Flour, for dusting"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to ~375°F and grease a 12-cup muffin tin.",
+    "Roll the pizza dough into a large rectangle on a lightly floured board.",
+    "Lay the string cheese sticks in a row along one long edge of the dough.",
+    "Roll the dough up tightly around the cheese into a long log.",
+    "Cut the log lengthwise and crosswise into small bite-size pieces.",
+    "Mix the melted butter with the minced garlic.",
+    "Place the dough pieces in a large bowl and add the Parmesan, parsley and garlic butter.",
+    "Toss with your hands until every piece is well coated.",
+    "Gather the pieces into balls and place one in each muffin cup.",
+    "Bake for ~18 to 22 minutes, until puffed and golden brown.",
+    "Cool for a few minutes, then pull apart and serve warm."
+  ],
+  "tips": [
+    "This is a great way to use up leftover string cheese.",
+    "Serve them warm so the cheese stays stretchy."
+  ],
+  "creator": "yummy melo meal",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHtZPfsPu0W/",
+  "source_url_normalized": "https://instagram.com/reel/DHtZPfsPu0W",
+  "submitted_url": "https://www.instagram.com/reel/DHtZPfsPu0W/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:01:22+00:00",
+  "cover": "media/0083-cheesy-pull-apart-garlic-muffins.jpg",
+  "qr": "media/0083-cheesy-pull-apart-garlic-muffins-qr.svg"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "0085-classic-french-onion-soup-with-gruyere-crostini",
+  "seq": 85,
+  "title": "Classic French Onion Soup with Gruyere Crostini",
+  "description": "Deeply caramelized onions simmered in rich homemade beef stock with a splash of Cognac, then topped with toasted baguette and bubbling Gruyere. It's a cozy bistro classic that's well worth the slow cooking.",
+  "category": "Soups & Stews",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "1 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Soup",
+      "items": [
+        "2 tbsp olive oil",
+        "2 tbsp butter",
+        "2 1/2 lbs yellow onions, thinly sliced",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "1/2 cup Cognac or brandy",
+        "2 bay leaves",
+        "2 tbsp all-purpose flour",
+        "3 cloves garlic, minced",
+        "4 cups homemade beef stock",
+        "1 tbsp Worcestershire sauce"
+      ]
+    },
+    {
+      "section": "Crostini and Topping",
+      "items": [
+        "1 sourdough baguette, sliced into rounds",
+        "~2 tbsp olive oil, for drizzling",
+        "Salt and pepper, to taste",
+        "2 cups Gruyere cheese, shredded",
+        "~1 tbsp fresh chives, finely chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter with the olive oil in a large Dutch oven over medium-low heat.",
+    "Add the sliced onions and stir to coat them in the fat.",
+    "Season generously with salt, cover, and cook for about 1 hour, stirring every 15 minutes, until deeply caramelized.",
+    "Pour in the Cognac and cook until it has reduced completely.",
+    "Add the bay leaves, flour, and garlic and cook for 1 minute, stirring.",
+    "Stir in the beef stock and Worcestershire sauce and bring to a boil.",
+    "Lower the heat to a simmer, season with salt and pepper, and keep warm.",
+    "Arrange the baguette slices on a baking sheet, drizzle with olive oil, and season with salt and pepper.",
+    "Broil until golden and toasted, watching closely.",
+    "Ladle the soup into oven-safe bowls and sprinkle with a little Gruyere.",
+    "Top each bowl with crostini and cover with more Gruyere.",
+    "Broil on low until the cheese is melted and bubbly.",
+    "Garnish with chives and serve hot."
+  ],
+  "tips": [
+    "Make your own stock from vegetable scraps and beef bones; the creator says it makes the soup 10 times better.",
+    "Stir the onions every 15 minutes so they caramelize evenly without burning.",
+    "Brandy works in place of Cognac."
+  ],
+  "creator": "Kian Hiatt (@cookingwithkian)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DGi_O1BycOn/",
+  "source_url_normalized": "https://instagram.com/reel/DGi_O1BycOn",
+  "submitted_url": "https://www.instagram.com/reel/DGi_O1BycOn/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T19:02:22+00:00",
+  "cover": "media/0085-classic-french-onion-soup-with-gruyere-crostini.jpg",
+  "qr": "media/0085-classic-french-onion-soup-with-gruyere-crostini-qr.svg"
+}

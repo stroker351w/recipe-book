@@ -1,0 +1,67 @@
+{
+  "id": "0084-orzo-al-limone-with-crispy-parmesan-chicken-cutlet",
+  "seq": 84,
+  "title": "Orzo al Limone with Crispy Parmesan Chicken Cutlets",
+  "description": "Creamy, lemony orzo finished with Parmesan and olive oil, topped with golden, crispy Parmesan-crusted chicken cutlets. A bright, comforting dinner that tastes like spring.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "20 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Crispy Parmesan Chicken",
+      "items": [
+        "~2 large boneless skinless chicken breasts, halved horizontally and pounded thin",
+        "~1/2 cup all-purpose flour",
+        "~2 large eggs, beaten",
+        "~1 cup panko breadcrumbs",
+        "~1/2 cup grated Parmesan cheese",
+        "~1 tsp kosher salt",
+        "~1/2 tsp black pepper",
+        "~1/2 cup olive or neutral oil, for pan-frying",
+        "flaky salt, to taste"
+      ]
+    },
+    {
+      "section": "Orzo al Limone",
+      "items": [
+        "~2 tbsp unsalted butter",
+        "~1 small shallot, finely minced",
+        "~2 cloves garlic, minced",
+        "~1 1/2 cups dry orzo",
+        "~4 cups chicken broth, warmed",
+        "~2 lemons, zested and juiced",
+        "~3/4 cup grated Parmesan cheese, plus more for serving",
+        "~2 tbsp extra-virgin olive oil, plus more for drizzling",
+        "salt and freshly ground black pepper, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Pound the chicken cutlets to an even 1/4-inch thickness and season with salt and pepper.",
+    "Set up a breading station: flour in one dish, beaten eggs in another, and panko mixed with Parmesan in a third.",
+    "Dredge each cutlet in flour, dip in egg, then press firmly into the panko-Parmesan mixture to coat.",
+    "Heat the oil in a large skillet over medium-high heat until shimmering.",
+    "Fry the cutlets 3 to 4 minutes per side until deep golden brown and cooked through (165°F). Drain on a rack and sprinkle with flaky salt.",
+    "Meanwhile, melt the butter in a pot over medium heat and sauté the shallot and garlic for 2 minutes until soft.",
+    "Add the orzo and toast, stirring, for 1 to 2 minutes.",
+    "Add the warm broth a ladle at a time, stirring often, until the orzo is tender and creamy, about 10 to 12 minutes.",
+    "Remove from heat and stir in the lemon zest, lemon juice, Parmesan and olive oil. Season with salt and plenty of black pepper.",
+    "Slice the chicken cutlets into strips.",
+    "Spoon the orzo into bowls, top with sliced chicken, and finish with extra lemon zest, Parmesan, black pepper and a drizzle of olive oil."
+  ],
+  "tips": [
+    "Add a splash of broth or pasta water at the end if the orzo tightens up; it should be loose and creamy.",
+    "Pounding the chicken thin ensures it cooks through before the crust over-browns.",
+    "The full recipe is on the creator's website, carolbeecooks.com."
+  ],
+  "creator": "Carolyn Stilwell (@carolbeecooks)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DHeW8Tcv1fR/",
+  "source_url_normalized": "https://instagram.com/reel/DHeW8Tcv1fR",
+  "submitted_url": "https://www.instagram.com/reel/DHeW8Tcv1fR/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:01:40+00:00",
+  "cover": "media/0084-orzo-al-limone-with-crispy-parmesan-chicken-cutlet.jpg",
+  "qr": "media/0084-orzo-al-limone-with-crispy-parmesan-chicken-cutlet-qr.svg"
+}

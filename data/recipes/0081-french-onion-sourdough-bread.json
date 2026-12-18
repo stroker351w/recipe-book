@@ -1,0 +1,73 @@
+{
+  "id": "0081-french-onion-sourdough-bread",
+  "seq": 81,
+  "title": "French Onion Sourdough Bread",
+  "description": "A rustic sourdough loaf swirled and topped with balsamic-kissed caramelized onions, fresh thyme and melty Gruyere, with all the cozy flavor of French onion soup. It's wonderful warm from the oven, torn apart at the table.",
+  "category": "Breads & Baking",
+  "servings": "8",
+  "prep_time": "45 min",
+  "cook_time": "1 hr 20 min",
+  "ingredients": [
+    {
+      "section": "Bread",
+      "items": [
+        "1/2 cup active sourdough starter",
+        "1 1/2 cups water",
+        "3 1/4 cups bread flour",
+        "1 tsp salt"
+      ]
+    },
+    {
+      "section": "Caramelized Onions",
+      "items": [
+        "~2 tbsp butter",
+        "2 medium onions, thinly sliced",
+        "1 tsp salt",
+        "1/2 tsp pepper",
+        "3 cloves garlic, minced",
+        "1/2 cup wine",
+        "1 tbsp Worcestershire sauce",
+        "2 tbsp balsamic vinegar"
+      ]
+    },
+    {
+      "section": "Filling and Topping",
+      "items": [
+        "1 cup Gruyere cheese, shredded",
+        "1 tbsp fresh thyme"
+      ]
+    }
+  ],
+  "steps": [
+    "Melt the butter in a skillet over medium heat.",
+    "Add the onions, salt and pepper and cook, stirring occasionally, until deeply caramelized, ~30-40 minutes.",
+    "Stir in the garlic, wine, Worcestershire and balsamic vinegar and let it bubble for about 30 seconds.",
+    "Simmer until the liquid is reduced, then refrigerate the onions until cool.",
+    "In a large bowl, mix the water, starter, salt and flour until most of the flour is combined.",
+    "Cover and let rest for 30 minutes.",
+    "Cover and let ferment for 8-10 hours, until doubled in size.",
+    "Turn the dough onto the counter and gently stretch it into a large rectangle.",
+    "Spread most of the caramelized onions over the dough, then sprinkle with most of the Gruyere and thyme, reserving some of each for the top.",
+    "Fold and shape the dough into a round loaf, taking care not to tear it.",
+    "Place seam-side up in a banneton, cover and proof on the counter for 30-90 minutes.",
+    "Meanwhile, preheat a Dutch oven inside the oven at 450°F.",
+    "Flip the proofed dough onto parchment paper and score the top.",
+    "Lower the loaf on the parchment into the hot Dutch oven and bake covered at 450°F for 20 minutes.",
+    "Uncover and top the loaf with the remaining onions, thyme and Gruyere.",
+    "Reduce the oven to 425°F and bake uncovered for 20 minutes more, until the crust is golden brown and the cheese is bubbly."
+  ],
+  "tips": [
+    "Cool the caramelized onions completely before adding them so they don't warm or tear the dough.",
+    "The bread is done when the crust is deep golden brown.",
+    "Make extra caramelized onions when cooking another French onion dish and use them here."
+  ],
+  "creator": "Kayla Zenner | The Farmstyle",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DH6JIzwpAyD/",
+  "source_url_normalized": "https://instagram.com/reel/DH6JIzwpAyD",
+  "submitted_url": "https://www.instagram.com/reel/DH6JIzwpAyD/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T19:00:46+00:00",
+  "cover": "media/0081-french-onion-sourdough-bread.jpg",
+  "qr": "media/0081-french-onion-sourdough-bread-qr.svg"
+}

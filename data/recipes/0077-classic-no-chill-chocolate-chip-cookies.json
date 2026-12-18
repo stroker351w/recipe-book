@@ -1,0 +1,59 @@
+{
+  "id": "0077-classic-no-chill-chocolate-chip-cookies",
+  "seq": 77,
+  "title": "Classic No-Chill Chocolate Chip Cookies",
+  "description": "Big, golden chocolate chip cookies with crisp edges, gooey centers and melty pools of chocolate, made with melted butter and no chilling required. A pinch of flaky sea salt on top makes them irresistible.",
+  "category": "Desserts",
+  "servings": "9-10 cookies",
+  "prep_time": "15 min",
+  "cook_time": "12 min",
+  "ingredients": [
+    {
+      "section": "Cookies",
+      "items": [
+        "1/2 cup (115g) unsalted butter, melted and cooled",
+        "1/2 cup (100g) light brown sugar",
+        "1/3 cup (67g) granulated sugar",
+        "1 large egg, room temperature",
+        "1 tbsp (15g) vanilla extract",
+        "1 1/4 cups (160g) all-purpose flour, spooned and leveled",
+        "1/2 tsp (2g) baking soda",
+        "1 pinch salt",
+        "1 1/2 cups (190g) semi-sweet chocolate chips"
+      ]
+    },
+    {
+      "section": "Garnish",
+      "items": [
+        "Flaky sea salt, to taste (optional)"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (180°C) and line a baking sheet with parchment paper.",
+    "In a bowl, whisk together the flour, baking soda and salt; set aside.",
+    "In a separate bowl, combine the melted butter, brown sugar and granulated sugar.",
+    "Whisk for 1-2 minutes until a smooth paste forms.",
+    "Add the egg and vanilla extract and mix until well combined.",
+    "Gradually add the dry ingredients to the wet mixture and gently fold until just combined.",
+    "Add the chocolate chips and mix with a spatula; do not overmix.",
+    "Scoop 9 cookies onto the prepared baking sheet, leaving about 2 inches between each.",
+    "Bake for 12 minutes, until golden and crisp on the edges and gooey in the center.",
+    "Remove from the oven and sprinkle with flaky sea salt.",
+    "Let the cookies cool completely on the baking sheet before serving."
+  ],
+  "tips": [
+    "Let the melted butter cool before mixing so it doesn't scramble the egg.",
+    "Pull the cookies when the edges are golden but the centers still look soft; they set as they cool on the sheet.",
+    "No dough chilling is needed, so you can bake right away."
+  ],
+  "creator": "iramsfoodstory",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktokv.com/share/video/7484674907675135275/",
+  "source_url_normalized": "https://tiktokv.com/share/video/7484674907675135275",
+  "submitted_url": "https://www.tiktokv.com/share/video/7484674907675135275/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T18:59:15+00:00",
+  "cover": "media/0077-classic-no-chill-chocolate-chip-cookies.jpg",
+  "qr": "media/0077-classic-no-chill-chocolate-chip-cookies-qr.svg"
+}
