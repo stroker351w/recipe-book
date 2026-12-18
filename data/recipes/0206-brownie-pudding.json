@@ -1,0 +1,51 @@
+{
+  "id": "0206-brownie-pudding",
+  "seq": 206,
+  "title": "Brownie Pudding",
+  "description": "A warm, gooey chocolate dessert with a crackly brownie top and a molten, pudding-like center, inspired by Ina Garten. Spoon it into bowls and top with vanilla ice cream for a cozy holiday treat.",
+  "category": "Desserts",
+  "servings": "8",
+  "prep_time": "20 min",
+  "cook_time": "1 hr",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 cup (2 sticks) unsalted butter, plus extra for buttering the dish",
+        "2 cups sugar",
+        "4 extra-large eggs, at room temperature",
+        "~1 tbsp vanilla extract",
+        "1/2 cup all-purpose flour",
+        "3/4 cup Dutch-processed cocoa powder",
+        "Vanilla ice cream, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to ~325°F and butter a ~2-quart oval baking dish.",
+    "Melt the butter and set aside to cool while you prepare the rest.",
+    "Add the sugar and eggs to the bowl of a stand mixer fitted with the paddle attachment.",
+    "Beat on medium-high for 5 to 10 minutes, until the mixture is very thick and light yellow.",
+    "While that mixes, sift the flour and cocoa powder together into a bowl.",
+    "Add a good splash of vanilla to the egg and sugar mixture.",
+    "Add the flour and cocoa mixture on low speed and mix just until combined.",
+    "Pour in the cooled melted butter and mix until combined.",
+    "Scrape the batter into the buttered baking dish and spread it evenly.",
+    "Bake for ~1 hour, until the top is set and crackly but the center is still soft and pudding-like.",
+    "Spoon into bowls and serve warm with vanilla ice cream."
+  ],
+  "tips": [
+    "Let the melted butter cool before adding it so it doesn't scramble the eggs.",
+    "The original recipe adds the seeds of 1 vanilla bean and 1 tbsp framboise liqueur; vanilla extract works fine in their place.",
+    "The center should stay gooey; a toothpick inserted in the center should not come out clean. Ina Garten's version bakes in a water bath for an extra-soft center."
+  ],
+  "creator": "cassidywilsonhair",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DSBR2hvjWof/",
+  "source_url_normalized": "https://instagram.com/reel/DSBR2hvjWof",
+  "submitted_url": "https://www.instagram.com/reel/DSBR2hvjWof/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:06:21+00:00",
+  "cover": "media/0206-brownie-pudding.jpg",
+  "qr": "media/0206-brownie-pudding-qr.svg"
+}

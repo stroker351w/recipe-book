@@ -1,0 +1,74 @@
+{
+  "id": "0209-crispy-honey-chipotle-chicken-tacos",
+  "seq": 209,
+  "title": "Crispy Honey Chipotle Chicken Tacos",
+  "description": "Golden, pan-crisped flour tortillas stuffed with smoky chipotle chicken and melty cheese, finished with a drizzle of honey and served with a creamy chipotle dipping sauce. Expect an irresistible cheese pull with every bite.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "~1 lb boneless skinless chicken breast or thighs, diced small",
+        "~1 tbsp olive oil",
+        "~1-2 chipotle peppers in adobo, minced, plus ~1 tbsp adobo sauce",
+        "~1 tbsp honey",
+        "~1 tsp smoked paprika",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp ground cumin",
+        "~1/2 tsp salt",
+        "~1/4 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Tacos",
+      "items": [
+        "~8 small flour tortillas",
+        "~2 cups shredded mozzarella or Monterey Jack cheese",
+        "~1 tbsp butter or oil, for frying",
+        "~2 tbsp hot honey, for drizzling",
+        "~1 tbsp chopped fresh parsley or cilantro, for garnish",
+        "~1/2 tsp red pepper flakes, for garnish (optional)"
+      ]
+    },
+    {
+      "section": "Chipotle Dipping Sauce",
+      "items": [
+        "~1/2 cup mayonnaise",
+        "~1/4 cup sour cream",
+        "~1 chipotle pepper in adobo, minced, plus ~1 tsp adobo sauce",
+        "~1 tbsp lime juice",
+        "~1 clove garlic, minced",
+        "~1 tbsp chopped fresh cilantro or parsley",
+        "Salt to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Stir together all dipping sauce ingredients until smooth; season with salt and chill until serving.",
+    "Toss the diced chicken with the chipotle peppers, adobo sauce, honey, smoked paprika, garlic powder, cumin, salt and pepper.",
+    "Heat the olive oil in a large skillet over medium-high heat.",
+    "Cook the chicken for 6-8 minutes, stirring occasionally, until browned and cooked through; transfer to a bowl.",
+    "Sprinkle cheese over half of each tortilla, top with chicken, add a little more cheese, and fold in half.",
+    "Wipe out the skillet, add a little butter or oil, and set over medium heat.",
+    "Fry the tacos 2-3 minutes per side, pressing gently, until deeply golden and crispy and the cheese is melted.",
+    "Brush or drizzle the hot tacos with hot honey and sprinkle with chopped herbs and red pepper flakes.",
+    "Serve immediately with the chipotle dipping sauce, spooning it inside or dipping as you eat."
+  ],
+  "tips": [
+    "Use a good melting cheese like mozzarella or Monterey Jack for the big cheese pull.",
+    "Cook the tacos in batches without crowding so each one gets evenly crisp.",
+    "Full recipe amounts are on the creator's website, delicate-kitchen.com."
+  ],
+  "creator": "delicatekiitchen",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DSiFjg2CFaz/",
+  "source_url_normalized": "https://instagram.com/reel/DSiFjg2CFaz",
+  "submitted_url": "https://www.instagram.com/reel/DSiFjg2CFaz/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:07:25+00:00",
+  "cover": "media/0209-crispy-honey-chipotle-chicken-tacos.jpg",
+  "qr": "media/0209-crispy-honey-chipotle-chicken-tacos-qr.svg"
+}

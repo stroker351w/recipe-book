@@ -1,0 +1,58 @@
+{
+  "id": "0211-creamy-blended-garlic-spaghetti",
+  "seq": 211,
+  "title": "Creamy Blended Garlic Spaghetti",
+  "description": "A silky, golden garlic sauce blended from whole cloves, olive oil and milk, tossed with spaghetti and finished with fresh parsley and chili flakes. Simple pantry ingredients come together into a rich, comforting weeknight pasta.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "Garlic Sauce",
+      "items": [
+        "~2 heads garlic (about 20 cloves), peeled",
+        "~1/3 cup olive oil",
+        "~1 1/2 cups whole milk",
+        "~1/2 cup grated Parmesan cheese",
+        "~1 tsp salt",
+        "~1/2 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~1 lb spaghetti",
+        "~1/4 cup fresh parsley, finely chopped",
+        "~1/2 tsp red pepper flakes, for garnish",
+        "Salt, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil.",
+    "Add the peeled garlic cloves to a blender.",
+    "Pour in the olive oil and milk.",
+    "Add the Parmesan, salt and pepper.",
+    "Blend on high until completely smooth and creamy.",
+    "Pour the garlic sauce into a large skillet and warm over medium-low heat, stirring often, for 8 to 10 minutes until the raw garlic flavor mellows and the sauce thickens slightly.",
+    "Cook the spaghetti in the boiling water until al dente, about 9 to 10 minutes, reserving 1/2 cup pasta water before draining.",
+    "Add the drained spaghetti to the sauce and toss to coat, loosening with a splash of pasta water if needed.",
+    "Sprinkle with chopped parsley and toss again.",
+    "Serve topped with red pepper flakes."
+  ],
+  "tips": [
+    "Simmer the blended sauce gently rather than boiling it so the milk doesn't split and the garlic loses its harsh bite.",
+    "Use reserved pasta water to adjust the sauce to a glossy, clinging consistency.",
+    "Full recipe amounts are in the creators' Ultimate Pasta Cookbook; amounts here are estimates."
+  ],
+  "creator": "Jo and Bart",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=863113166252468&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1JZi8ZJ9YS",
+  "submitted_url": "https://www.facebook.com/share/r/1JZi8ZJ9YS/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:07:56+00:00",
+  "cover": "media/0211-creamy-blended-garlic-spaghetti.jpg",
+  "qr": "media/0211-creamy-blended-garlic-spaghetti-qr.svg"
+}

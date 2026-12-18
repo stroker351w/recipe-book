@@ -1,0 +1,58 @@
+{
+  "id": "0210-creamy-fresh-tomato-spaghetti",
+  "seq": 210,
+  "title": "Creamy Fresh Tomato Spaghetti",
+  "description": "Whole fresh tomatoes simmered in olive oil with onion and basil, then mashed into a silky, creamy sauce with Parmesan. A cozy weeknight pasta that comes together in about the time it takes to boil the noodles.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "5 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "400 g (14 oz) spaghetti",
+        "5 large fresh tomatoes, peeled",
+        "~1/3 cup olive oil",
+        "2 tbsp water",
+        "1/2 onion, finely diced",
+        "3 cloves garlic, minced (optional)",
+        "~4 leaves fresh basil",
+        "3 tbsp tomato paste (optional)",
+        "60 g (~1/4 cup) heavy cream",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "~1/2 tsp garlic powder",
+        "~1/2 tsp paprika",
+        "1/2 cup grated Parmesan cheese",
+        "Grated Pecorino cheese, to taste, for serving"
+      ]
+    }
+  ],
+  "steps": [
+    "Bring a large pot of salted water to a boil and cook the spaghetti until al dente; reserve a little pasta water and drain.",
+    "Meanwhile, pour the olive oil into a large deep skillet and set the peeled whole tomatoes in it.",
+    "Add the diced onion, garlic if using, basil leaves and 2 tbsp water.",
+    "Cover and cook over medium heat for about 10 minutes, until the tomatoes are very soft and the onion is tender.",
+    "Mash the tomatoes with a spoon or spatula until broken down into a chunky sauce.",
+    "Stir in the tomato paste if using, then season with salt, pepper, garlic powder and paprika; simmer 2 to 3 minutes.",
+    "Add the grated Parmesan and stir until melted.",
+    "Pour in the heavy cream and stir until the sauce is smooth and creamy.",
+    "Add the drained spaghetti and toss well to coat, loosening with a splash of pasta water if needed.",
+    "Serve in bowls topped with grated Pecorino."
+  ],
+  "tips": [
+    "Garlic and tomato paste are optional; the paste deepens the color and tomato flavor.",
+    "Peeling the tomatoes first lets them collapse easily into a smooth sauce.",
+    "Cooking cream (nata para cocinar) works in place of heavy cream."
+  ],
+  "creator": "Oslifood",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=806847092171672&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/187ZWXXEJi",
+  "submitted_url": "https://www.facebook.com/share/r/187ZWXXEJi/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:07:43+00:00",
+  "cover": "media/0210-creamy-fresh-tomato-spaghetti.jpg",
+  "qr": "media/0210-creamy-fresh-tomato-spaghetti-qr.svg"
+}

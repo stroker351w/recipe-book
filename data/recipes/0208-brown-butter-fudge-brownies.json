@@ -1,0 +1,46 @@
+{
+  "id": "0208-brown-butter-fudge-brownies",
+  "seq": 208,
+  "title": "Brown Butter Fudge Brownies",
+  "description": "Ultra fudgy, deeply chocolatey brownies made with nutty brown butter, coconut sugar and almond flour, with a crackly top, chewy edges and gooey centers. Rich and indulgent, yet made with wholesome ingredients.",
+  "category": "Desserts",
+  "servings": "16",
+  "prep_time": "15 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "~1/2 cup (1 stick) grass-fed butter",
+        "~2 large eggs",
+        "~1 cup coconut sugar",
+        "~1 cup almond flour",
+        "~1 tsp vanilla extract",
+        "~1/2 cup cocoa powder",
+        "~1/2 tsp sea salt",
+        "~1 cup dark chocolate chips"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F and line an 8x8-inch baking pan with parchment paper.",
+    "Melt the butter in a saucepan over medium heat, swirling often, until it foams and turns golden brown with a nutty aroma, about 5 to 7 minutes.",
+    "Pour the brown butter into a mixing bowl and let it cool for a few minutes.",
+    "Whisk in the coconut sugar, then the eggs and vanilla until glossy and smooth.",
+    "Add the almond flour, cocoa powder and sea salt and stir until a thick batter forms.",
+    "Fold in the dark chocolate chips.",
+    "Scrape the batter into the prepared pan and spread it into an even layer.",
+    "Bake for ~22 to 25 minutes, until the top is set and crackly but the center is still soft.",
+    "Cool completely in the pan before lifting out and slicing into squares."
+  ],
+  "tips": [],
+  "creator": "Addison LaBonte (@organicallyaddison)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DSDAU3KjY0X/",
+  "source_url_normalized": "https://instagram.com/reel/DSDAU3KjY0X",
+  "submitted_url": "https://www.instagram.com/reel/DSDAU3KjY0X/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:07:06+00:00",
+  "cover": "media/0208-brown-butter-fudge-brownies.jpg",
+  "qr": "media/0208-brown-butter-fudge-brownies-qr.svg"
+}

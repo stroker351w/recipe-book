@@ -1,0 +1,59 @@
+{
+  "id": "0212-creamy-vodka-orzo-with-burrata-and-pesto",
+  "seq": 212,
+  "title": "Creamy Vodka Orzo with Burrata and Pesto",
+  "description": "A one-pot twist on classic vodka pasta, with tender orzo simmered in a creamy tomato-vodka sauce and finished with Parmesan. Crowned with fresh burrata and bright basil pesto, it's cozy comfort food that looks restaurant-worthy.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Orzo",
+      "items": [
+        "~3 tbsp olive oil",
+        "~2 shallots, finely diced",
+        "~3 cloves garlic, minced or grated",
+        "~3 tbsp tomato paste",
+        "~1/4 cup vodka",
+        "~1 1/2 cups dry orzo",
+        "~3 1/2 cups vegetable or chicken broth, hot",
+        "~3/4 cup heavy cream",
+        "~1 cup grated Parmesan cheese",
+        "Salt and black pepper, to taste"
+      ]
+    },
+    {
+      "section": "Topping",
+      "items": [
+        "~1 ball (8 oz) fresh burrata",
+        "~1/4 cup basil pesto"
+      ]
+    }
+  ],
+  "steps": [
+    "Heat the olive oil in a large deep skillet or braiser over medium heat.",
+    "Add the shallots and cook for 3-4 minutes until soft and translucent.",
+    "Stir in the garlic and cook for 1 minute until fragrant.",
+    "Add the tomato paste and cook, stirring, for 2-3 minutes until it darkens slightly.",
+    "Pour in the vodka and simmer for 1-2 minutes to cook off the alcohol.",
+    "Add the orzo and stir to coat it in the tomato mixture.",
+    "Pour in the hot broth, bring to a simmer, and cook for 10-12 minutes, stirring often, until the orzo is tender and most of the liquid is absorbed.",
+    "Stir in the heavy cream and simmer for 1-2 minutes until creamy.",
+    "Remove from the heat, add the Parmesan, and stir until melted and silky; season with salt and pepper.",
+    "Spoon the orzo into bowls, top with a swirl of pesto and a torn piece of burrata, and serve immediately."
+  ],
+  "tips": [
+    "Add an extra splash of broth or cream at the end if the orzo thickens too much; it should be loose and creamy like risotto.",
+    "Burrata and pesto are optional but add creamy, fresh contrast to the rich tomato sauce."
+  ],
+  "creator": "Jo and Bart",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=858490243619692&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/17qRMPHgaZ",
+  "submitted_url": "https://www.facebook.com/share/r/17qRMPHgaZ/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:08:12+00:00",
+  "cover": "media/0212-creamy-vodka-orzo-with-burrata-and-pesto.jpg",
+  "qr": "media/0212-creamy-vodka-orzo-with-burrata-and-pesto-qr.svg"
+}
