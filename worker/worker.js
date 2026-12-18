@@ -5,7 +5,7 @@
 // Secrets (set with `wrangler secret put`): PASSCODE, GITHUB_TOKEN
 // Vars (wrangler.toml): REPO, ALLOWED_ORIGIN
 
-const HOSTS = ["tiktok.com", "instagram.com", "facebook.com", "fb.watch", "fb.com",
+const HOSTS = ["tiktok.com", "tiktokv.com", "instagram.com", "facebook.com", "fb.watch", "fb.com",
                "youtube.com", "youtu.be", "pinterest.com", "pin.it"];
 
 function cors(env) {

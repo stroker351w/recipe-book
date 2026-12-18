@@ -34,7 +34,7 @@ CATEGORIES = [
 ]
 
 ALLOWED_HOSTS = (
-    "tiktok.com", "instagram.com", "facebook.com", "fb.watch", "fb.com",
+    "tiktok.com", "tiktokv.com", "instagram.com", "facebook.com", "fb.watch", "fb.com",
     "youtube.com", "youtu.be", "pinterest.com", "pin.it",
 )
 

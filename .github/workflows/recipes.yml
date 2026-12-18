@@ -8,6 +8,9 @@ on:
       urls:
         description: "Optional: links to add, one per line (for bulk imports)"
         required: false
+      added_by:
+        description: "Who shared these (Chris or Mary)"
+        required: false
   schedule:
     # Safety net: pick up anything that was missed, twice a day.
     - cron: "17 */12 * * *"
@@ -60,10 +63,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_URLS: ${{ github.event.inputs.urls }}
+          INPUT_ADDED_BY: ${{ github.event.inputs.added_by }}
         run: |
           if [ -n "$INPUT_URLS" ]; then
             printf '%s\n' "$INPUT_URLS" > "$RUNNER_TEMP/links.txt"
-            python scripts/agent.py --file "$RUNNER_TEMP/links.txt"
+            python scripts/agent.py --file "$RUNNER_TEMP/links.txt" --added-by "$INPUT_ADDED_BY"
           else
             python scripts/agent.py
           fi
