@@ -1,0 +1,70 @@
+{
+  "id": "0240-braised-beef-ragu-with-rigatoni",
+  "seq": 240,
+  "title": "Braised Beef Ragù with Rigatoni",
+  "description": "Beef slowly braised in red wine, tomatoes and herbs until it falls apart, then shredded into a rich ragù and tossed with rigatoni. Finished with Parmesan and fresh basil, it is a comforting dish for a big family meal.",
+  "category": "Pasta & Noodles",
+  "servings": "10",
+  "prep_time": "25 min",
+  "cook_time": "3 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Ragù",
+      "items": [
+        "2.2 lb beef chuck or other braising beef, cut into large pieces",
+        "~2 tbsp olive oil",
+        "4 white onions, finely chopped",
+        "2 stalks celery, chopped",
+        "2 leeks, white and light green parts, cut into thick rounds",
+        "6 tomatoes, diced",
+        "1/2 cup tomato paste",
+        "~8 oz mushrooms, sliced",
+        "1 cup red wine",
+        "4 cups beef or vegetable broth",
+        "~4 sprigs fresh thyme",
+        "~2 sprigs fresh rosemary",
+        "~3 sprigs fresh oregano",
+        "~2 bay leaves",
+        "Salt, to taste",
+        "Black pepper, to taste"
+      ]
+    },
+    {
+      "section": "To Serve",
+      "items": [
+        "2.2 lb rigatoni",
+        "~1 cup grated Parmesan cheese, plus more for topping",
+        "Fresh basil leaves, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Chop the onions, celery, leeks, tomatoes and mushrooms.",
+    "Season the beef generously with salt and pepper.",
+    "Heat the oil in a large heavy pot over medium-high heat and sear the beef until browned on all sides, about 3-4 minutes per side. Transfer to a plate.",
+    "Lower the heat to medium, add the onions and cook until soft and golden, about 5-7 minutes, scraping up the browned bits.",
+    "Add the celery, leeks, mushrooms and tomatoes and cook for about 5 minutes.",
+    "Stir in the tomato paste and cook for 1-2 minutes.",
+    "Add the thyme, rosemary, oregano and bay leaves, then pour in the red wine and simmer for 2-3 minutes.",
+    "Return the beef to the pot and pour in the broth.",
+    "Cover and simmer over low heat for about 3 hours, until the beef is very tender.",
+    "Remove the herb stems and bay leaves, then shred the beef in the pot with two forks. Season with salt and pepper.",
+    "Cook the rigatoni in well-salted boiling water until al dente, then drain.",
+    "Toss the rigatoni with the ragù and some Parmesan until well coated.",
+    "Serve topped with more grated Parmesan and fresh basil."
+  ],
+  "tips": [
+    "The beef is ready when it falls apart easily with a fork.",
+    "If the sauce is too thin after braising, simmer it uncovered for a few minutes to reduce.",
+    "Use beef broth for a richer sauce or vegetable broth for a lighter one."
+  ],
+  "creator": "Antonio Zavala",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DQP4dsPkhez/",
+  "source_url_normalized": "https://instagram.com/reel/DQP4dsPkhez",
+  "submitted_url": "https://www.instagram.com/reel/DQP4dsPkhez/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:19:28+00:00",
+  "cover": "media/0240-braised-beef-ragu-with-rigatoni.jpg",
+  "qr": "media/0240-braised-beef-ragu-with-rigatoni-qr.svg"
+}

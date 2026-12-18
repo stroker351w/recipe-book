@@ -1,0 +1,84 @@
+{
+  "id": "0239-crispy-chipotle-chicken-mini-tacos-with-chipotle-s",
+  "seq": 239,
+  "title": "Crispy Chipotle Chicken Mini Tacos with Chipotle Sauce and Salsa",
+  "description": "Smoky chipotle-marinated chicken and melty mozzarella tucked into mini flour tortillas and pan-fried until golden and crisp. Finished with a creamy chipotle sauce and a bright, zesty salsa.",
+  "category": "Chicken & Poultry",
+  "servings": "15-20 mini tacos",
+  "prep_time": "45 min",
+  "cook_time": "40 min",
+  "ingredients": [
+    {
+      "section": "Chicken",
+      "items": [
+        "2 lb boneless chicken thighs or breasts, cut into cubes",
+        "3 tbsp chipotle peppers in adobo sauce, blended into a paste",
+        "2 tbsp fresh lime juice",
+        "Salt to taste",
+        "1 tsp black pepper",
+        "1 tbsp garlic powder",
+        "1 tsp onion powder",
+        "~2 tbsp oil, for cooking"
+      ]
+    },
+    {
+      "section": "Chipotle Sauce",
+      "items": [
+        "3 tbsp mayonnaise",
+        "2 tbsp sour cream",
+        "1-2 tbsp chipotle peppers in adobo sauce, blended into a paste",
+        "1-2 tbsp lime juice",
+        "2-3 tbsp water"
+      ]
+    },
+    {
+      "section": "Salsa",
+      "items": [
+        "1 large red onion, diced",
+        "2 tomatoes, diced",
+        "2 tbsp lime juice",
+        "1 tbsp fresh cilantro, chopped",
+        "1 jalapeño, seeded and diced",
+        "Salt to taste"
+      ]
+    },
+    {
+      "section": "Assembly",
+      "items": [
+        "15-20 mini flour tortillas",
+        "2 cups shredded mozzarella cheese",
+        "~1/4 cup oil, for frying"
+      ]
+    }
+  ],
+  "steps": [
+    "In a bowl, mix the chipotle paste, lime juice, salt, black pepper, garlic powder and onion powder.",
+    "Add the cubed chicken and toss until evenly coated.",
+    "Cover and refrigerate for at least 30 minutes, or up to 2 hours.",
+    "Dice the onion, tomatoes and jalapeño, chop the cilantro, and set aside.",
+    "Heat oil in a large skillet over medium-high heat.",
+    "Add the chicken in a single layer, working in batches if needed, and cook 5-6 minutes per side until browned, crispy and cooked through. Set aside.",
+    "For the sauce, whisk the mayonnaise, sour cream, chipotle paste and lime juice, then add water gradually until it reaches your desired consistency.",
+    "For the salsa, combine the onion, tomatoes, lime juice, cilantro and jalapeño; season with salt.",
+    "Heat a large skillet over medium heat and add some oil.",
+    "Place a mini tortilla in the skillet and sprinkle mozzarella over half of it.",
+    "Top the cheese with a few pieces of chipotle chicken and fold the tortilla in half.",
+    "Cook 2-3 minutes until crispy and the cheese melts, then flip and cook 2 minutes more.",
+    "Repeat with the remaining tortillas, adding oil as needed.",
+    "Spread chipotle sauce on each taco, top with salsa and serve."
+  ],
+  "tips": [
+    "Marinate the chicken up to 2 hours for deeper flavor.",
+    "Add the water to the chipotle sauce a little at a time so it doesn't get too thin.",
+    "Cook the chicken in a single layer and in batches so it browns and crisps instead of steaming."
+  ],
+  "creator": "Iram Mansoor (@iramsfoodstory)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DWhb7roks9j/",
+  "source_url_normalized": "https://instagram.com/reel/DWhb7roks9j",
+  "submitted_url": "https://www.instagram.com/reel/DWhb7roks9j/",
+  "added_by": "Chris",
+  "added_at": "2026-12-18T20:18:59+00:00",
+  "cover": "media/0239-crispy-chipotle-chicken-mini-tacos-with-chipotle-s.jpg",
+  "qr": "media/0239-crispy-chipotle-chicken-mini-tacos-with-chipotle-s-qr.svg"
+}

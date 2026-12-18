@@ -1,0 +1,68 @@
+{
+  "id": "0242-loaded-beef-fajita-tortilla-cups",
+  "seq": 242,
+  "title": "Loaded Beef Fajita Tortilla Cups",
+  "description": "Crispy baked tortilla cups filled with taco-spiced beef, sweet peppers and melted cheese, then crowned with guacamole, sour cream and cilantro. A fun, fast weeknight dinner the whole family can pick up and eat.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "30 min",
+  "ingredients": [
+    {
+      "section": "Tortilla Cups",
+      "items": [
+        "6-8 mini flour tortillas",
+        "1 tbsp all-purpose flour",
+        "2-3 tbsp water",
+        "~1 tbsp olive oil, for greasing the dish"
+      ]
+    },
+    {
+      "section": "Filling",
+      "items": [
+        "1 lb lean ground beef",
+        "1 packet (~1 oz) taco seasoning",
+        "1/2 can (~7 oz) crushed tomatoes",
+        "1/3 cup chicken stock",
+        "1 red bell pepper, thinly sliced",
+        "1 yellow bell pepper, thinly sliced"
+      ]
+    },
+    {
+      "section": "Toppings",
+      "items": [
+        "1/2 cup shredded mozzarella cheese",
+        "~1/2 cup creamy jalapeño guacamole, optional",
+        "~1/4 cup light sour cream, optional",
+        "~2 tbsp fresh cilantro, chopped"
+      ]
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (180°C).",
+    "Mix the flour and water in a small bowl until smooth to make a paste.",
+    "Make four evenly spaced cuts from the edge of each tortilla toward the center, leaving the middle intact.",
+    "Brush the cut sides lightly with the flour paste, then fold and press the flaps overlapping to form a cup.",
+    "Place the cups in a greased baking dish.",
+    "Heat a large pan over high heat and cook the ground beef until browned, breaking it up as it cooks.",
+    "Add the taco seasoning, crushed tomatoes and sliced peppers and stir well.",
+    "Pour in the chicken stock and cook until the liquid is absorbed.",
+    "Spoon the filling into the tortilla cups and top with mozzarella.",
+    "Bake for 15-20 minutes, until the cheese is melted and the tortilla edges are crisp.",
+    "Top with guacamole, sour cream and chopped cilantro and serve."
+  ],
+  "tips": [
+    "The flour-and-water paste acts as glue to hold the folded tortilla cups together while they bake.",
+    "Cook the filling until the stock is fully absorbed so the cups stay crisp instead of soggy.",
+    "Any shredded cheese works; a cheddar-mozzarella blend gives extra color and flavor."
+  ],
+  "creator": "Noa Williams",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1435584094712716&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1BjegWiQZV",
+  "submitted_url": "https://www.facebook.com/share/r/1BjegWiQZV/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:20:03+00:00",
+  "cover": "media/0242-loaded-beef-fajita-tortilla-cups.jpg",
+  "qr": "media/0242-loaded-beef-fajita-tortilla-cups-qr.svg"
+}

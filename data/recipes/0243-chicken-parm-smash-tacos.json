@@ -1,0 +1,52 @@
+{
+  "id": "0243-chicken-parm-smash-tacos",
+  "seq": 243,
+  "title": "Chicken Parm Smash Tacos",
+  "description": "Seasoned ground chicken is smashed onto soft tortillas, crusted in panko and seared until crispy, then topped with tomato sauce, fresh mozzarella and Parmigiano. It's all the comfort of chicken parm in a quick, handheld taco.",
+  "category": "Chicken & Poultry",
+  "servings": "4",
+  "prep_time": "10 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "1 lb ground chicken",
+        "1 tsp Italian seasoning",
+        "1/2 tsp salt",
+        "1/2 tsp black pepper",
+        "4 medium soft flour tortillas",
+        "1 cup panko breadcrumbs",
+        "1-2 tbsp olive oil",
+        "1/2 cup tomato sauce (such as Rao's)",
+        "4 oz fresh mozzarella, sliced",
+        "1/4 cup grated Parmigiano Reggiano",
+        "~4 fresh basil leaves, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the ground chicken with Italian seasoning, salt and pepper, and mix well.",
+    "Divide the chicken into 4 portions and spread each one in a thin, even layer directly onto a tortilla.",
+    "Press the chicken side of each tortilla into the panko breadcrumbs until fully coated.",
+    "Heat the olive oil in a skillet or griddle over high heat.",
+    "Place the tortillas chicken side down and cook for about 3-4 minutes, until crispy, golden and cooked through.",
+    "Flip and toast the tortilla side until lightly browned, about 1 minute.",
+    "Warm the tomato sauce while the tacos cook.",
+    "Top each taco with tomato sauce, fresh mozzarella and grated Parmigiano Reggiano.",
+    "Garnish with fresh basil, fold and serve hot."
+  ],
+  "tips": [
+    "Spread the chicken thin and all the way to the edges so it cooks through quickly and crisps evenly.",
+    "Cook in batches if needed so the pan stays hot and the panko gets crispy rather than steamed."
+  ],
+  "creator": "Seanspizza",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=938046452500738&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1BqngQtewz",
+  "submitted_url": "https://www.facebook.com/share/r/1BqngQtewz/",
+  "added_by": "Mary",
+  "added_at": "2026-12-18T20:20:29+00:00",
+  "cover": "media/0243-chicken-parm-smash-tacos.jpg",
+  "qr": "media/0243-chicken-parm-smash-tacos-qr.svg"
+}
