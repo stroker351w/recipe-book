@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "url": "https://www.instagram.com/reel/DguvlgYg7uR/?gwpx=bGVlazFnNjN6dGlr",
+    "added_by": "Chris",
+    "reason": "Couldn't download the video: ERROR: [Instagram] DguvlgYg7uR: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
+    "at": "2026-12-19T14:01:14+00:00"
+  }
+]
