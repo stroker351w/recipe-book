@@ -1,0 +1,61 @@
+{
+  "id": "0383-broiled-parmesan-pastina-soup-with-pureed-vegetabl",
+  "seq": 383,
+  "title": "Broiled Parmesan Pastina Soup with Pureed Vegetables",
+  "description": "A cozy, garlicky bowl of buttery pastina in a velvety blended-vegetable broth, finished under a thick, bubbly blanket of golden Parmesan. It's comfort food with a secret helping of carrots, celery and onion.",
+  "category": "Soups & Stews",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "55 min",
+  "ingredients": [
+    {
+      "section": "Soup",
+      "items": [
+        "4 cups chicken or vegetable broth",
+        "4 cups water",
+        "6-8 cloves garlic, peeled",
+        "1 white onion, peeled and left whole",
+        "4-5 large carrots, peeled and halved if large",
+        "4-5 stalks celery, halved if large",
+        "Salt, to taste",
+        "Black pepper, to taste",
+        "~1 tbsp chicken bouillon paste"
+      ]
+    },
+    {
+      "section": "Pastina and Topping",
+      "items": [
+        "~1 1/2 cups dry pastina",
+        "1 tbsp butter",
+        "~2 cups freshly grated Parmesan cheese"
+      ]
+    }
+  ],
+  "steps": [
+    "Add the broth, water, garlic, onion, carrots, celery, salt and pepper to a large pot.",
+    "Bring to a boil over high heat, then cover and reduce to a simmer for about 45 minutes, until the vegetables are fork-tender.",
+    "Meanwhile, cook the pastina according to package directions, drain, toss with the butter and set aside.",
+    "Remove the vegetables from the pot and transfer to a blender with the bouillon and 2 ladles of broth.",
+    "Blend until completely smooth.",
+    "Stir the vegetable puree back into the remaining broth.",
+    "Preheat the broiler to high.",
+    "Divide the pastina among oven-safe bowls and ladle the soup over the top.",
+    "Pile freshly grated Parmesan over each bowl.",
+    "Set the bowls on a baking sheet and broil for 2-3 minutes, until the cheese is golden and bubbly.",
+    "Finish with cracked black pepper and serve hot."
+  ],
+  "tips": [
+    "Use vegetable broth and vegetable bouillon to make it vegetarian.",
+    "Cook the pastina separately and keep it apart from the soup so it doesn't absorb all the broth; combine in bowls just before broiling.",
+    "Watch the bowls closely under the broiler, since the cheese goes from golden to burnt quickly."
+  ],
+  "creator": "Courtney (@courtmakeshome)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DgqjoN5uIsK/?knvt=MTlhZjAxNmdtcGw4aA==",
+  "source_url_normalized": "https://instagram.com/reel/DgqjoN5uIsK",
+  "submitted_url": "https://www.instagram.com/reel/DgqjoN5uIsK/?knvt=MTlhZjAxNmdtcGw4aA==",
+  "added_by": "Chris",
+  "added_at": "2026-12-19T13:59:27+00:00",
+  "cover": "media/0383-broiled-parmesan-pastina-soup-with-pureed-vegetabl.jpg",
+  "qr": "media/0383-broiled-parmesan-pastina-soup-with-pureed-vegetabl-qr.svg"
+}
