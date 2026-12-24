@@ -1,0 +1,48 @@
+{
+  "id": "0384-classic-roman-spaghetti-carbonara",
+  "seq": 384,
+  "title": "Classic Roman Spaghetti Carbonara",
+  "description": "A true Roman carbonara made with crispy guanciale, rich egg yolks, a blend of Parmigiano Reggiano and Pecorino Romano, and plenty of black pepper, with no cream needed. Silky, glossy and deeply savory, just like in Rome.",
+  "category": "Pasta & Noodles",
+  "servings": "2",
+  "prep_time": "15 min",
+  "cook_time": "20 min",
+  "ingredients": [
+    {
+      "section": "",
+      "items": [
+        "100 g (~3.5 oz) guanciale, cleaned and cut into small strips",
+        "4 large egg yolks",
+        "100 g (~3.5 oz) Parmigiano Reggiano and Pecorino Romano blend, finely grated, plus extra for serving",
+        "~1 tsp freshly ground black pepper, coarse, plus extra for serving",
+        "~7 oz spaghetti",
+        "~1 tsp salt, for the pasta water"
+      ]
+    }
+  ],
+  "steps": [
+    "Trim the guanciale, slice it, and cut it into small strips (about 50 g per person).",
+    "Place the grated cheese blend in a mixing bowl and add the egg yolks (2 per person).",
+    "Add a generous amount of coarse black pepper and mix into a thick paste; set aside.",
+    "Put the guanciale in a cold pan with no oil and cook over medium heat until crispy like french fries, about 8 to 10 minutes.",
+    "Remove the guanciale from the pan, leaving the rendered fat behind.",
+    "Stir a little of the guanciale fat into the egg and cheese mixture.",
+    "Bring a pot of water to a boil, add just a little salt, and cook the spaghetti until al dente.",
+    "While the pasta cooks, warm the bowl of egg mixture briefly over the pot of hot water so it is not cold.",
+    "Transfer the cooked spaghetti to the pan with the guanciale fat, add a splash of pasta water, and toss.",
+    "Add some of the crispy guanciale to the pasta, saving the rest for topping.",
+    "Off the heat, add the pasta to the bowl with the egg mixture and toss to coat.",
+    "Add pasta water a little at a time, mixing until the sauce is creamy and glossy.",
+    "Plate the pasta and top with grated Pecorino Romano, black pepper and the remaining guanciale."
+  ],
+  "tips": [],
+  "creator": "bortipastabar",
+  "platform": "TikTok",
+  "source_url": "https://www.tiktok.com/@bortipastabar/video/7704054374275779870?_r=1&_t=ZT-9CV5LVXyGv0",
+  "source_url_normalized": "https://tiktok.com/t/ZT5TESL8J",
+  "submitted_url": "https://www.tiktok.com/t/ZT5TESL8J/",
+  "added_by": "Chris",
+  "added_at": "2026-12-24T17:43:13+00:00",
+  "cover": "media/0384-classic-roman-spaghetti-carbonara.jpg",
+  "qr": "media/0384-classic-roman-spaghetti-carbonara-qr.svg"
+}
