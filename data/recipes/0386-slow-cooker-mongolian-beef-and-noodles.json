@@ -1,0 +1,77 @@
+{
+  "id": "0386-slow-cooker-mongolian-beef-and-noodles",
+  "seq": 386,
+  "title": "Slow Cooker Mongolian Beef and Noodles",
+  "description": "Tender, thinly sliced chuck roast slow-cooks in a sweet and savory garlic-ginger soy sauce, then gets tossed with chewy noodles and green onions. It's an easy weeknight crockpot dinner that tastes like takeout.",
+  "category": "Beef, Pork & Lamb",
+  "servings": "6",
+  "prep_time": "20 min",
+  "cook_time": "4 hr 30 min",
+  "ingredients": [
+    {
+      "section": "Beef",
+      "items": [
+        "2 lbs chuck roast, thinly sliced",
+        "~2 tbsp favorite beef seasoning",
+        "2 tbsp butter",
+        "1 onion, thinly sliced"
+      ]
+    },
+    {
+      "section": "Sauce",
+      "items": [
+        "1 cup low-sodium beef broth, divided",
+        "1/2 cup low-sodium soy sauce (shoyu)",
+        "1/2 cup brown sugar",
+        "2 tbsp minced garlic",
+        "1 tbsp grated ginger",
+        "2 tbsp sesame oil",
+        "2 tbsp rice vinegar",
+        "1 tsp black pepper"
+      ]
+    },
+    {
+      "section": "Slurry",
+      "items": [
+        "3 tbsp cornstarch",
+        "3 tbsp cold water"
+      ]
+    },
+    {
+      "section": "Noodles and Garnish",
+      "items": [
+        "12 oz precooked noodles (such as yakisoba or lo mein)",
+        "~4 green onions, cut into 1-inch pieces, plus more thinly sliced for garnish",
+        "~1 tsp sesame seeds",
+        "chili crisp, to taste"
+      ]
+    }
+  ],
+  "steps": [
+    "Season the sliced beef on all sides with your favorite beef seasoning.",
+    "Melt the butter in a skillet over high heat and sear the beef in batches for 1–2 minutes per side, until browned.",
+    "Layer the sliced onion in the bottom of the crockpot and add the seared beef on top.",
+    "Deglaze the skillet with a splash of the beef broth, scrape up the browned bits, and pour everything into the crockpot.",
+    "Add the remaining broth, soy sauce, brown sugar, garlic, ginger, sesame oil, rice vinegar, and black pepper, and stir to combine.",
+    "Cover and cook on LOW for 4–5 hours or HIGH for 2 1/2–3 1/2 hours, until the beef is tender.",
+    "Turn the crockpot to HIGH. Whisk the cornstarch with the cold water until smooth.",
+    "Slowly pour the slurry into the crockpot while stirring, then cover and cook on HIGH for 10–15 minutes, until the sauce is thick and glossy.",
+    "Loosen the noodles under hot water and drain.",
+    "Add the noodles and 1-inch green onion pieces to the crockpot, toss to coat, and cook 5–10 minutes until heated through.",
+    "Garnish with sesame seeds, sliced green onions, and chili crisp, and serve right away."
+  ],
+  "tips": [
+    "Check the beef early for tenderness, especially when cooking on HIGH.",
+    "Make sure the crockpot is on HIGH before adding the cornstarch slurry so the sauce thickens properly.",
+    "Serve immediately while the noodles are still saucy; they soak up sauce as they sit."
+  ],
+  "creator": "Stephen Kina (406_bbq)",
+  "platform": "Instagram",
+  "source_url": "https://www.instagram.com/reel/DgvLfb7BP7O/?knvt=MWJ0bGo1M21mZDFieA==",
+  "source_url_normalized": "https://instagram.com/reel/DgvLfb7BP7O",
+  "submitted_url": "https://www.instagram.com/reel/DgvLfb7BP7O/?knvt=MWJ0bGo1M21mZDFieA==",
+  "added_by": "Mary",
+  "added_at": "2026-12-27T14:59:58+00:00",
+  "cover": "media/0386-slow-cooker-mongolian-beef-and-noodles.jpg",
+  "qr": "media/0386-slow-cooker-mongolian-beef-and-noodles-qr.svg"
+}
