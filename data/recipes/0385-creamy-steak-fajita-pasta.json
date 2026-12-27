@@ -1,0 +1,69 @@
+{
+  "id": "0385-creamy-steak-fajita-pasta",
+  "seq": 385,
+  "title": "Creamy Steak Fajita Pasta",
+  "description": "Seared, fajita-spiced steak sits on bow-tie pasta tossed in a creamy, cheesy sauce with sautéed peppers and onions. It's a cozy, satisfying weeknight dinner with all the flavor of sizzling fajitas.",
+  "category": "Pasta & Noodles",
+  "servings": "4",
+  "prep_time": "15 min",
+  "cook_time": "25 min",
+  "ingredients": [
+    {
+      "section": "Steak",
+      "items": [
+        "~1 lb sirloin or ribeye steak",
+        "~1 tbsp fajita seasoning",
+        "~1 tbsp olive oil",
+        "~2 tbsp butter"
+      ]
+    },
+    {
+      "section": "Pasta",
+      "items": [
+        "~12 oz farfalle (bow-tie) pasta",
+        "~1 tbsp olive oil",
+        "1 onion, thinly sliced",
+        "1 red bell pepper, sliced",
+        "1 yellow bell pepper, sliced",
+        "1 green bell pepper, sliced",
+        "~2 tbsp fajita seasoning",
+        "~2 cloves garlic, minced",
+        "~1/2 cup salsa or chipotle paste",
+        "~1 cup heavy cream",
+        "~1/2 cup pasta water",
+        "~1 cup shredded Monterey Jack or cheddar cheese",
+        "Salt and pepper, to taste",
+        "~2 tbsp fresh cilantro, chopped, for garnish"
+      ]
+    }
+  ],
+  "steps": [
+    "Cook the pasta in salted boiling water until al dente, reserving about 1/2 cup pasta water before draining.",
+    "Rub the steak all over with fajita seasoning.",
+    "Heat oil in a large skillet over medium-high heat and sear the steak 3-4 minutes per side.",
+    "Add butter to the pan and baste the steak with the foaming butter for about 1 minute.",
+    "Remove the steak and let it rest for 5-10 minutes.",
+    "In the same pan over medium heat, sauté the onion for 2-3 minutes until softened.",
+    "Add the bell peppers, fajita seasoning and garlic and cook 4-5 minutes until the vegetables are tender.",
+    "Stir in the salsa and cook for 1 minute.",
+    "Pour in the cream and a splash of pasta water and simmer for 2-3 minutes.",
+    "Add the shredded cheese and stir until melted and creamy.",
+    "Add the cooked pasta and toss until well coated, adding more pasta water if needed; season with salt and pepper.",
+    "Cut the rested steak into bite-size cubes.",
+    "Divide the pasta among bowls, top with steak and sprinkle with cilantro."
+  ],
+  "tips": [
+    "Rest the steak before cutting so it stays juicy and pink in the middle.",
+    "Use pasta water to loosen the sauce to a silky consistency.",
+    "Any short pasta such as rigatoni works in place of bow ties."
+  ],
+  "creator": "Holly Dingwall",
+  "platform": "Facebook",
+  "source_url": "https://m.facebook.com/watch/?v=1097779939838702&_rdr",
+  "source_url_normalized": "https://facebook.com/share/r/1CnJfU1Sr8",
+  "submitted_url": "https://www.facebook.com/share/r/1CnJfU1Sr8/?mibextid=wwXIfr",
+  "added_by": "Mary",
+  "added_at": "2026-12-27T14:43:17+00:00",
+  "cover": "media/0385-creamy-steak-fajita-pasta.jpg",
+  "qr": "media/0385-creamy-steak-fajita-pasta-qr.svg"
+}
