@@ -68,5 +68,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame: a freshly baked cheesy dill sourdough loaf on a wooden board, well lit and in focus, with attractive scoring and melted cheese. The loaf runs past the left and right edges, which slightly ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.01,
+      "right": 0.99,
+      "bottom": 0.99
+    },
+    "notes": "A golden, flour-dusted cheesy dill sourdough loaf with decorative scoring sits on a wooden board, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

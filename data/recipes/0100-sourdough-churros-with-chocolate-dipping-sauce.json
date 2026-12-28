@@ -78,5 +78,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Sugar-coated twisted churros are piled around a jar of chocolate sauce being poured. The frame is sharp, well lit and appetizing. The title text overlay sits at the top, so cropping from about 27% dow",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Sugar-coated twisted churros surround a glass jar of chocolate sauce being poured, with no people or text visible."
+  },
+  "photo_ok": true
 }

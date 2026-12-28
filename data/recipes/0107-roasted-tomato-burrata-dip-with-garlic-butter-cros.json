@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available, and the finished dish is clearly the subject: a white baking dish of roasted cherry tomatoes, melted burrata, herbs and golden oil, sharp and well lit. A hand dipping a crostini ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.85
+    },
+    "notes": "A baked burrata and roasted cherry tomato dip in a white dish, with a crostini dipping into it at the top and a sliver of pink at the top edge, and no people or text visible."
+  },
+  "photo_ok": true
 }

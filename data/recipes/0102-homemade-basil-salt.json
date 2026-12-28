@@ -43,5 +43,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "No plated finished basil salt appears; frame 17 is the sharpest, brightest view of the vivid green salt, though it sits in a food processor bowl with the blade hub at the center. The finished dried sa",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.03,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Bright green basil salt mixture fills a food processor bowl around the blade hub, with no people or text visible."
+  },
+  "photo_ok": true
 }

@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 24 shows the finished spaghetti, topped with chili crisp and parmesan, filling the lower frame in a close, sharp shot. Cropped to the pan, it is the clearest finished-dish image. The crop is wid",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.48,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "Spaghetti with parmesan and chili crisp in a stainless pan is the main subject, but a man's lower face and grey hoodie (brand logo on clothing, not a caption) are visible behind it."
+  },
+  "photo_ok": false
 }

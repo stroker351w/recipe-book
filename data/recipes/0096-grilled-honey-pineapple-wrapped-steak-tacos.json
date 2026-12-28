@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 21 shows the finished pineapple-wrapped steak just off the grill. It is sharply focused and well lit, with a glistening crust and a peek of caramelized pineapple. Cropped tightly, it leaves out ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.11,
+      "top": 0.01,
+      "right": 0.9,
+      "bottom": 1.0
+    },
+    "notes": "A vertical spit of charred, red-seasoned meat topped with a pineapple chunk sits on a grill, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

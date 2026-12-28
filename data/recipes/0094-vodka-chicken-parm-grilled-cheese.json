@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame: an appetizing, sharp, warmly lit close-up of the grilled cheese showing the melted cheese and chicken cross-section. It loses points because hands with long nails grip the sandwich at the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A close-up of a grilled cheese sandwich with chicken parm, melted cheese and a parmesan-herb crust, held by hands with manicured nails, with no people or text visible."
+  },
+  "photo_ok": true
 }

@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of the finished caprese toast, layered with blistered tomatoes, pesto, stracciatella and prosciutto under a balsamic drizzle. It is sharp, vibrant and well lit on a wooden board. Some balsami",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.08,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Close-up of toast topped with prosciutto, creamy cheese, pesto, roasted cherry tomatoes and balsamic glaze on a wooden board, with no people or text visible."
+  },
+  "photo_ok": true
 }

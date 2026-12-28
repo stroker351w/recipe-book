@@ -54,5 +54,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 26 is a close-up of the finished dessert, a cup of ice cream topped with cookie crumbles. It is in focus, well lit and fills much of the frame. Downsides: a hand holds the cup, a straw sticks ou",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.01,
+      "top": 0.08,
+      "right": 0.99,
+      "bottom": 0.93
+    },
+    "notes": "A hand holds a paper cup of vanilla ice cream topped with crushed chocolate cookie pieces and a metal straw, with no burned-in text; there is a blurred figure at the left edge, but it is too indistinct to count as a person."
+  },
+  "photo_ok": true
 }

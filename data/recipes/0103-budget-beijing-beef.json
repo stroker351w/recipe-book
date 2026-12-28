@@ -83,5 +83,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 31 is the only frame showing the finished Beijing beef plated, in a decorative blue-and-white bowl topped with sesame seeds. It is sharp and well lit. However, the bowl is held in a hand, a sesa",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.08,
+      "top": 0.22,
+      "right": 0.93,
+      "bottom": 0.78
+    },
+    "notes": "A blue-and-white wave-pattern bowl of sesame-topped Beijing beef is held in a hand, and a person's dark apron and torso are visible in the upper right, with no burned-in text."
+  },
+  "photo_ok": false
 }

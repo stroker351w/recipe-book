@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 32 shows the plated mandu rice dome close up, sharp and well lit, with scallion garnish and no text overlay. After cropping to the plate, only the hands holding it remain at the edges. Frames 3 ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.18,
+      "top": 0.3,
+      "right": 0.87,
+      "bottom": 0.66
+    },
+    "notes": "A dome of mandu rice topped with scallions sits on a dark plate held by a child whose face and striped shirt are visible behind it, with no burned-in text."
+  },
+  "photo_ok": false
 }

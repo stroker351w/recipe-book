@@ -72,5 +72,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 26 shows the finished, juicy discada simmering in the plow disc from overhead. It is in focus and well lit, and no faces are visible. A spatula, a hand and a caption sit low in the frame, and th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "You want it to be juicy.",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.79
+    },
+    "notes": "Diced mixed meat and peppers simmering in a saucy disc with a slotted spatula, captioned 'You want it to be juicy.' with no people visible."
+  },
+  "photo_ok": false
 }

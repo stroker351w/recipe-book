@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available. It shows the finished creamy lemon ricotta pasta with spinach, basil, cheese shavings and a lemon wedge, plated in a white bowl. The pasta is in sharp focus and lit by bright nat",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.12,
+      "top": 0.19,
+      "right": 0.89,
+      "bottom": 0.7
+    },
+    "notes": "A white bowl of creamy fusilli with spinach, shaved cheese and a lemon slice, held by a hand at the left edge, with no burned-in text visible."
+  },
+  "photo_ok": true
 }

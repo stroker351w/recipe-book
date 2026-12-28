@@ -69,5 +69,19 @@
   "added_at": "2026-12-18T19:08:36+00:00",
   "cover": "media/0099-crispy-chicken-cutlets-with-blistered-tomatoes-bas.jpg",
   "qr": "media/0099-crispy-chicken-cutlets-with-blistered-tomatoes-bas-qr.svg",
-  "cover_checked": "web"
+  "cover_checked": "web",
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.04,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Crispy breaded chicken cutlets topped with burrata, blistered cherry tomatoes, basil and balsamic fill a gray platter, with no people or text visible."
+  },
+  "photo_ok": true
 }
