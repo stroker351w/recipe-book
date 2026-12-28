@@ -51,7 +51,13 @@ h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; }
 .divider h1 { font-size: 34pt; margin: 0; }
 .divider p { color: #7a6d63; }
 .photo { page: photo; break-before: left; position: relative; width: 8.75in; height: 11.25in; }
-.photo img { width: 8.75in; height: 11.25in; object-fit: cover; display: block; }
+.photo img.bg { width: 8.75in; height: 11.25in; object-fit: cover; display: block; }
+/* QR badge on the photo page, inside Lulu's 0.5 in safety margin (0.125 bleed + 0.6 in) */
+.badge { position: absolute; left: 0.725in; bottom: 0.725in; background: #fffaf3; border-radius: 0.08in;
+         padding: 0.1in 0.14in 0.1in 0.1in; display: flex; align-items: center; gap: 9pt;
+         font: 8pt/1.4 Inter, sans-serif; color: #5a4e45; max-width: 3.6in; }
+.badge img { width: 0.95in; height: 0.95in; display: block; }
+.badge b { display: block; font: 600 8.5pt Inter, sans-serif; color: #2b2420; }
 .recipe { break-before: right; }
 .recipe .cat { font: 600 8pt Inter; letter-spacing: .12em; text-transform: uppercase; color: #b5532c; }
 .recipe h1 { font-size: 25pt; line-height: 1.1; margin: 4pt 0 6pt; }
@@ -92,7 +98,8 @@ def recipe_html(r, root):
     if r.get("added_by"):
         who += f" · shared by {escape(r['added_by'])}"
     return f"""
-<section class="photo"><img src="{root}/{r['cover']}"></section>
+<section class="photo"><img class="bg" src="{root}/{r['cover']}">
+  <div class="badge"><img src="{root}/{r['qr']}"><div><b>Scan to watch the original video</b>{who}</div></div></section>
 <section class="recipe" id="r-{r['id']}">
   <div class="cat">{escape(r['category'])}</div>
   <h1>{escape(r['title'])}</h1>
@@ -102,7 +109,6 @@ def recipe_html(r, root):
     <div class="ing"><h2>Ingredients</h2>{ing}</div>
     <div class="steps"><h2>Instructions</h2><ol>{steps}</ol>{tips}</div>
   </div>
-  <div class="src"><img src="{root}/{r['qr']}"><div>Scan to watch the original video<br>{who}</div></div>
 </section>"""
 
 
