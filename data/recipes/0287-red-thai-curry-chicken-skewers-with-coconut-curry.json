@@ -1,12 +1,12 @@
 {
   "id": "0287-red-thai-curry-chicken-skewers-with-coconut-curry",
   "seq": 287,
-  "title": "Red Thai Curry Chicken Skewers with Coconut Curry Sauce",
-  "description": "Juicy chicken thighs marinated in red Thai curry paste and yogurt, air-fried until charred and served over jasmine rice with a crunchy lime-dressed salad. A creamy coconut red curry sauce ties it all together for an easy, vibrant summer dinner.",
+  "title": "Red Thai Curry Chicken Skewers with Coconut Sauce",
+  "description": "Juicy chicken thighs marinated in red Thai curry paste and yogurt, air-fried until lightly charred and served over jasmine rice with crisp cucumber, lime-dressed carrot and a creamy coconut red curry sauce. A bright, easy summer dinner that comes together in no time.",
   "category": "Chicken & Poultry",
   "servings": "2",
   "prep_time": "15 min",
-  "cook_time": "15 min",
+  "cook_time": "20 min",
   "ingredients": [
     {
       "section": "Chicken Skewers",
@@ -14,8 +14,8 @@
         "10.5 oz boneless, skinless chicken thighs, cut into large chunks",
         "3 1/2 tbsp nonfat Greek yogurt",
         "2 tbsp red Thai curry paste",
-        "1 tsp garlic purée",
-        "1 tsp ginger purée",
+        "1 tsp garlic paste",
+        "1 tsp ginger paste",
         "Juice of 1/2 lime"
       ]
     },
@@ -36,18 +36,30 @@
         "1 (8.8 oz) pouch microwave jasmine rice",
         "1/2 cucumber, diced",
         "1 medium carrot, julienned or ribboned",
-        "Juice of 1/2 lime",
+        "Juice of 1/2 lime, plus wedges for serving",
         "1 pinch salt",
-        "2-3 sprigs fresh cilantro, chopped",
-        "Lime wedges, for serving"
+        "2-3 sprigs fresh cilantro, chopped"
       ]
     }
   ],
-  "steps": [],
+  "steps": [
+    "Combine the chicken, yogurt, curry paste, garlic, ginger and lime juice in a bowl and mix well.",
+    "Cover and marinate for at least 30 minutes, or overnight in the fridge.",
+    "Thread the chicken onto skewers.",
+    "Air fry at 400°F for 12-14 minutes, turning halfway, until lightly charred and cooked through.",
+    "While the chicken cooks, toss the carrot with the lime juice and a pinch of salt and set aside.",
+    "Heat the jasmine rice according to the package instructions.",
+    "Cook the curry paste in a small saucepan over medium heat for 1 minute.",
+    "Add the honey, soy sauce and fish sauce and cook for 30 seconds more.",
+    "Stir in the coconut milk and simmer until smooth and slightly thickened.",
+    "Remove the sauce from the heat and stir in the lime juice.",
+    "Divide the rice between two bowls and arrange the cucumber and carrot alongside.",
+    "Lay the skewers over the rice, drizzle with the sauce, and finish with cilantro and an extra squeeze of lime."
+  ],
   "tips": [
-    "Swap the chicken thighs for chicken breast for a lower-calorie, higher-protein version.",
-    "Marinate the chicken overnight for the deepest flavor.",
-    "The chicken is done when lightly charred on the edges and cooked through."
+    "Chicken breast can replace thighs for a leaner, higher-protein version.",
+    "Marinate overnight for the most flavorful chicken.",
+    "Prawn crackers or tortilla chips make a crunchy side, as shown in the video."
   ],
   "creator": "Alex's Kitchen Bangers",
   "platform": "Facebook",
