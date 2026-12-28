@@ -43,6 +43,7 @@
   "cover": "media/0075-strawberry-jam-jar-margarita.jpg",
   "qr": "media/0075-strawberry-jam-jar-margarita-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 15 is a close-up of the finished jar margarita. It is in sharp focus and well lit, with a salt and lime-zest rim, ice and a pink drink against a soft pink background, and no person dominates the"
+  "cover_score": 5,
+  "cover_note": "Only one frame is available. It shows the finished strawberry jam margarita, close up and well lit, with a salt-and-lime rim and ice. The crop can't avoid the large caption across the lower glass, and",
+  "cover_cropped": true
 }

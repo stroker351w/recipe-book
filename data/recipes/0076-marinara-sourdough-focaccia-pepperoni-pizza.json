@@ -56,6 +56,7 @@
   "cover": "media/0076-marinara-sourdough-focaccia-pepperoni-pizza.jpg",
   "qr": "media/0076-marinara-sourdough-focaccia-pepperoni-pizza-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 20 is a full-frame close-up of the finished, baked pepperoni deep-dish pizza: browned, bubbly cheese and crisped pepperoni, in focus and well lit, with no person in the shot. It is held back by "
+  "cover_score": 5,
+  "cover_note": "The only frame is a close-up of the finished pepperoni focaccia pizza. It is fresh out of the oven, with bubbly browned cheese and crisped pepperoni, and it is well lit and appetizing. The pizza fills",
+  "cover_cropped": true
 }

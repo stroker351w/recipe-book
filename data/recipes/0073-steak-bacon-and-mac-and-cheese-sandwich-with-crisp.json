@@ -84,6 +84,7 @@
   "cover": "media/0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp.jpg",
   "qr": "media/0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 18 shows the assembled open-faced sandwich clearly: sliced medium-rare steak, crispy bacon and saucy mac and cheese on a glossy challah base, in sharp focus on a wooden board with bright natural"
+  "cover_score": 5,
+  "cover_note": "Only frame available. The open-faced sandwich of sliced steak, bacon and mac and cheese on a brioche bun is sharp, well lit and appetizing on a wooden board. It is still mid-assembly, though: there is",
+  "cover_cropped": true
 }
