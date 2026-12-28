@@ -82,5 +82,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 0 shows the fully finished bowl (chips, lettuce, garnished sour cream, guacamole, glazed sliced chicken, rice, corn) sharp and well lit with no hands or utensils in the way. The caption sits at ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "HOT HONEY CHICKEN BURRITO BOWLS",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.24,
+      "right": 0.99,
+      "bottom": 0.96
+    },
+    "notes": "A burrito bowl of sliced charred chicken, corn, sweet potato, rice, guacamole, lettuce and tortilla chips fills the frame, with a second bowl behind it and only a fingertip visible at the right edge."
+  },
+  "photo_ok": false
 }

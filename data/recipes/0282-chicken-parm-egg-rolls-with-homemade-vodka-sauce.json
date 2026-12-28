@@ -79,5 +79,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 27 shows the finished fried egg rolls neatly plated on a wooden board with two cups of vodka sauce. It is well lit and in focus, with no hands, faces or text. Frames 28 and 29 are appetizing too",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.98,
+      "bottom": 0.96
+    },
+    "notes": "Golden fried egg rolls on a wooden board with two cups of orange sauce, no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

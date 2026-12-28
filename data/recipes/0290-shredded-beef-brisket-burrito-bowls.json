@@ -86,5 +86,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 0 shows the fully garnished burrito bowl, with rice, guacamole, pico de gallo, lime, shredded brisket and garlic flatbread. It is sharp, well lit and has no hands in view. The front bowl is the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "BEEF BRISKET BURRITO BOWLS",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.19,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "A burrito bowl of Spanish rice, shredded brisket, pico de gallo, guacamole, lime and flatbread wedges, with a burned-in title caption across the top of the dish."
+  },
+  "photo_ok": false
 }

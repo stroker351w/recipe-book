@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Plated portion of the cheesy orzo bake in a blue speckled bowl, sharp, well lit and appetizing with a parmesan garnish and the pan softly in the background. There is slight motion from the falling che",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.16,
+      "right": 1.0,
+      "bottom": 0.93
+    },
+    "notes": "A cheesy baked orzo bolognese topped with grated cheese sits in a blue speckled bowl, with no people or text visible."
+  },
+  "photo_ok": true
 }

@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 4 shows the finished rigatoni plated in a white bowl with parmesan and parsley, sharp and warmly lit, and it has no caption overlay. A forkful lifted toward the camera adds appeal. Frame 2 is si",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.9
+    },
+    "notes": "Close-up of creamy sausage rigatoni in a white bowl with a forkful lifted, with no people or text visible."
+  },
+  "photo_ok": true
 }

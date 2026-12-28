@@ -43,5 +43,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 0 shows the finished fermented garlic honey jar, inverted, in sharp focus with warm light and no hands. The jar's interior sits below the caption, so cropping to the jar body leaves the text out",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.08,
+      "top": 0.0,
+      "right": 0.92,
+      "bottom": 0.95
+    },
+    "notes": "An upside-down glass jar of peeled garlic cloves submerged in honey sits on a light surface, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

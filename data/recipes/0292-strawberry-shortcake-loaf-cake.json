@@ -60,5 +60,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 0 shows the finished strawberry loaf cake in full, with nothing in front of it. The golden crust is dusted with powdered sugar and the split top is filled with glossy strawberries. The shot is s",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.21,
+      "top": 0.0,
+      "right": 0.83,
+      "bottom": 1.0
+    },
+    "notes": "Top-down shot of a sugar-dusted strawberry-filled loaf cake on marble with no people or text visible."
+  },
+  "photo_ok": true
 }

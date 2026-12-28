@@ -89,5 +89,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 2 shows the plated creamy sausage rigatoni in a dark bowl, sharp and well lit, with fresh herbs visible and no text overlay. A fork lifts a bite, which adds appeal. The crop holds the bowl and t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.08,
+      "top": 0.2,
+      "right": 0.98,
+      "bottom": 0.8
+    },
+    "notes": "Creamy sausage rigatoni in a dark bowl lifted with a fork, only fingertips visible at the edges and no burned-in text."
+  },
+  "photo_ok": true
 }

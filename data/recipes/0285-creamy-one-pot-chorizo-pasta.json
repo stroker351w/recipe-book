@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 29 shows the finished plated pasta in sharp focus with good light and visible chorizo and Parmesan, and no hands or fork. Frame 0 has chives too, but the fork and fingertips would intrude. The c",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "add some sliced courgettes in",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.07,
+      "right": 1.0,
+      "bottom": 0.74
+    },
+    "notes": "A plate of creamy chorizo pasta fills the frame with a burned-in subtitle near the bottom, so the box stops above the caption and does not fully contain the plate's lower portion."
+  },
+  "photo_ok": false
 }

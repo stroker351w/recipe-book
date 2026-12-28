@@ -87,5 +87,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 23 is a clean overhead shot of the finished one-pan tandoori chicken on golden vegetable rice. It is sharp, well lit and colorful, with no text, hands or motion blur. Frame 0 is similar but has ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0,
+      "top": 0,
+      "right": 1,
+      "bottom": 1
+    },
+    "notes": "Close-up of charred tandoori chicken pieces on yellow rice with herbs fills the whole frame, with no people or text visible."
+  },
+  "photo_ok": true
 }

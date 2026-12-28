@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 9,
   "cover_note": "Frame 31 shows the fully plated bowl with sauced, cilantro-garnished skewers over rice, carrot ribbons, cucumber, crackers and a dip. It has no hands and no text, is sharp and well lit, and looks very",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.2,
+      "right": 1.0,
+      "bottom": 0.86
+    },
+    "notes": "A bowl of glazed chicken skewers over rice with cucumber, carrot ribbons, crackers and dipping sauce, with a second bowl behind it; no people or burned-in text are visible."
+  },
+  "photo_ok": true
 }
