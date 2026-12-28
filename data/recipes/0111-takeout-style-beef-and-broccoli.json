@@ -76,5 +76,6 @@
   "qr": "media/0111-takeout-style-beef-and-broccoli-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 31 is the only shot of the finished dish: a bowl of glossy beef and broccoli with sesame seeds, in focus and well lit. Cropping to the bowl removes the host's face, though part of his hand under"
+  "cover_note": "Frame 31 is the only shot of the finished dish: a bowl of glossy beef and broccoli with sesame seeds, in focus and well lit. Cropping to the bowl removes the host's face, though part of his hand under",
+  "cover_cropped": true
 }

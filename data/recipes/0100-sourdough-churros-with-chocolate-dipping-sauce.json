@@ -76,6 +76,7 @@
   "cover": "media/0100-sourdough-churros-with-chocolate-dipping-sauce.jpg",
   "qr": "media/0100-sourdough-churros-with-chocolate-dipping-sauce-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 0 shows the finished churros, sugar-coated and arranged on parchment, with chocolate sauce pouring into a jar. It is well lit, in focus and appetizing. The title text overlay near the top lowers"
+  "cover_score": 8,
+  "cover_note": "Sugar-coated twisted churros are piled around a jar of chocolate sauce being poured. The frame is sharp, well lit and appetizing. The title text overlay sits at the top, so cropping from about 27% dow",
+  "cover_cropped": true
 }
