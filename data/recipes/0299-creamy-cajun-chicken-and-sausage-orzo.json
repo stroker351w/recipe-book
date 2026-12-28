@@ -60,5 +60,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Finished orzo in the skillet with a cheesy scoop lifted on a spatula. It is in focus, well lit and has no text overlay. Frame 0 has a nicer close-up but carries a large caption across the food, and fr",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.03,
+      "right": 1.0,
+      "bottom": 0.9
+    },
+    "notes": "A white skillet of creamy Cajun orzo with chicken and sausage, with a wooden spoon lifting a cheesy scoop; no people or text visible."
+  },
+  "photo_ok": true
 }

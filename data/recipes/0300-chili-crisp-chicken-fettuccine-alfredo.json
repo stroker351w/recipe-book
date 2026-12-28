@@ -79,5 +79,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 0 shows the finished chili crisp chicken fettuccine in the pan, overhead, sharp and well lit, with no hands and no motion. Sliced chicken, garnish and chili crisp are all visible. The caption si",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.01,
+      "top": 0.05,
+      "right": 0.99,
+      "bottom": 0.93
+    },
+    "notes": "Overhead shot of creamy orange fettuccine with sliced seared chicken in a gray skillet, with no people or text visible."
+  },
+  "photo_ok": true
 }

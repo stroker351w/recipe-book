@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 2 is a close, well-lit, in-focus shot of the finished creamy lemon chicken orzo, garnished with lemon slices and parsley, and has no hands or people. The pan fills the frame, which suits a full-",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "EP 2 | HEALTHY DINNER SERIES Lemon Chicken Orzo",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.6,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy lemon chicken orzo with spinach, parsley, lemon slices and a wooden spoon; a burned-in caption crosses the middle, so the box covers the clean lower portion of the dish."
+  },
+  "photo_ok": false
 }

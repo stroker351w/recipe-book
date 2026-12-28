@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 28 shows the finished jack-o'-lantern stuffed pepper plated on rice with avocado and the pepper lid. The cheese is melted and golden, the shot is in focus and well lit, and no fork blocks the di",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "spooky fall dinner",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.18,
+      "top": 0.34,
+      "right": 0.88,
+      "bottom": 0.9
+    },
+    "notes": "A jack-o'-lantern carved stuffed orange pepper with melted cheese sits on white rice in a white bowl, with only fingers touching an avocado slice at left and a clean caption at top."
+  },
+  "photo_ok": false
 }

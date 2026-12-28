@@ -95,5 +95,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 2 is a sharp, well-lit close-up of the finished wrap with crispy chicken, romaine, parmesan and dressing. The crop runs from just below the caption down to the top of the paper sleeve, so it kee",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "🥬🤍🧂",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.08,
+      "right": 1.0,
+      "bottom": 0.93
+    },
+    "notes": "A crispy chicken Caesar wrap held by a hand fills the frame; the top edge has a cut-off caption line with unreadable letters above emoji (lettuce, white heart, salt shaker), so the box starts below that text."
+  },
+  "photo_ok": false
 }

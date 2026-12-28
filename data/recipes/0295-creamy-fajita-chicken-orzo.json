@@ -68,5 +68,19 @@
   "cover_checked": "ok",
   "cover_score": 9,
   "cover_note": "Frame 29 is a close-up of the finished, plated orzo. It is topped with grilled chicken, cilantro and red peppers, sharp and warmly lit, with no people or text in the shot. The bowl fills the whole fra",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy orzo with grilled chicken pieces, cilantro, tomato and peppers, with no people or text visible."
+  },
+  "photo_ok": true
 }

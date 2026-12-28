@@ -79,5 +79,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 0 shows the finished garlic parmesan chicken bites plated on a scalloped white dish with a dipping sauce. It is sharp, well lit and has no hands in view. The crop starts just below the title cap",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.99
+    },
+    "notes": "Overhead shot of garlic parmesan chicken bites with a creamy dipping sauce on a scalloped white plate, with no people or text visible."
+  },
+  "photo_ok": true
 }
