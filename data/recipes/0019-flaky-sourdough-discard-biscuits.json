@@ -50,6 +50,7 @@
   "cover": "media/0019-flaky-sourdough-discard-biscuits.jpg",
   "qr": "media/0019-flaky-sourdough-discard-biscuits-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 20 is the strongest choice. It shows a finished, golden baked biscuit being pulled apart to reveal flaky layers over a decorative plate, it is in focus, and the light is warm. The hands holding "
+  "cover_score": 5,
+  "cover_note": "Only frame; a flaky biscuit being pulled apart, showing appealing layers, in focus and well lit. Hands dominate the frame and the biscuit isn't plated, but a tight crop on the biscuit makes it usable,",
+  "cover_cropped": true
 }

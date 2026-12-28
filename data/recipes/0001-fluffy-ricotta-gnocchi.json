@@ -47,5 +47,6 @@
   "qr": "media/0001-fluffy-ricotta-gnocchi-qr.svg",
   "cover_checked": "ok",
   "cover_score": 4,
-  "cover_note": "No cooked, plated gnocchi appears in any frame; the video ends at the raw, cut gnocchi stage. Frame 32 is the cleanest and sharpest shot of the finished gnocchi pieces neatly arranged on a floured boa"
+  "cover_note": "No cooked, plated gnocchi appears in any frame; the video ends at the raw, cut gnocchi stage. Frame 32 is the cleanest and sharpest shot of the finished gnocchi pieces neatly arranged on a floured boa",
+  "cover_cropped": true
 }

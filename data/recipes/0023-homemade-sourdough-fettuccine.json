@@ -45,5 +45,6 @@
   "qr": "media/0023-homemade-sourdough-fettuccine-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 22 is a close-up of finished fresh fettuccine nests. The pasta fills the frame, is sharp and evenly lit, and has no hands, text or appliances in view. It is the strongest candidate, though the p"
+  "cover_note": "The only frame is a sharp, well-lit close-up of fresh homemade fettuccine nests on a granite counter, with no people, text or blur. The pasta is uncooked and unplated, so it reads as a finished-pasta ",
+  "cover_cropped": true
 }

@@ -49,5 +49,8 @@
   "added_at": "2026-12-18T18:33:03+00:00",
   "cover": "media/0005-classic-homemade-sourdough-boule.jpg",
   "qr": "media/0005-classic-homemade-sourdough-boule-qr.svg",
-  "cover_checked": "video unavailable"
+  "cover_checked": "video unavailable",
+  "cover_cropped": true,
+  "cover_score": 3,
+  "cover_note": "Only one frame is available. The sourdough boule is well lit and in focus on a wooden board, but it is mid-slice: a hand and knife cover much of the loaf, and a large caption is printed across the cen"
 }

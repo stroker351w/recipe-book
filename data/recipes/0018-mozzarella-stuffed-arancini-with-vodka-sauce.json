@@ -72,5 +72,6 @@
   "qr": "media/0018-mozzarella-stuffed-arancini-with-vodka-sauce-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 0 is the only shot of the finished dish plated: three golden, crispy arancini on vodka sauce with spinach, on a white plate with a blue rim, sharp and well lit. It loses points because a large h"
+  "cover_note": "The only frame shows the finished dish clearly: golden, crisp arancini on vodka sauce with spinach, on a white plate with a blue rim. The food is in focus and well lit. It loses points because a large",
+  "cover_cropped": true
 }
