@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "A sharp, well-lit slice of chocolate mousse cake on a white plate, showing the glossy top, the mousse layer and the dark cake base. The clean background has no people or text. The bite missing from th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.79
+    },
+    "notes": "A slice of chocolate mousse cake with a dark sponge core sits on a white plate, with more cake pieces in the background and no people or text visible."
+  },
+  "photo_ok": true
 }

@@ -63,5 +63,19 @@
   "added_at": "2026-12-18T19:35:01+00:00",
   "cover": "media/0150-homemade-yeast-doughnuts-with-maple-glaze.jpg",
   "qr": "media/0150-homemade-yeast-doughnuts-with-maple-glaze-qr.svg",
-  "cover_checked": "web"
+  "cover_checked": "web",
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.02,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Glazed yeast doughnuts and doughnut holes cool on a wire rack over a sheet pan, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "The only frame is a close-up of the finished capellini in the pan, topped with burrata, blistered cherry tomatoes, fresh basil, olive oil and cracked pepper. It is in focus, well lit and appetizing, w",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0,
+      "top": 0,
+      "right": 1,
+      "bottom": 1
+    },
+    "notes": "Close-up of capellini with burst cherry tomatoes, burrata, basil, olive oil and black pepper filling the frame, with no people or text visible."
+  },
+  "photo_ok": true
 }

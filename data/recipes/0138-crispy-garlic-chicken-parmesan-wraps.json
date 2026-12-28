@@ -84,5 +84,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame: a sharp, well-lit close-up of the cut chicken parm wrap showing melted cheese, sauce, chicken and garlic-herb topping. It is appetizing and clearly the subject. Hands holding the wrap can'",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.06,
+      "right": 1.0,
+      "bottom": 0.95
+    },
+    "notes": "A halved chicken parmesan wrap with melted cheese, marinara, garlic and herbs is held up close by hands, with no burned-in text."
+  },
+  "photo_ok": true
 }

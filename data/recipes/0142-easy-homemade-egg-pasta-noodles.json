@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 30 shows the finished plated pasta with marinara and a breadstick, in focus and well lit. Cropping to the plate removes most of the person, though a hand and fork remain, the shirt shows in the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "this looks so fucking good",
+    "profanity": true,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.33,
+      "right": 0.92,
+      "bottom": 0.69
+    },
+    "notes": "A plate of egg pasta noodles with tomato sauce and a garlic breadstick is the clear subject, but a person's torso in a red shirt and a tattooed arm are visible, and the burned-in caption contains profanity."
+  },
+  "photo_ok": false
 }

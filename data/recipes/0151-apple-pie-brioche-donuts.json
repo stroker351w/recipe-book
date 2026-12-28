@@ -72,5 +72,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Sugared brioche donut with visible apple filling on a pretty green floral plate, well lit and in focus. A blurred hand holding a second donut sits at the top right, but it falls mostly outside the pla",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.37,
+      "top": 0.27,
+      "right": 0.93,
+      "bottom": 0.68
+    },
+    "notes": "A sugar-coated brioche donut with apple filling sits on a green floral plate; a blurred hand at the top right is not counted as a person, and no text is visible."
+  },
+  "photo_ok": true
 }

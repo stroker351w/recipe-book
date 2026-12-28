@@ -42,5 +42,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame; shows freshly baked chocolate chip cookie cups in foil tins on a sheet pan, in focus and well lit. Cropped to the center tin, it is a clear, appetizing just-out-of-the-oven shot, though th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.07,
+      "right": 0.99,
+      "bottom": 0.95
+    },
+    "notes": "A baked chocolate chip cookie in a round foil pan sits on a speckled countertop, with no people or text visible."
+  },
+  "photo_ok": true
 }

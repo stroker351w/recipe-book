@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Finished seafood paella fills the frame in sharp focus with good light, showing vivid shrimp, prawns and clams. The hands holding the pan handles sit mostly outside the crop. The pan runs off the left",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.11,
+      "right": 1.0,
+      "bottom": 0.89
+    },
+    "notes": "A pan of seafood paella with shrimp, langoustines and clams fills the frame, and only fingers holding the pan handle appear at the top left, with no burned-in text."
+  },
+  "photo_ok": true
 }

@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Only frame, and a strong overhead shot of the finished garlic bread: glossy roasted tomatoes, creamy burrata and fresh basil in bright natural light, sharp and appetizing. A hand at the top left and a",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.05,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 1.0
+    },
+    "notes": "Roasted tomato and burrata garlic bread with basil on a wooden board, with a hand holding the bread at top left and a knife cutting across it, and no burned-in text."
+  },
+  "photo_ok": true
 }

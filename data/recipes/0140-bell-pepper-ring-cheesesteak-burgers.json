@@ -48,5 +48,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 25 shows the finished burger, with its red pepper ring and melted cheese, centered on a white plate. It is sharp and evenly lit. Gloved fingertips appear at the plate edges and the burger is fai",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.15,
+      "top": 0.12,
+      "right": 0.71,
+      "bottom": 0.59
+    },
+    "notes": "A burger with a red bell pepper ring and melted cheese on a white plate; only black-gloved hands touch the plate at the edges and there is no text."
+  },
+  "photo_ok": true
 }

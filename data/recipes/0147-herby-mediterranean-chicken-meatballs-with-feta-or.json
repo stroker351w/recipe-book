@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Finished dish is clearly shown in a wide pan: browned chicken meatballs over herby orzo with feta, olives and lemon wedges. It is sharp, well lit and appetizing. Cropping to the pan removes most of th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.18,
+      "right": 1.0,
+      "bottom": 0.8
+    },
+    "notes": "A pan of orzo with browned chicken meatballs, feta, olives and lemon slices fills the frame; only fingers squeezing a lemon appear at the top, and there is no burned-in text."
+  },
+  "photo_ok": true
 }
