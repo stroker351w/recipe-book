@@ -9,7 +9,7 @@
       <h2>{{ v.title or ('Volume ' ~ v.number) }}</h2>
       {% if v.subtitle %}<p class="muted">{{ v.subtitle }}</p>{% endif %}
     </div>
-    {% if v.pdf_exists %}<a class="btn" href="{{ root }}{{ v.pdf }}">{{ 'Download print PDF' if v.frozen else 'Preview PDF (draft)' }}</a>{% endif %}
+    {% if v.pdf_exists %}<a class="btn" href="{{ root }}{{ v.pdf }}">Print PDF (inside pages)</a> <a class="btn" href="{{ root }}pdf/volume-{{ v.number }}-cover.pdf">Print PDF (cover)</a>{% endif %}
   </div>
   {% if v.foreword %}<details><summary>Read the foreword</summary>{% for para in v.foreword.split('\n\n') %}<p>{{ para }}</p>{% endfor %}</details>{% endif %}
   {% if not v.frozen %}<div class="bar"><span style="width:{{ (100 * v.recipe_ids|length / size)|round }}%"></span></div>

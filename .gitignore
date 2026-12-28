@@ -13,3 +13,7 @@ samples/
 # Private social media data exports (chat history). Never publish.
 exports/
 .DS_Store
+
+# Draft PDFs of the open volume are local previews only (BUILD_DRAFT=1)
+docs/pdf/*-draft.pdf
+docs/pdf/.qr-*

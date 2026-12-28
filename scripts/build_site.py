@@ -80,7 +80,7 @@ def build():
     if open_vol["recipe_ids"]:
         vols.append(dict(open_vol, pdf=f"pdf/volume-{open_vol['number']}-draft.pdf"))
     for v in vols:
-        v["pdf_exists"] = (DOCS / v["pdf"]).exists()
+        v["pdf_exists"] = v.get("frozen", False) and (DOCS / v["pdf"]).exists()
     write("volumes.html", "volumes.html.j2", "", page_title="Volumes", volumes=list(reversed(vols)),
           size=volumes.SIZE)
 

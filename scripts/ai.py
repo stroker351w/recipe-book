@@ -91,8 +91,9 @@ otherwise use one section with an empty section name.
 - servings/prep_time/cook_time: short strings like "4", "15 min", "1 hr 10 min"; estimate if unstated.
 - tips: up to 3 useful notes from the video (substitutions, make-ahead, doneness cues). Empty if none.
 - cover_frame: the number of the frame that best shows the FINISHED dish, plated or served, \
-in focus and appetizing. Avoid frames with faces filling the shot, raw ingredients, or heavy text overlays \
-when a cleaner finished-dish frame exists.
+in focus and appetizing. This photo prints full-page in a cookbook, so the food must be the subject. \
+Never pick a frame where a person, a face, a kitchen, a phone screen or scenery is the main subject, \
+and avoid raw ingredients, blur, and big text overlays when any cleaner food frame exists.
 - creator: the creator's display name or handle.
 - If the post is not a recipe at all (no dish is cooked or assembled), set is_recipe false, explain briefly \
 in not_recipe_reason, and fill the other fields with empty values."""
@@ -143,11 +144,45 @@ a few standout recipes by name, any themes you notice, and the habit of sending 
 Warm and specific, not generic. Do not invent personal stories or facts beyond what the recipe list shows."""
 
 
-def write_volume_intro(number, recipes, earlier_titles, date_range):
+def write_volume_intro(number, recipes, earlier_titles, date_range, keep_title=None):
     lines = [f"- {r['title']} ({r['category']}): {r.get('description', '')}" for r in recipes]
     text = (
         f"This is Volume {number}. Recipes were added {date_range}.\n"
         f"Earlier volume titles: {', '.join(earlier_titles) if earlier_titles else '(none, this is the first)'}\n\n"
         f"The {len(recipes)} recipes in this volume:\n" + "\n".join(lines)
     )
+    if keep_title:
+        text += (f"\n\nThis volume's title is already chosen: \"{keep_title}\". Return exactly that title, "
+                 "and write the subtitle and foreword to fit it. Only name recipes from the list above.")
     return _call_json([{"type": "text", "text": text}], VOLUME_SCHEMA, VOLUME_SYSTEM, max_tokens=4000)
+
+
+COVER_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["best_frame", "score", "reason"],
+    "properties": {
+        "best_frame": {"type": "integer"},
+        "score": {"type": "integer"},
+        "reason": {"type": "string"},
+    },
+}
+
+COVER_SYSTEM = """You pick the cover photo for a recipe in a printed family cookbook. The photo fills a \
+whole 8.5 x 11 inch page, so the finished dish must be the clear subject: plated, served or just out of \
+the oven, in focus, well lit and appetizing. Rank frames down for: a person or face as the main subject, \
+kitchens or scenery, raw ingredients or mid-prep mess, motion blur, big text overlays or captions, \
+black bars, phone screens. Pick the single best frame and score it 1 to 10 as a cookbook cover \
+(10 = magazine quality food shot, 5 = usable, 1 = no food visible)."""
+
+
+def pick_cover(title, frames):
+    """frames: [(seconds, Path)]. Returns {'best_frame', 'score', 'reason'}."""
+    content = []
+    for i, (t, path) in enumerate(frames):
+        content.append({"type": "text", "text": f"Frame {i}"})
+        content.append({"type": "image", "source": {
+            "type": "base64", "media_type": "image/jpeg",
+            "data": base64.standard_b64encode(path.read_bytes()).decode()}})
+    content.append({"type": "text", "text": f"Recipe: {title}. Which frame is the best cover?"})
+    return _call_json(content, COVER_SCHEMA, COVER_SYSTEM, max_tokens=2000, effort="low")

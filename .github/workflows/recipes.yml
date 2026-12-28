@@ -11,6 +11,12 @@ on:
       added_by:
         description: "Who shared these (Chris or Mary)"
         required: false
+      maintenance:
+        description: "Optional maintenance job, e.g. 'covers --volumes 1 2' or 'redo --ids 0075'"
+        required: false
+      refresh_volumes:
+        description: "Optional: closed volume numbers whose foreword to rewrite, e.g. 2 3"
+        required: false
   schedule:
     # Safety net: pick up anything that was missed, twice a day.
     - cron: "17 */12 * * *"
@@ -29,7 +35,7 @@ jobs:
   agent:
     if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'recipe-link')
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
 
@@ -71,7 +77,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_URLS: ${{ github.event.inputs.urls }}
           INPUT_ADDED_BY: ${{ github.event.inputs.added_by }}
+          INPUT_MAINTENANCE: ${{ github.event.inputs.maintenance }}
+          INPUT_REFRESH: ${{ github.event.inputs.refresh_volumes }}
         run: |
+          if [ -n "$INPUT_MAINTENANCE" ]; then python scripts/maintain.py $INPUT_MAINTENANCE --time-budget 10800 --commit-every 15; fi
+          if [ -n "$INPUT_REFRESH" ]; then python scripts/refresh_volume.py $INPUT_REFRESH; fi
           if [ -n "$INPUT_URLS" ]; then
             printf '%s\n' "$INPUT_URLS" > "$RUNNER_TEMP/links.txt"
             python scripts/agent.py --file "$RUNNER_TEMP/links.txt" --added-by "$INPUT_ADDED_BY" --commit-every 10

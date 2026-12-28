@@ -8,6 +8,7 @@ the cover still full-bleed on the left page, the recipe on the right.
 Closed volumes are rendered once and never overwritten. The open volume gets a draft
 PDF that is refreshed on every run.
 """
+import os
 import sys
 from html import escape
 from pathlib import Path
@@ -18,11 +19,18 @@ import volumes  # noqa: E402
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap');
-@page { size: 8.75in 11.25in; margin: 0.85in 0.75in 0.9in 0.75in; bleed: 0; }
-@page :left  { margin-left: 0.75in;  margin-right: 1.0in;
-               @bottom-left { content: counter(page); font: 9pt Inter, sans-serif; color: #8a7d72; } }
-@page :right { margin-left: 1.0in;   margin-right: 0.75in;
-               @bottom-right { content: counter(page); font: 9pt Inter, sans-serif; color: #8a7d72; } }
+/* Page = 8.5 x 11 trim + 0.125 in bleed all round. Margins below are measured from the page edge,
+   so subtract 0.125 for the distance from the trim: outside 0.625, top 0.725, inside 1.0 (Lulu's
+   recommended gutter for 151-400 pages), bottom 0.875. Page numbers sit 0.6 in inside the trim. */
+@page { size: 8.75in 11.25in; margin: 0.85in 0.75in 1.0in 0.75in; bleed: 0; }
+@page :left  { margin-left: 0.75in;  margin-right: 1.125in;
+               @bottom-left { content: counter(page); font: 9pt Inter, sans-serif; color: #8a7d72;
+                              vertical-align: top; padding-top: 0.12in; } }
+@page :right { margin-left: 1.125in; margin-right: 0.75in;
+               @bottom-right { content: counter(page); font: 9pt Inter, sans-serif; color: #8a7d72;
+                               vertical-align: top; padding-top: 0.12in; } }
+@page blank { @bottom-left { content: none } @bottom-right { content: none } }
+.blank { page: blank; break-before: page; }
 @page photo { margin: 0; @bottom-left { content: none } @bottom-right { content: none } }
 @page plain { @bottom-left { content: none } @bottom-right { content: none } }
 html { font: 10.5pt/1.5 Inter, Helvetica, sans-serif; color: #2b2420; }
@@ -140,7 +148,11 @@ def volume_html(vol, recipes, draft=False):
 def render(vol, recipes, out, draft=False):
     from weasyprint import HTML
     out.parent.mkdir(parents=True, exist_ok=True)
-    doc = HTML(string=volume_html(vol, recipes, draft), base_url=str(DOCS)).render()
+    html = volume_html(vol, recipes, draft)
+    doc = HTML(string=html, base_url=str(DOCS)).render()
+    if len(doc.pages) % 2:  # printers bind in leaves, so end on an even page
+        html = html.replace("</body>", "<section class='blank'>&nbsp;</section></body>")
+        doc = HTML(string=html, base_url=str(DOCS)).render()
     pages = len(doc.pages)
     doc.write_pdf(str(out))
     print(f"Wrote {out.relative_to(DOCS.parent)} ({pages} pages)")
@@ -152,14 +164,18 @@ def build_all():
     by_id = {r["id"]: r for r in load_recipes()}
     for v in closed:
         out = DOCS / v["pdf"]
-        if out.exists():
-            continue  # frozen: never re-render a finished volume
-        render(v, [by_id[i] for i in v["recipe_ids"] if i in by_id], out)
+        cover = PDF_DIR / f"volume-{v['number']}-cover.pdf"
+        if not out.exists():  # frozen: never re-render a finished volume
+            render(v, [by_id[i] for i in v["recipe_ids"] if i in by_id], out)
+            cover.unlink(missing_ok=True)
+        if not cover.exists():
+            import build_cover
+            build_cover.build(v["number"])
     # Remove stale drafts from volumes that have since closed.
     for old in PDF_DIR.glob("volume-*-draft.pdf"):
         if old.name != f"volume-{open_vol['number']}-draft.pdf":
             old.unlink()
-    if open_vol["recipe_ids"]:
+    if open_vol["recipe_ids"] and os.environ.get("BUILD_DRAFT"):
         render(open_vol, [by_id[i] for i in open_vol["recipe_ids"]],
                PDF_DIR / f"volume-{open_vol['number']}-draft.pdf", draft=True)
 

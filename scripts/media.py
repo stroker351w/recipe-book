@@ -87,8 +87,35 @@ def probe_duration(video):
     return float(json.loads(out)["format"].get("duration") or 0)
 
 
-def extract_frames(video, workdir, count=None, width=768):
+def detect_crop(video):
+    """Find black letterbox bars (e.g. a landscape clip inside a vertical video). Returns an
+    ffmpeg crop filter like 'crop=1080:608:0:656,' or '' when there is nothing to crop."""
+    import re
+    from collections import Counter
+    try:
+        out = subprocess.run(
+            ["ffmpeg", "-hide_banner", "-i", str(video), "-vf", "cropdetect=24:2:0", "-t", "20",
+             "-f", "null", "-"], capture_output=True, text=True).stderr
+        dims = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                               "stream=width,height", "-of", "csv=p=0", str(video)],
+                              capture_output=True, text=True).stdout.strip().split(",")
+        W, H = int(dims[0]), int(dims[1])
+    except Exception:
+        return ""
+    crops = Counter(re.findall(r"crop=(\d+:\d+:\d+:\d+)", out))
+    if not crops:
+        return ""
+    w, h, x, y = map(int, crops.most_common(1)[0][0].split(":"))
+    # Only crop real bars (more than 12% of the frame), never a sliver.
+    if w * h > 0.88 * W * H or w < 200 or h < 200:
+        return ""
+    return f"crop={w}:{h}:{x}:{y},"
+
+
+def extract_frames(video, workdir, count=None, width=768, crop=None):
     """Evenly spaced stills across the video. Returns [(seconds, path)]."""
+    if crop is None:
+        crop = detect_crop(video)
     duration = probe_duration(video)
     if count is None:
         count = int(min(20, max(8, duration / 4)))
@@ -101,18 +128,21 @@ def extract_frames(video, workdir, count=None, width=768):
         out = Path(workdir) / f"frame_{i:02d}.jpg"
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video),
-             "-frames:v", "1", "-vf", f"scale={width}:-2", "-q:v", "4", str(out)],
+             "-frames:v", "1", "-vf", f"{crop}scale={width}:-2", "-q:v", "4", str(out)],
             check=True)
         if out.exists():
             frames.append((t, out))
     return frames
 
 
-def save_full_frame(video, seconds, out_path):
-    """Grab one frame at full resolution for the cover photo."""
+def save_full_frame(video, seconds, out_path, crop=None):
+    """Grab one frame at full resolution for the cover photo (letterbox bars cropped off)."""
+    if crop is None:
+        crop = detect_crop(video)
+    vf = ["-vf", crop.rstrip(",")] if crop else []
     subprocess.run(
         ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{seconds:.2f}", "-i", str(video),
-         "-frames:v", "1", "-q:v", "2", str(out_path)],
+         "-frames:v", "1", *vf, "-q:v", "2", str(out_path)],
         check=True)
 
 

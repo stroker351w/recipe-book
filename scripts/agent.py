@@ -96,6 +96,12 @@ def process(url, added_by, recipes):
     for r in recipes:
         if r["source_url_normalized"] == norm:
             return "duplicate", r
+    # Links whose recipe was removed as a duplicate of another one.
+    by_id = {r["id"]: r for r in recipes}
+    for m in load_json(ROOT / "data" / "merged.json", []):
+        if norm in (m["source_url_normalized"], normalize_url(m.get("submitted_url") or m["source_url"])):
+            if m["kept_id"] in by_id:
+                return "duplicate", by_id[m["kept_id"]]
 
     work = WORK / slugify(norm, 40)
     shutil.rmtree(work, ignore_errors=True)
@@ -123,6 +129,9 @@ def process(url, added_by, recipes):
 
     print("  asking Claude for the recipe")
     rec = ai.extract_recipe(meta, transcript, dl["subtitles"], frames)
+    if rec["is_recipe"] and (not rec["steps"] or not rec["ingredients"]):
+        print("  recipe came back incomplete, asking again")
+        rec = ai.extract_recipe(meta, transcript, dl["subtitles"], frames)
     if not rec["is_recipe"]:
         raise NotARecipe(rec["not_recipe_reason"])
 
