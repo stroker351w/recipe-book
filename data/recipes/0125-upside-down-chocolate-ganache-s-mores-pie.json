@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "The finished s'mores pie is the clear subject, sharp and well lit in warm light. It is cut open to show the chocolate ganache and marshmallow layers, with the graham crust and crumbs scattered on a ch",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.02,
+      "top": 0.03,
+      "right": 0.99,
+      "bottom": 0.92
+    },
+    "notes": "A graham-crumb-coated s'mores pie with a spoon cutting into its chocolate and marshmallow layers sits on a checkered board, with no people or text visible."
+  },
+  "photo_ok": true
 }

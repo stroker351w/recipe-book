@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: crispy finished mini tacos on parchment over a cutting board, well lit and appetizing. Text overlays sit at the top (title) and lower middle (caption) and partly overlap the food, so a cle",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "CRISPY CHIPOTLE LIME CHICKEN MINI TACOS 370 calories + 37g of protein | 4 ingredients | 15 minutes If you're craving something crispy, savory, and cheesy but",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 0.88
+    },
+    "notes": "Mini chicken tacos on parchment over a wooden board with no people; the title overlay sits at the top and a subtitle overlaps the bottom of the food, so the box trims both text areas."
+  },
+  "photo_ok": false
 }

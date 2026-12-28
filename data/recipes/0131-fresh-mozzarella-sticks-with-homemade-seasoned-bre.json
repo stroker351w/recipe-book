@@ -78,5 +78,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame; overhead shot of golden fried mozzarella sticks with basil and grated parmesan on parchment. Cheese pull and hands overlap the plate, but cropping to the plate keeps the dish as the clear,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.06,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Overhead shot of breaded fried sticks with basil and grated cheese on parchment, with a white utensil/straw crossing the left side and a bowl of red sauce at the bottom; no people or text visible."
+  },
+  "photo_ok": true
 }

@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of creamy vodka rigatoni in the pan with a spatula lifting a glossy scoop. Sharp, warm and appetizing, with no people or text. The left part of the pan rim is slightly soft, but it works well",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy tomato rigatoni in a pan with a spoonful lifted, no people or text visible."
+  },
+  "photo_ok": true
 }

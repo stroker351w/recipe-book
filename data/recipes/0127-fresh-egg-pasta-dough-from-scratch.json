@@ -46,5 +46,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "Frame 31 is the only one that shows the finished result: fresh cut pasta ribbons, in focus and well lit. Hands hold the pasta, though, a caption sits just below it, and it is uncooked and unplated, so",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "hat is how to properly pasta",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.05,
+      "top": 0.0,
+      "right": 0.92,
+      "bottom": 0.8
+    },
+    "notes": "Fresh-cut fettuccine-style pasta is held up by a hand, but the forearm extends to the lower right (counts as a person) and a cut-off subtitle with no profanity runs across the bottom."
+  },
+  "photo_ok": false
 }

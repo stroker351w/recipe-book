@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Only frame; crispy cheesy mini tacos are well lit, in focus and appetizing, but a knife cuts across the middle and the title text overlay at the top plus the caption near the bottom overlap the food, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "500 calories | 56g of protein | 6 ingredients | LOW fat | 15 minutes\nIf you're craving something crispy, savory, and cheesy, but",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.04,
+      "right": 1.0,
+      "bottom": 0.83
+    },
+    "notes": "Rows of crispy beef and cheese mini tacos sit on parchment with a knife across them; no people visible, but two burned-in captions overlap the food, so the box cannot fully exclude the bottom caption without cropping tacos."
+  },
+  "photo_ok": false
 }

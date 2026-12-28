@@ -75,5 +75,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: an appetizing, glossy close-up of chili-oil-sauced wontons with sesame seeds, sharp and well lit. Drawbacks are the extreme close-up angle and the wonton lifted on a spoon instead of a com",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "and enjoy! ☺️",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.94
+    },
+    "notes": "Close-up of a glossy chili-oil-coated wonton on a spoon with more wontons in the bowl, plus a small 'and enjoy!' caption at the bottom."
+  },
+  "photo_ok": false
 }

@@ -44,5 +44,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 26 shows the finished, smooth passata in a white bowl. It is bright, in focus and has no text overlay. A hand and spoon intrude at the top, but cropping to the bowl keeps the sauce as the main s",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A large white bowl of bright red tomato passata is stirred with a spoon; a hand holds the spoon at the top, and a teal-clothed torso is partly visible in the upper background, so the box starts below it."
+  },
+  "photo_ok": false
 }

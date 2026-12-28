@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "The finished dish is clearly the subject: rigatoni in a creamy pink sauce, topped with burrata, olive oil and chili flakes, in a white bowl. The shot is sharp, well lit and appetizing, with no people ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 0.9
+    },
+    "notes": "White bowl of rigatoni in creamy pink sauce topped with burrata, olive oil and chili flakes, with no people or text visible."
+  },
+  "photo_ok": true
 }

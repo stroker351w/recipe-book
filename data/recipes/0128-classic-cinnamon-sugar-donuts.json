@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of stacked cinnamon sugar donuts on a white platter. The shot is sharp, warmly lit and appetizing. The title caption sits near the top, so the crop starts just below it. The donuts are cut of",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.87
+    },
+    "notes": "A stack of cinnamon sugar donuts on a white parchment-lined plate, with no people or text visible."
+  },
+  "photo_ok": true
 }

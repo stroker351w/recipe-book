@@ -61,5 +61,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 25 shows the finished candied jalapeños in open jars on the tray, with glossy syrup-coated slices visible on top. The person is out of the crop, and it is more appealing than the closed lids in ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.13,
+      "right": 1.0,
+      "bottom": 0.86
+    },
+    "notes": "Jars of sliced candied jalapeños fill the frame, with a person's torso in a blue shirt and clasped hands visible at the top, which the box excludes; no caption text."
+  },
+  "photo_ok": false
 }
