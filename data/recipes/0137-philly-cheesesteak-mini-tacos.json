@@ -53,6 +53,7 @@
   "cover": "media/0137-philly-cheesesteak-mini-tacos.jpg",
   "qr": "media/0137-philly-cheesesteak-mini-tacos-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 2 shows the finished, crispy mini tacos neatly fanned on a board with melted cheese visible, fresh peppers and cilantro framing them, in sharp focus with good lighting. Two things hold it back: "
+  "cover_score": 5,
+  "cover_note": "Only frame; crispy cheesy mini tacos are well lit, in focus and appetizing, but a knife cuts across the middle and the title text overlay at the top plus the caption near the bottom overlap the food, ",
+  "cover_cropped": true
 }

@@ -42,5 +42,6 @@
   "qr": "media/0122-steam-blanched-frozen-broccoli-qr.svg",
   "cover_checked": "ok",
   "cover_score": 5,
-  "cover_note": "Frame 16 is the best available cover: a close-up of bright green steam-blanched broccoli in the steamer basket. It shows the cooked result with good color and no person. Steam haze softens it slightly"
+  "cover_note": "Frame 16 is the best available cover: a close-up of bright green steam-blanched broccoli in the steamer basket. It shows the cooked result with good color and no person. Steam haze softens it slightly",
+  "cover_cropped": true
 }
