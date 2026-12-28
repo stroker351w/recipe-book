@@ -63,5 +63,6 @@
   "qr": "media/0249-steak-salad-with-chimichurri-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 30 shows the finished, tossed steak salad filling the frame in a bowl, sharp and well lit, with colorful steak, tomatoes and cucumbers. It has only a small caption, and the person is at the edge"
+  "cover_note": "Frame 30 shows the finished, tossed steak salad filling the frame in a bowl, sharp and well lit, with colorful steak, tomatoes and cucumbers. It has only a small caption, and the person is at the edge",
+  "cover_cropped": true
 }

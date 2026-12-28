@@ -59,5 +59,6 @@
   "qr": "media/0238-baked-ricotta-meatballs-in-tomato-sauce-qr.svg",
   "cover_checked": "ok",
   "cover_score": 8,
-  "cover_note": "Frame 23 is a sharp, well-lit overhead shot of a plated meatball in tomato sauce with a cream swirl, parmesan and basil, with the pan of meatballs alongside. It has no text overlay and no motion blur,"
+  "cover_note": "Frame 23 is a sharp, well-lit overhead shot of a plated meatball in tomato sauce with a cream swirl, parmesan and basil, with the pan of meatballs alongside. It has no text overlay and no motion blur,",
+  "cover_cropped": true
 }
