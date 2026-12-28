@@ -87,5 +87,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Close-up of glazed apple fritters in parchment with warm natural light and appetizing texture. The title text overlay sits at the top and is mostly avoided by cropping to the main fritter. The lightin",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.85
+    },
+    "notes": "Close-up of glazed apple fritters on brown parchment with a small dish of coconut flakes, no people or text visible."
+  },
+  "photo_ok": true
 }

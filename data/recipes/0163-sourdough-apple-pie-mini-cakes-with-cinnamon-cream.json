@@ -90,5 +90,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 1 shows all the finished, frosted and apple-topped mini cakes on a cooling rack, sharp and well lit. Cropping to the lower third removes her face and the caption, which sits just above the cakes",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "Step by Step Tutorial + Recipe",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.39,
+      "right": 1.0,
+      "bottom": 0.89
+    },
+    "notes": "Eight frosted mini loaf cakes topped with cinnamon apples sit on a cooling rack, while a person in a white sweatshirt leans behind them under a burned-in caption."
+  },
+  "photo_ok": false
 }

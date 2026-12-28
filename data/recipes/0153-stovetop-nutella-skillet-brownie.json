@@ -46,5 +46,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: a clear, well-lit brownie wedge on a pretty bow-trimmed plate, in focus and appetizing. Hands holding the plate and the stove background lower the score; even cropped to the plate, fingert",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.21,
+      "right": 0.66,
+      "bottom": 0.71
+    },
+    "notes": "A wedge of skillet brownie with white chocolate chips sits on a pink-bow plate held by two hands, with the rest of the brownie in a skillet below; no caption text or body parts beyond hands are visible."
+  },
+  "photo_ok": true
 }

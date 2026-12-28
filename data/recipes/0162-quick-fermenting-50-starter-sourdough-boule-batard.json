@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Only frame: a top-down view of a sliced sourdough boule on a wooden board, with a nicely open crumb and soft, even light. It is the finished bread, but the loaf is cut off at the left edge, there is a",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Boule",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of a sliced sourdough boule's open crumb with more loaf at right; the 'Boule' caption sits over the center of the bread, so no box excludes it while still capturing the dish."
+  },
+  "photo_ok": false
 }

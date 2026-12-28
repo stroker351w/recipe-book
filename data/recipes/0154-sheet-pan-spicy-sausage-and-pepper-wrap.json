@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available. It shows the finished folded wraps, golden and garnished with parsley, on a wooden board beside a bowl of marinara. The food is in focus and well lit. It loses points for the Sar",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.02,
+      "right": 0.99,
+      "bottom": 0.99
+    },
+    "notes": "Folded sausage and pepper wraps on a wooden board, one held by a hand; the \"GAME ON\" lettering is printed on a party plate, not a caption."
+  },
+  "photo_ok": true
 }

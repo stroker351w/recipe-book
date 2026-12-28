@@ -42,5 +42,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: the finished bruschetta and ricotta toast is sharp, well lit and appetizing, shot top-down on a wooden board. It loses points for the caption overlay across the middle of the toast, which ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "BRUSCHETTA & RICOTTA TOAST",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.07,
+      "top": 0.0,
+      "right": 0.82,
+      "bottom": 1.0
+    },
+    "notes": "The toast fills the frame, but a burned-in title caption runs across its middle (about 47–50% down), so any box covering the dish will also include the text."
+  },
+  "photo_ok": false
 }

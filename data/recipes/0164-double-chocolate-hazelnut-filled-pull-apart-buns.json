@@ -61,5 +61,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available. It shows golden pull-apart buns studded with chocolate chips and dusted with powdered sugar, in sharp focus with appetizing texture. The falling sugar adds some haze at the top, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "chefburcinarda",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Close-up of chocolate chip pull-apart buns being dusted with powdered sugar, with a username watermark at the bottom."
+  },
+  "photo_ok": false
 }

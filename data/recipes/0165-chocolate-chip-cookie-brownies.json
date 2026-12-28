@@ -75,5 +75,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Appetizing, well-lit overhead shot of sliced chocolate chip cookie brownies with melty chocolate and flaky salt, in sharp focus with no people. The thin script caption across the upper middle overlaps",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "chocolate chip cookie brownies 🍫🍪",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.19,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Overhead shot of sliced chocolate chip cookie brownies topped with flaky salt, with a caption overlaid near the top and no people visible."
+  },
+  "photo_ok": false
 }

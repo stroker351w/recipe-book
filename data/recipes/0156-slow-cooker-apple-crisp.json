@@ -58,5 +58,19 @@
   "added_at": "2026-12-18T19:38:30+00:00",
   "cover": "media/0156-slow-cooker-apple-crisp.jpg",
   "qr": "media/0156-slow-cooker-apple-crisp-qr.svg",
-  "cover_checked": "web"
+  "cover_checked": "web",
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.03,
+      "right": 0.97,
+      "bottom": 0.95
+    },
+    "notes": "Apple crisp with oat topping and two scoops of vanilla ice cream in a white ramekin on a wooden surface, with no people or text visible."
+  },
+  "photo_ok": true
 }

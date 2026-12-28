@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Only frame: a sharp, well-lit close-up of a freshly baked chocolate chip cookie with flaky salt, with more cookies on the baking sheet behind it. The hand holding it is mostly below the cookie, so a t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.07,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "A hand holds a large salted chocolate chip cookie front and center, with more cookies blurred in the background and no visible text."
+  },
+  "photo_ok": true
 }

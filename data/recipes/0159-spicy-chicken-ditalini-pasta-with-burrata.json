@@ -57,5 +57,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of the finished ditalini pasta topped with burrata, chili flakes and herbs. It is well lit, sharp and appetizing, and there are no people or text overlays. The bowl edge and background are pa",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy ditalini pasta topped with torn burrata, chili flakes, herbs and grated cheese in a white bowl, with no people or text visible."
+  },
+  "photo_ok": true
 }

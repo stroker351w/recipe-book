@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "A plate of golden, griddled English muffins on a marble counter, sharp and well lit, and the finished dish is clearly the subject. Cropping to the plate removes the candle, pumpkin and outlet clutter.",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.05,
+      "top": 0.2,
+      "right": 0.95,
+      "bottom": 0.72
+    },
+    "notes": "A white square plate of golden-topped homemade English muffins on a marble counter, with no people or text visible."
+  },
+  "photo_ok": true
 }

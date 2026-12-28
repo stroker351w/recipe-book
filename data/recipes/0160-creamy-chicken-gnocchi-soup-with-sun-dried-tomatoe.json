@@ -71,5 +71,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available. It shows the finished creamy gnocchi soup in a white Dutch oven, with a ladle lifting gnocchi, chicken and sun-dried tomatoes. It is warm, well lit and appetizing, with a slight ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 0.78
+    },
+    "notes": "A ladle lifts creamy gnocchi soup with chicken, sun-dried tomatoes and greens from a white pot, with no people or text visible."
+  },
+  "photo_ok": true
 }
