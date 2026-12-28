@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 25 shows the finished croissant topped with toasted meringue, sitting alone on a white plate, seen from above, in focus and evenly lit. Tight cropping to the pastry leaves out the face overlay i",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.01,
+      "top": 0.29,
+      "right": 0.99,
+      "bottom": 0.69
+    },
+    "notes": "A croissant topped with a toasted meringue swirl sits on a white plate, and part of a person's head with dark hair is visible in the bottom-right corner."
+  },
+  "photo_ok": false
 }

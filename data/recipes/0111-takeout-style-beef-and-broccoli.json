@@ -77,5 +77,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 31 is the only shot of the finished dish: a bowl of glossy beef and broccoli with sesame seeds, in focus and well lit. Cropping to the bowl removes the host's face, though part of his hand under",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.01,
+      "top": 0.24,
+      "right": 0.99,
+      "bottom": 0.76
+    },
+    "notes": "A bowl of beef and broccoli with sesame seeds is held up by a person whose torso, apron, and tattooed forearms are visible; no burned-in text, and the box still includes the hands and some arm and apron at its edges because the bowl spans nearly the full width."
+  },
+  "photo_ok": false
 }

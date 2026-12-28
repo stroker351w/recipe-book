@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of the finished melt with a caramelized brûléed crust and stretchy melted cheese. It is sharp, warm-lit and very appetizing. A hand with a red nail lifts the top half, so it can't be fully cr",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.99,
+      "bottom": 1.0
+    },
+    "notes": "A close-up of a caramelized, cheesy grilled turkey melt being lifted by a hand with red-painted nails, with no burned-in text visible."
+  },
+  "photo_ok": true
 }

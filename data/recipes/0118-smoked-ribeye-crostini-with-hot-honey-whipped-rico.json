@@ -76,5 +76,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of finished steak crostini on a sheet pan, topped with bright pomegranate chimichurri and ricotta. It is sharp, well lit and very appetizing. A spoon drizzling sauce adds action but takes up ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of sliced ribeye crostini with whipped ricotta and pomegranate chimichurri being spooned on, with no people or text visible."
+  },
+  "photo_ok": true
 }

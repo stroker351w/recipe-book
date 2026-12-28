@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Golden, crispy stacked mozzarella sticks topped with grated parmesan, sharp and well lit on a butcher block. The apron-clad person sits behind the food, and a blurry sauce bowl intrudes at the left ed",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.22,
+      "right": 1.0,
+      "bottom": 0.78
+    },
+    "notes": "A stacked pile of breaded fried bites topped with grated cheese sits on a butcher block, with a blurred person's torso in dark clothing visible at the top of the frame and no burned-in text."
+  },
+  "photo_ok": false
 }

@@ -61,5 +61,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 30 shows the finished jam-and-custard rough puff pastries, golden and freshly glazed, filling the frame on a cooling rack. It fits the recipe better than the yogurt shots, which are mid-prep or ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "with a cup of coffee you'll",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Glazed berry danish pastries on a cooling rack are being drizzled with icing from a spoon, with no person visible and a clean subtitle that overlaps the food, so a box excluding the text is not practical."
+  },
+  "photo_ok": false
 }

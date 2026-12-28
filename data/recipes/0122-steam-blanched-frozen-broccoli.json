@@ -43,5 +43,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 16 is the best available cover: a close-up of bright green steam-blanched broccoli in the steamer basket. It shows the cooked result with good color and no person. Steam haze softens it slightly",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "color, texture, and",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.05,
+      "right": 0.97,
+      "bottom": 0.78
+    },
+    "notes": "Steamed broccoli florets in a steamer basket inside a pot with a caption at the bottom; the box ends above the caption, so a little broccoli below it is cut off."
+  },
+  "photo_ok": false
 }

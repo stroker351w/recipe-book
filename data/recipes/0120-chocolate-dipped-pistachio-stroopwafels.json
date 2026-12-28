@@ -40,5 +40,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The finished stroopwafel is sharp and well lit. Its chocolate and crushed pistachio half contrasts nicely with the waffle grid. However, a gloved hand holds it, a busy shop counter fills the backgroun",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.18,
+      "right": 0.99,
+      "bottom": 0.8
+    },
+    "notes": "A large stroopwafel half-dipped in chocolate and topped with chopped pistachios is held by a black-gloved hand, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

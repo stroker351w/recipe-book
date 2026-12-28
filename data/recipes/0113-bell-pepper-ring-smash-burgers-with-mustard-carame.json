@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available; a close-up of the finished burger with glossy melted cheese sauce on a toasted bun, sharp and well lit against a wood board and marble backdrop. It is appetizing, but the burger ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.18,
+      "right": 1.0,
+      "bottom": 0.82
+    },
+    "notes": "Close-up of a burger with melted cheese sauce held by two hands over a wooden board, with no caption text."
+  },
+  "photo_ok": true
 }

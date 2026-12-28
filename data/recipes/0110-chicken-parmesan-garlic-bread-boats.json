@@ -61,5 +61,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available; it shows the finished chicken parm garlic bread boat in close-up, in sharp focus and well lit, with melted cheese and herbs. Drawbacks: a large caption overlaps the top of the di",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Hollowing Out Garlic Bread...",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.2,
+      "right": 0.98,
+      "bottom": 0.92
+    },
+    "notes": "Hollowed garlic bread filled with breaded chicken, marinara and melted mozzarella is held by fingers on a wooden board, with a white caption at the top that the box mostly excludes."
+  },
+  "photo_ok": false
 }

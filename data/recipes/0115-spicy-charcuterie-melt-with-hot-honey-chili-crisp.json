@@ -60,5 +60,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of a golden, crispy toasted sandwich with oozing orange aioli and cheese, cured meats and sun-dried tomatoes, still in the pan. It is sharp, warmly lit and very appetizing, with no people or ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.11,
+      "right": 1.0,
+      "bottom": 0.86
+    },
+    "notes": "Close-up of a toasted grilled sandwich with melted orange cheese, cured meat and sun-dried tomatoes on a dark pan, with no people or text visible."
+  },
+  "photo_ok": true
 }

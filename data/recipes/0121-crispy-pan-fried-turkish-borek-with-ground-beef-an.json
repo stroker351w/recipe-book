@@ -61,5 +61,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame. The finished pan-fried börek is in sharp focus, with golden crusts and a cheesy, meaty cross-section, and it is well lit on wood. However, two hands hold the cut piece in the middle of the",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.04,
+      "top": 0.0,
+      "right": 0.83,
+      "bottom": 1.0
+    },
+    "notes": "Two hands hold a halved börek showing beef and melted cheese filling above a row of golden pan-fried böreks, with a gold watch at the top edge and no caption text."
+  },
+  "photo_ok": true
 }

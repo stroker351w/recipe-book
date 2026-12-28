@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Only frame available. The plated poutine shot glasses are golden, crispy and well lit on a white plate, but a hand covers the back cup and there is a 'not only' caption near the bottom rim. The crop k",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "not only",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.04,
+      "top": 0.1,
+      "right": 0.97,
+      "bottom": 0.79
+    },
+    "notes": "Four breaded potato shot glasses filled with gravy sit on a white plate while a hand with a ring sprinkles chives, and the caption reads 'not only'."
+  },
+  "photo_ok": false
 }
