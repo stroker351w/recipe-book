@@ -49,5 +49,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available. It shows freshly cooked sourdough English muffins on a cooling rack, with a split muffin revealing an appealing open crumb. The image is sharp and well lit. However, the hands ho",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Hands split open an English muffin to show its airy crumb, with more muffins cooling on a wire rack and no visible text."
+  },
+  "photo_ok": true
 }

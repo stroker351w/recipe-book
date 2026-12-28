@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The only frame shows the finished dish clearly: golden, crisp arancini on vodka sauce with spinach, on a white plate with a blue rim. The food is in focus and well lit. It loses points because a large",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.14,
+      "top": 0.08,
+      "right": 0.99,
+      "bottom": 0.61
+    },
+    "notes": "Three golden fried arancini on tomato-cream vodka sauce with spinach on a blue-rimmed plate; only hands placing the arancini are visible, and there is no burned-in text."
+  },
+  "photo_ok": true
 }

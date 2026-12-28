@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "Frame 26 shows the finished ganache-topped brownie slab in focus and well lit, with a held brownie piece as a bonus. Large caption text overlays the dish and a hand appears at the right edge, which lo",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "POV: When you're craving chocolate but you're also a sourdough girl... Sourdough",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 0.9
+    },
+    "notes": "A ganache-topped sourdough brownie slab with a held piece is clearly shown, but the caption overlays the center of the dish, so no box can fully exclude the text."
+  },
+  "photo_ok": false
 }

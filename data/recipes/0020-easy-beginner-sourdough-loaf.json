@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 1,
   "cover_note": "No frame shows any food. This is a Flex Tape meme video in which a black tape patch is jokingly labeled 'Sourdough bread', and every frame shows tape, water, buckets, pipes or a boat. Frame 17 is the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": false,
+    "person_visible": false,
+    "caption_text": "the kids? Sourdough bread",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.18,
+      "right": 1.0,
+      "bottom": 0.82
+    },
+    "notes": "No bread is visible, only a dark glossy cylindrical object with caption overlays (the top caption is partly cut off), so this photo does not show the sourdough loaf."
+  },
+  "photo_ok": false
 }

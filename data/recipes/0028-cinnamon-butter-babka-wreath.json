@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Glazed cinnamon babka wreath on a wooden board, sharp and well lit, with rich swirls and a shiny glaze. No people or text. The right edge of the wreath is slightly cut off by the frame, which keeps it",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "Close-up of a glazed cinnamon babka wreath on a wooden board, with no people or text visible."
+  },
+  "photo_ok": true
 }

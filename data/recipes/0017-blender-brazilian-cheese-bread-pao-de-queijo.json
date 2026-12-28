@@ -48,5 +48,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame. It shows the finished baked cheese breads fresh out of the oven in a muffin tin, sharp and well lit, filling most of the frame. A woman is blurred in the background and an oven mitt is vis",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 0.95,
+      "bottom": 0.9
+    },
+    "notes": "Six golden baked cheese breads in a dark muffin tin are the main subject, held up by a blurred woman whose lower face, hair and shoulders are visible top right behind the tray, so the box cannot fully exclude her."
+  },
+  "photo_ok": false
 }

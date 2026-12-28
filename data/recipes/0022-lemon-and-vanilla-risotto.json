@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Overhead shot of plated lemon vanilla risotto on a rustic speckled plate: in focus, evenly lit, with visible lemon zest and vanilla flecks. No people, text or clutter. The plate runs off the left and ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.06,
+      "right": 0.92,
+      "bottom": 0.87
+    },
+    "notes": "Close-up of creamy risotto topped with lemon zest and vanilla specks in a speckled blue ceramic bowl, with no people or text visible."
+  },
+  "photo_ok": true
 }

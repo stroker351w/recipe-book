@@ -65,5 +65,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Only frame available, and a strong one: a close-up of the plated orzo topped with seared steak cubes and fresh herbs, in sharp focus with warm, even lighting. The title caption sits mostly above the m",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.05,
+      "right": 1.0,
+      "bottom": 0.95
+    },
+    "notes": "A bowl of creamy orzo topped with seared steak cubes and arugula fills the frame; the caption at the very top edge is cut off and unreadable, so it is not transcribed, and the box starts below it."
+  },
+  "photo_ok": true
 }

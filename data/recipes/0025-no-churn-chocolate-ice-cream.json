@@ -46,5 +46,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 27 shows the finished chocolate ice cream scooped into a white bowl, sharp and well lit. The scoops are clearly visible, and the spoon rests low rather than lifting a bite. The caption sits abov",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.17,
+      "top": 0.26,
+      "right": 0.95,
+      "bottom": 0.87
+    },
+    "notes": "A white bowl of chocolate ice cream scoops with a spoon is held in a hand over a wooden surface, with no text or person visible beyond the hand."
+  },
+  "photo_ok": true
 }

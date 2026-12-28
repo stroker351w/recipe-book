@@ -49,5 +49,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 27 shows browned, cooked meatballs in a cast-iron skillet, close up, sharp and well lit. No people or raw prep are in view. The crop starts below the caption text, though the box still clips a f",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "bread crumbs or flour",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.04,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Browned meatballs in a cast iron skillet with a partially cut-off caption at the top and no people visible."
+  },
+  "photo_ok": false
 }

@@ -41,5 +41,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame; finished chocolate-covered strawberry cups in coupe glasses, well lit and appetizing. Caption text and a hand holding a fork intrude at the top of the front glass, so the crop is limited t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "just need a chocolate strawberry cup",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.16,
+      "right": 1.0,
+      "bottom": 0.86
+    },
+    "notes": "A coupe glass of sliced strawberries topped with melted chocolate and chocolate chips, with a fork and a burned-in caption and strawberry emoji near the top."
+  },
+  "photo_ok": false
 }

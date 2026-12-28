@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Only frame; a flaky biscuit being pulled apart, showing appealing layers, in focus and well lit. Hands dominate the frame and the biscuit isn't plated, but a tight crop on the biscuit makes it usable,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.02,
+      "right": 0.96,
+      "bottom": 0.97
+    },
+    "notes": "A close-up of a flaky biscuit pulled apart to show its layers, held by fingers at the edges, with no text or people visible."
+  },
+  "photo_ok": true
 }

@@ -57,5 +57,19 @@
   "cover_checked": "ok",
   "cover_score": 9,
   "cover_note": "Close-up of plated creamy mushroom risotto garnished with chives, parsley and parmesan. It is sharp, well lit and appetizing, with no people or text. The dish fills the frame, so the box takes in the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy mushroom risotto garnished with chives, parsley and grated cheese, with no people or text visible."
+  },
+  "photo_ok": true
 }
