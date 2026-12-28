@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Plated spaghetti in a dark bowl with basil, parmesan and tomatoes, sharp and well lit with no hands or text. A fork sits in the pasta, and the pan visible below is excluded by the crop. Frame 26 is si",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.08,
+      "right": 0.95,
+      "bottom": 0.98
+    },
+    "notes": "Close-up of tomato spaghetti with basil and grated cheese in a dark bowl with a fork, no people or text visible."
+  },
+  "photo_ok": true
 }

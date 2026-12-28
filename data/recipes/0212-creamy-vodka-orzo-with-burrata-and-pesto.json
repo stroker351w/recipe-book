@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 32 shows the finished dish clearly: vodka orzo topped with pesto and burrata drizzled with olive oil, in focus and well lit. A hand holding a fork intrudes at the upper right; the crop removes m",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "A bowl of tomato orzo topped with pesto and burrata fills the frame, with only a hand holding a spoon at the top right and no burned-in text."
+  },
+  "photo_ok": true
 }

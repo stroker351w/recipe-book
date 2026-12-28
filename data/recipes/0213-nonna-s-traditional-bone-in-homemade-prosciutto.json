@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 31 shows the finished prosciutto sliced and plated on a white plate. It is in focus and well lit, with no faces and no captions. The plate is slightly cut off at the right edge, and the backgrou",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.17,
+      "right": 1.0,
+      "bottom": 0.82
+    },
+    "notes": "A white green-rimmed plate of thinly sliced cured ham sits on a brown surface in front of a wooden cutting board, with no people or text visible."
+  },
+  "photo_ok": true
 }

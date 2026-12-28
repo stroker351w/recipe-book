@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 28 shows the plated spaghetti nest in a white bowl with no fork or hand, topped with freshly grated pecorino, red chili and parsley in a glossy sauce. It is sharp, warmly lit and well centered. ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.11,
+      "top": 0.09,
+      "right": 0.96,
+      "bottom": 0.92
+    },
+    "notes": "A twirled nest of spaghetti with chili, parsley, grated cheese and a creamy sauce sits on a white plate, with no people or text visible."
+  },
+  "photo_ok": true
 }

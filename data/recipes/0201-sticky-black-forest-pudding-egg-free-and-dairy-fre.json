@@ -72,5 +72,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame: an appetizing plated close-up of a sticky black forest pudding with a scoop of melting ice cream, sharp and well lit. A small caption overlays the lower part of the pudding and cannot be c",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "this is my sticky Black forest pudding",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.09,
+      "top": 0.01,
+      "right": 0.98,
+      "bottom": 0.7
+    },
+    "notes": "The caption overlaps the lower pudding, so the box is cropped above it, and the ice cream topping may not match the recipe's dairy-free label."
+  },
+  "photo_ok": false
 }

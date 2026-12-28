@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 31 shows four ramekins of finished brownie pudding topped with vanilla ice cream. It has no text overlay, sharp focus, good light and appetizing contrast between the gooey chocolate and the whit",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Four white ramekins of brownie pudding topped with vanilla ice cream on a marble counter, with no people or text visible."
+  },
+  "photo_ok": true
 }

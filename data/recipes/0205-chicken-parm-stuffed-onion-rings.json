@@ -82,5 +82,19 @@
   "cover_checked": "ok",
   "cover_score": 9,
   "cover_note": "Overhead shot of the finished, parmesan-topped stuffed onion rings in a checkered paper-lined basket with marinara on the side. The food fills the frame, is sharp and well lit, and has no text or face",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.02,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Breaded, parmesan-topped stuffed onion rings with a cup of marinara fill a checkered-paper-lined basket; no people or burned-in text are visible."
+  },
+  "photo_ok": true
 }

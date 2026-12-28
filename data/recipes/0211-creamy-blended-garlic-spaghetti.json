@@ -58,5 +58,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 0 shows the finished creamy garlic spaghetti in the pan with a glossy forkful twirled up and topped with parsley and chili flakes. It is sharp, well lit, free of hands, faces and text, and very ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy garlic spaghetti twirled on a fork, garnished with parsley and chili flakes, with no people or text visible."
+  },
+  "photo_ok": true
 }

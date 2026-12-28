@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 2 shows the finished shrimp orzo plated in a white bowl, garnished with parsley, sharp and well lit, with lemon and parsley as a pleasing backdrop. There are no hands, no captions and no motion ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.04,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "A white bowl of shrimp orzo garnished with parsley sits beside lemon halves, with no people or text visible."
+  },
+  "photo_ok": true
 }

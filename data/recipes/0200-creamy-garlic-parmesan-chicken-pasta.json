@@ -81,5 +81,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Overhead shot of the finished creamy rigatoni with seared chicken in a skillet: well lit, sharp and appetizing. The pan runs off the left and right edges, and a small caption near the top sits inside ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "chicken pasta",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.05,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Overhead shot of creamy rigatoni with sliced seared chicken in a pan; the caption at the top is partly cut off and only 'chicken pasta' is legible."
+  },
+  "photo_ok": false
 }

@@ -68,5 +68,19 @@
   "added_at": "2026-12-18T20:03:05+00:00",
   "cover": "media/0204-ancient-bolognese-ragu-with-chicken-liver-and-guan.jpg",
   "qr": "media/0204-ancient-bolognese-ragu-with-chicken-liver-and-guan-qr.svg",
-  "cover_checked": "web"
+  "cover_checked": "web",
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.04,
+      "top": 0.13,
+      "right": 0.96,
+      "bottom": 0.94
+    },
+    "notes": "A twirled nest of tagliatelle topped with chunky meat ragù sits on a white plate, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }
