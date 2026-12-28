@@ -40,6 +40,37 @@ def fetch(r, work):
     return media.download(url, work) if host_allowed(url) else media.fetch_webpage(url, work)
 
 
+def crop_to_dish(path, box, aspect=2.35 / 2.75, min_frac=0.45):
+    """Crop the saved cover around the dish, at the printed photo's shape. Never crops tighter
+    than min_frac of the frame width, so the photo stays sharp (about 200 PPI or better)."""
+    if not box:
+        return
+    from PIL import Image
+    im = Image.open(path).convert("RGB")
+    W, H = im.size
+    l, t, rr, b = (max(0.0, min(1.0, box[k])) for k in ("left", "top", "right", "bottom"))
+    if rr - l < 0.05 or b - t < 0.05:
+        return
+    cx, cy = (l + rr) / 2 * W, (t + b) / 2 * H
+    w, h = (rr - l) * W, (b - t) * H
+    # grow to the print aspect, then to the minimum size, then fit inside the frame
+    if w / h < aspect:
+        w = h * aspect
+    else:
+        h = w / aspect
+    if w < min_frac * W:
+        w, h = min_frac * W, min_frac * W / aspect
+    if w > W:
+        w, h = W, W / aspect
+    if h > H:
+        h, w = H, H * aspect
+    x0 = min(max(cx - w / 2, 0), W - w)
+    y0 = min(max(cy - h / 2, 0), H - h)
+    if w > 0.97 * W and h > 0.97 * H:
+        return
+    im.crop((int(x0), int(y0), int(x0 + w), int(y0 + h))).save(path, quality=93)
+
+
 def fix_cover(r):
     import ai
     if r.get("platform") == "Web":
@@ -56,10 +87,27 @@ def fix_cover(r):
         r["cover_checked"] = "no video"
         return False
     crop = media.detect_crop(dl["video"])
-    frames = media.extract_frames(dl["video"], work, count=24, crop=crop)
+    frames = media.extract_frames(dl["video"], work, count=32, crop=crop)
+    # The creator's own thumbnail is often the best shot of the finished dish.
+    thumb = None
+    if dl.get("thumbnail") and Path(dl["thumbnail"]).exists():
+        from PIL import Image
+        im = Image.open(dl["thumbnail"]).convert("RGB")
+        if min(im.size) >= 400:
+            thumb = work / "thumb_full.jpg"
+            im.save(thumb, quality=95)
+            small = work / "thumb_small.jpg"
+            im.thumbnail((768, 1366))
+            im.save(small, quality=85)
+            frames.append((-1.0, small))
     pick = ai.pick_cover(r["title"], frames)
     idx = min(max(pick["best_frame"], 0), len(frames) - 1)
-    media.save_full_frame(dl["video"], frames[idx][0], DOCS / r["cover"], crop=crop)
+    if frames[idx][0] < 0:
+        shutil.copy(thumb, DOCS / r["cover"])
+        print("  using the video's thumbnail")
+    else:
+        media.save_full_frame(dl["video"], frames[idx][0], DOCS / r["cover"], crop=crop)
+    crop_to_dish(DOCS / r["cover"], pick.get("dish_box"))
     r["cover_checked"] = "ok"
     r["cover_score"] = pick["score"]
     r["cover_note"] = pick["reason"][:200]
@@ -106,6 +154,7 @@ def main():
     ap.add_argument("--ids", nargs="*", default=[])
     ap.add_argument("--volumes", nargs="*", type=int, default=[])
     ap.add_argument("--force", action="store_true", help="covers: redo ones already checked")
+    ap.add_argument("--max-score", type=int, default=0, help="covers: only redo ones scored at or below this")
     ap.add_argument("--time-budget", type=int, default=0)
     ap.add_argument("--commit-every", type=int, default=0)
     args = ap.parse_args()
@@ -118,7 +167,10 @@ def main():
             print("Time budget used up; run again to continue.")
             break
         r = load_json(path, None)
-        if args.job == "covers" and r.get("cover_checked") and not args.force:
+        if args.job == "covers" and args.max_score:
+            if r.get("cover_checked") == "ok" and (r.get("cover_score") or 0) > args.max_score:
+                continue
+        elif args.job == "covers" and r.get("cover_checked") and not args.force:
             continue
         print(f"- {r['id']}")
         try:

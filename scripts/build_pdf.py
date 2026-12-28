@@ -84,7 +84,14 @@ h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; }
 .src img { width: 0.85in; height: 0.85in; }
 .draft { position: running(draft); }
 /* compact: used for recipes that would otherwise spill a few lines onto a second page */
-.recipe.compact { font-size: 8.9pt; line-height: 1.36; }
+.recipe.compact { font-size: 9pt; line-height: 1.36; page: tight; }
+@page tight { margin-top: 0.65in; margin-bottom: 0.78in; }
+.recipe.compact .ing { width: 2.4in; }
+.recipe.compact .steps { margin-left: 2.65in; }
+.recipe.compact .qr img { width: 0.6in; height: 0.6in; }
+.recipe.compact .qr b { padding-top: 6pt; }
+.recipe.compact .facts { margin-bottom: 6pt; padding: 3pt 0; }
+.recipe.compact .top { margin-bottom: 6pt; }
 .recipe.compact .top .pic { height: 2.25in; width: 1.95in; }
 .recipe.compact .top td.p { width: 1.95in; }
 .recipe.compact .lede { font-size: 9.2pt; }
@@ -175,7 +182,7 @@ def render(vol, recipes, out, draft=False):
         for n, page in enumerate(doc.pages):
             for a in page.anchors:
                 if a.startswith("r-"):
-                    start[a[2:]] = n
+                    start.setdefault(a[2:], n)
         order = sorted(start.items(), key=lambda kv: kv[1])
         out = {}
         for k, (rid, n) in enumerate(order):

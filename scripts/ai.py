@@ -160,9 +160,15 @@ def write_volume_intro(number, recipes, earlier_titles, date_range, keep_title=N
 COVER_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["best_frame", "score", "reason"],
+    "required": ["best_frame", "score", "reason", "dish_box"],
     "properties": {
         "best_frame": {"type": "integer"},
+        "dish_box": {
+            "type": "object",
+            "additionalProperties": False,
+            "required": ["left", "top", "right", "bottom"],
+            "properties": {k: {"type": "number"} for k in ("left", "top", "right", "bottom")},
+        },
         "score": {"type": "integer"},
         "reason": {"type": "string"},
     },
@@ -172,8 +178,12 @@ COVER_SYSTEM = """You pick the cover photo for a recipe in a printed family cook
 whole 8.5 x 11 inch page, so the finished dish must be the clear subject: plated, served or just out of \
 the oven, in focus, well lit and appetizing. Rank frames down for: a person or face as the main subject, \
 kitchens or scenery, raw ingredients or mid-prep mess, motion blur, big text overlays or captions, \
-black bars, phone screens. Pick the single best frame and score it 1 to 10 as a cookbook cover \
-(10 = magazine quality food shot, 5 = usable, 1 = no food visible)."""
+black bars, phone screens. A person may appear only at the edge, never as the subject. Pick the single best frame and score it 1 to 10 as a cookbook cover \
+(10 = magazine quality food shot, 5 = usable, 1 = no food visible), scoring the photo as it will look \
+after cropping to dish_box.
+dish_box: where the finished dish is in the chosen frame, as fractions of its width and height \
+(0 = left/top edge, 1 = right/bottom edge), drawn snugly around the food plus a little margin. The \
+printed photo is cropped to this box, so leave out faces, hands where possible, and captions."""
 
 
 def pick_cover(title, frames):
