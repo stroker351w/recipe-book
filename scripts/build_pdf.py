@@ -31,8 +31,10 @@ CSS = """
                                vertical-align: top; padding-top: 0.12in; } }
 @page blank { @bottom-left { content: none } @bottom-right { content: none } }
 .blank { page: blank; break-before: page; }
+@page photo:left, @page photo:right { margin: 0; }
 @page photo { margin: 0; @bottom-left { content: none } @bottom-right { content: none } }
 @page plain { @bottom-left { content: none } @bottom-right { content: none } }
+html, body { margin: 0; padding: 0; }
 html { font: 10.5pt/1.5 Inter, Helvetica, sans-serif; color: #2b2420; }
 h1, h2, h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; }
 .title-page { page: plain; text-align: center; padding-top: 2.6in; break-after: right; }

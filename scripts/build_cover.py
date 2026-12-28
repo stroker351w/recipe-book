@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from common import CATEGORIES, CONFIG, DOCS, VOLUMES_FILE, load_json, load_recipes  # noqa: E402
 
 TRIM_W, TRIM_H = 8.5, 11.0
-WRAP = 0.75  # casewrap: the printed sheet wraps 0.75 in around the board edges (bleed included)
+WRAP = 0.875  # casewrap: 0.75 in wrap around the boards + 0.125 in bleed on each outer edge (Lulu)
 
 # Lulu hardcover spine table (Lulu Book Creation Guide): (max pages, spine inches)
 SPINE_TABLE = [(84, 0.25), (140, 0.5), (168, 0.625), (194, 0.688), (222, 0.75), (250, 0.813),
@@ -63,6 +63,7 @@ def cover_html(vol, recipes, W, H, spine):
     spine_x = WRAP + TRIM_W
     front_x = spine_x + spine
     top = WRAP
+    # Artwork positions below were laid out for a 0.75 in wrap; keep them centred on the boards.
     photos = pick_photos(recipes, 13)
     tile, gap = 2.13, 0.15
     grid_w = 3 * tile + 2 * gap
