@@ -39,6 +39,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Start from the latest main (a queued run may have been dispatched before earlier runs pushed)
+        run: git fetch --depth 1 origin main && git reset --hard origin/main
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
