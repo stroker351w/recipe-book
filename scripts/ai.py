@@ -182,7 +182,7 @@ black bars, phone screens. A person may appear only at the edge, never as the su
 (10 = magazine quality food shot, 5 = usable, 1 = no food visible), scoring the photo as it will look \
 after cropping to dish_box.
 dish_box: where the finished dish is in the chosen frame, as fractions of its width and height \
-(0 = left/top edge, 1 = right/bottom edge), drawn snugly around the food plus a little margin. The \
+(0 = left/top edge, 1 = right/bottom edge), drawn tightly around the food itself (the plate, bowl or pan holding it), with no extra margin. The \
 printed photo is cropped to this box, so leave out faces, hands where possible, and captions."""
 
 
