@@ -1,17 +1,17 @@
 {
   "id": "0196-thanksgiving-leftover-tacos-with-stuffing-crusted",
   "seq": 196,
-  "title": "Thanksgiving Leftover Tacos with Stuffing-Crusted Shells",
-  "description": "Crispy flour tortilla shells coated in gravy and crushed stuffing mix, baked into taco shape and piled high with all your favorite Thanksgiving leftovers. A fun, crunchy upgrade to the usual day-after sandwich.",
+  "title": "Leftover Thanksgiving Tacos with Stuffing-Crusted Shells",
+  "description": "Flour tortillas dipped in gravy, coated in crushed stuffing mix and baked into crispy taco shells, then loaded with turkey, stuffing, potatoes and cranberry sauce. A fun, handheld way to give Thanksgiving leftovers a second life.",
   "category": "Chicken & Poultry",
   "servings": "4",
   "prep_time": "10 min",
   "cook_time": "5 min",
   "ingredients": [
     {
-      "section": "Stuffing-Crusted Shells",
+      "section": "Taco Shells",
       "items": [
-        "1 box (6 oz) stuffing mix, crushed",
+        "1 box (6 oz) stuffing mix, crushed fine",
         "1 cup turkey gravy",
         "~8 small flour tortillas"
       ]
@@ -28,8 +28,21 @@
       ]
     }
   ],
-  "steps": [],
-  "tips": [],
+  "steps": [
+    "Preheat the oven to 400°F.",
+    "Crush the stuffing mix further and spread it in a shallow plate or bowl.",
+    "Pour the 1 cup of gravy into a second shallow plate.",
+    "Dip one side of a tortilla into the gravy to coat.",
+    "Press the gravy-coated side into the crushed stuffing mix to coat evenly.",
+    "Drape the tortilla coated side up over the bars of an oven rack so it hangs in a taco shape; repeat with remaining tortillas.",
+    "Bake for 3 to 5 minutes until crisp and set.",
+    "Fill each shell with scalloped potatoes and stuffing, then top with sliced turkey.",
+    "Drizzle with more gravy, spoon on cranberry sauce and sprinkle with fried onions. Serve right away."
+  ],
+  "tips": [
+    "Use any Thanksgiving leftovers you have; the stuffing-crusted shell is the star.",
+    "Prop the oven rack on upturned containers while draping the tortillas so they hang freely before baking."
+  ],
   "creator": "Josh Elkin",
   "platform": "Instagram",
   "source_url": "https://www.instagram.com/reel/DRh17NEkk3I/",

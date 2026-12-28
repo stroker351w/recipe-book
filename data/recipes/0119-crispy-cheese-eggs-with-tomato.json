@@ -2,30 +2,37 @@
   "id": "0119-crispy-cheese-eggs-with-tomato",
   "seq": 119,
   "title": "Crispy Cheese Eggs with Tomato",
-  "description": "Shredded mozzarella melts into a lacy, golden crust that cradles fried eggs and juicy tomato slices, then gets folded like an omelet. A quick, low-carb breakfast with an irresistibly crunchy cheese shell.",
+  "description": "A crunchy, golden lace of fried mozzarella cradles two sunny eggs and fresh tomato slices, folded over like an omelet. It's a quick, low-carb breakfast with an irresistibly crispy bite.",
   "category": "Breakfast & Brunch",
   "servings": "1",
   "prep_time": "3 min",
-  "cook_time": "8 min",
+  "cook_time": "6 min",
   "ingredients": [
     {
       "section": "",
       "items": [
-        "~1 1/2 cups shredded mozzarella cheese",
+        "~1 cup shredded mozzarella cheese",
         "2 large eggs",
-        "2 slices tomato, ~1/4 inch thick",
-        "~1/4 tsp dried oregano or Italian seasoning",
-        "Salt, to taste",
-        "Black pepper, to taste",
+        "2 slices tomato",
+        "~1/4 tsp salt",
+        "~1/4 tsp black pepper",
+        "~1/4 tsp dried oregano",
         "Ketchup, to taste, for serving"
       ]
     }
   ],
-  "steps": [],
+  "steps": [
+    "Scatter the shredded mozzarella in an even layer across a dry nonstick skillet set over medium heat.",
+    "Once the cheese starts to melt, crack the eggs onto one side of the cheese.",
+    "Lay the tomato slices on the cheese beside the eggs.",
+    "Season with salt, pepper and oregano.",
+    "Cook for ~4-5 minutes, until the egg whites are set and the cheese underneath is deeply golden and crispy.",
+    "Fold the crispy cheese over the eggs and tomatoes with a spatula and slide onto a plate.",
+    "Drizzle with ketchup and serve hot."
+  ],
   "tips": [
-    "Use a nonstick pan so the cheese crust releases cleanly when you fold it.",
-    "Wait until the cheese is deeply golden and crisp underneath before folding; it will lift off the pan easily when ready.",
-    "Covering the pan briefly helps set the egg whites without overcooking the crust."
+    "Use low-moisture mozzarella for the crispiest cheese crust; no oil is needed in a nonstick pan.",
+    "Let the cheese get fully golden before folding so it holds its shape and stays crunchy."
   ],
   "creator": "Kyle Istook",
   "platform": "Facebook",

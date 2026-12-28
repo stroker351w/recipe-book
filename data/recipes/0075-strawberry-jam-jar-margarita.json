@@ -2,7 +2,7 @@
   "id": "0075-strawberry-jam-jar-margarita",
   "seq": 75,
   "title": "Strawberry Jam Jar Margarita",
-  "description": "A clever, no-waste margarita shaken right in a nearly empty jam jar, where the last bits of fruity preserves sweeten the tequila and lime. Finished with a salted rim and a fresh strawberry, it's a cheerful single-serve cocktail.",
+  "description": "A clever, nearly mess-free margarita shaken right in an almost-empty jar of preserves, so the last bits of fruity jam sweeten the cocktail. Bright, tart and lightly salty, it's a fun way to finish off any jar of jam.",
   "category": "Drinks",
   "servings": "1",
   "prep_time": "5 min",
@@ -13,19 +13,25 @@
       "items": [
         "1 1/4 oz silver tequila",
         "1/2 oz orange liqueur",
-        "1-2 tbsp strawberry preserves (the leftovers in a nearly empty jar)",
+        "1-2 tbsp strawberry preserves (or the leftovers in a nearly empty jar)",
         "1 lime, juiced",
         "~1 cup ice, plus more for serving",
-        "Flaky salt, for the rim (optional)",
+        "Flaky salt, for rimming (optional)",
         "1 fresh strawberry, for garnish (optional)"
       ]
     }
   ],
-  "steps": [],
+  "steps": [
+    "Start with a nearly empty jar of preserves, or add 1 to 2 tablespoons of preserves to a jar or shaker.",
+    "Add the tequila, orange liqueur, lime juice and ice to the jar.",
+    "Cover tightly with the lid and shake until slightly frothy.",
+    "Rim a serving glass with flaky salt, or rim the jar itself if serving from it.",
+    "Pour into the glass over fresh ice, or serve right in the jar with more ice if desired.",
+    "Garnish with a fresh strawberry and serve."
+  ],
   "tips": [
     "Any flavor of jam or preserves works, so the flavor combinations are endless.",
-    "If your jam jar has no lid, combine everything in a cocktail shaker instead.",
-    "No extra sweetener is needed; the leftover jam provides just enough fruit and sweetness to balance the cocktail."
+    "Shaking in the jam jar means no extra dishes and gets every last bit of fruit out of the jar."
   ],
   "creator": "Allrecipes",
   "platform": "Instagram",
