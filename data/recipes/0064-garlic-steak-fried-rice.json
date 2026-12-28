@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame: a close-up of the finished garlic steak fried rice in a dark bowl, topped with crisp garlic, green onions and seared steak. It is sharp, well lit and appetizing. The caption sits just abov",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.03,
+      "right": 1.0,
+      "bottom": 0.98
+    },
+    "notes": "A dark bowl of garlic steak fried rice topped with green onions, steak pieces and crispy garlic, with no people or text visible."
+  },
+  "photo_ok": true
 }

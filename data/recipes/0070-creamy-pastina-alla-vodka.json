@@ -58,5 +58,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "The plated pastina alla vodka is the clear subject, in sharp focus and well lit, with a basil garnish, grated parmesan and an appetizing spoonful lifted in the foreground. Points come off for the smal",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "vodka.",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.77
+    },
+    "notes": "Close-up of creamy orange pastina alla vodka with basil and grated cheese, a spoonful lifted above the plate, and a burned-in caption reading 'vodka.' near the bottom center that the box cannot fully exclude."
+  },
+  "photo_ok": false
 }

@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: golden, crispy birria tacos with cilantro and onion are sharp and well lit on the griddle. They are still cooking rather than plated, and the tacos are cut off at the frame edges, but the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.98
+    },
+    "notes": "Several birria tacos with onion and cilantro cook on a flat-top griddle, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

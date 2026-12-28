@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame, and a strong one: an overhead shot of freshly baked chocolate chip cookies with glossy melted chocolate and flaky salt on crinkled parchment. It is sharp, warmly lit and appetizing. The bo",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "CHIP COOKIES",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.03,
+      "right": 0.94,
+      "bottom": 1.0
+    },
+    "notes": "Five chocolate chip cookies on crinkled parchment with a partially cropped caption reading \"CHIP COOKIES\" at the top edge."
+  },
+  "photo_ok": false
 }

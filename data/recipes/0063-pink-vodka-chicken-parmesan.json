@@ -80,5 +80,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Finished chicken parmesan with bubbly browned cheese, basil garnish and vodka sauce over fettuccine, sharp and appetizing. The plate is hand-held at a slight tilt, a thumb shows at the bottom edge, an",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.04,
+      "top": 0.12,
+      "right": 0.99,
+      "bottom": 0.9
+    },
+    "notes": "Chicken parmesan with melted cheese and basil over fettuccine in pink vodka sauce on a white plate, held by a hand at the bottom edge, with no burned-in text."
+  },
+  "photo_ok": true
 }

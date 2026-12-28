@@ -49,5 +49,19 @@
   "cover_checked": "ok",
   "cover_score": 3,
   "cover_note": "No plated dish appears anywhere in the video. Frame 19 is the best of what's available: the finished French toast stacked on the warming rack and the cooked bacon on the griddle, with no person or han",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "this and spending the day relaxing by the pool",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.52,
+      "right": 0.97,
+      "bottom": 0.65
+    },
+    "notes": "Bacon on a griddle and French toast on a warming rack by a pool; a caption overlaps the top of the food, so the box is cropped to exclude it and cuts off the upper edge of the toast."
+  },
+  "photo_ok": false
 }
