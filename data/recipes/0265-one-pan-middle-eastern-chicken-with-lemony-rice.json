@@ -89,5 +89,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Overhead shot of the finished one-pan chicken and rice with yogurt sauce, herbs, tomatoes and onions; sharp, well lit, no people or text. The dish fills the frame, though the pan runs off the left and",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A close-up of spiced chicken pieces over rice with tomatoes, red onion, cucumber, yogurt sauce and herbs fills the frame, with no people or text visible."
+  },
+  "photo_ok": true
 }

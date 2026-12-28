@@ -87,5 +87,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 27 is a styled overhead spread of the finished sheet pan of tandoori chicken. It shows lime halves, saffron rice, mango-pomegranate salsa, mint sauce and tortillas, with no text overlay and no h",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Overhead shot of tandoori chicken with peppers, lime, yellow rice, tortillas, salsa and mint sauce, with no people or text visible."
+  },
+  "photo_ok": true
 }

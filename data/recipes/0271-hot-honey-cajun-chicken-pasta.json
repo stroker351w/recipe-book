@@ -63,5 +63,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 2 shows the full plated dish with garlic bread, sharp and well lit, with the whole plate in view. Two drawbacks: the caption text slightly overlaps the top edge of the bread, and fingers are vis",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.01,
+      "right": 0.94,
+      "bottom": 0.93
+    },
+    "notes": "A plate of creamy Cajun chicken rigatoni with cheesy garlic toast sits on a wooden board, with only fingers holding the plate at the right edge and no burned-in text."
+  },
+  "photo_ok": true
 }

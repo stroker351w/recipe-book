@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 26 is a close-up of the finished creamy zucchini pasta in the pan. It is sharp, warmly lit and has no caption overlay, and the pasta tubes and sauce texture show clearly. Only a hand and the spo",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 0.88
+    },
+    "notes": "Close-up of creamy green zucchini ditalini pasta being stirred with a wooden spoon in a pan, with no people or text visible."
+  },
+  "photo_ok": true
 }

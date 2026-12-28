@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 3 shows the finished mac and cheese with bacon and scallions and a stretchy cheese pull in warm natural light, with no text overlay. Frame 2 is nicely garnished but has a caption across the cent",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.07,
+      "right": 1.0,
+      "bottom": 0.94
+    },
+    "notes": "A skillet of cheesy cavatappi mac and cheese with bacon and green onions is being lifted with a spoon, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

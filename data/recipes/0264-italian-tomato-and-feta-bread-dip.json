@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 26 is a sharp, sunlit close-up of toasted bread piled with the finished tomato, feta and olive dip, with more of the dip glistening in the bowl behind it. It is the clearest view of the complete",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "Close-up of toasted ciabatta topped with tomato, pepper and feta dip, held up against a blurred background with no readable text."
+  },
+  "photo_ok": true
 }

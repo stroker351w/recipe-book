@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 2 shows the plated pot pie in a white bowl with no text overlay. The golden cheddar biscuit, creamy chicken filling, carrots and peas are in focus and well lit. Once cropped, only a sliver of ap",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.07,
+      "top": 0.2,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Chicken pot pie with a cheesy biscuit topping fills a white bowl, and a person in a maroon shirt with a logo patch is visible in the upper right corner."
+  },
+  "photo_ok": false
 }

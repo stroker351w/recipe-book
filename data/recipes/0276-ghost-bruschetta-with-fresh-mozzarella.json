@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 31 shows the finished ghost bruschetta close up on a black tray, sharp and well lit, with no text overlay, hands or people. The decor sits in the upper background and is cropped out by the box, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.02,
+      "right": 1.0,
+      "bottom": 0.99
+    },
+    "notes": "Ghost-shaped mozzarella bruschetta with balsamic eyes on a black board, with no people or text visible."
+  },
+  "photo_ok": true
 }

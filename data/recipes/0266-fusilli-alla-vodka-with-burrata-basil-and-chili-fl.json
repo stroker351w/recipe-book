@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 9,
   "cover_note": "Frame 31 shows the finished fusilli alla vodka in its white skillet from overhead, topped with burrata, basil, chili flakes and parmesan. It is sharp and evenly lit, with no hands, text overlays or mo",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Overhead shot of fusilli in a creamy tomato-vodka sauce topped with burrata, basil and chili flakes in a white pan, with no people or text visible."
+  },
+  "photo_ok": true
 }

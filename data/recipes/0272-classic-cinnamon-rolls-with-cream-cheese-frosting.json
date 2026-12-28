@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 32 is the only frame with no text overlay and shows the baked cinnamon rolls close up, in focus and warmly lit, with clear golden swirls. It loses points because the oven rack crosses the top ro",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of baked cinnamon rolls filling the frame in a pan, with no frosting visible, no people, and no text."
+  },
+  "photo_ok": true
 }

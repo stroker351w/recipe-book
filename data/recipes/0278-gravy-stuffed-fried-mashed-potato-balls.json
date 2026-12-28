@@ -57,5 +57,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 30 shows the finished, plated gravy-stuffed potato ball cut open with gravy flowing out, alongside meatloaf and roasted carrots. It is the money shot for this recipe: in focus, well lit and appe",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 0.87
+    },
+    "notes": "A fried mashed potato ball cut open with gravy spilling out, next to meatloaf and roasted carrots; a small overlay of a person's head wearing a cap and glasses appears at the bottom left, and no caption text is visible."
+  },
+  "photo_ok": false
 }

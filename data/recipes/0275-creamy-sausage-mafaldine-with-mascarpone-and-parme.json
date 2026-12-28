@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 31 shows the finished, plated mafaldine in its speckled bowl with no hands, utensils or motion blur. The sauce is creamy and well lit, with parsley and parmesan garnish, and the pasta is in shar",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.84
+    },
+    "notes": "A speckled ceramic bowl of creamy sausage mafaldine with herbs sits on marble, with a pan of more pasta behind it; no people or text are visible."
+  },
+  "photo_ok": true
 }
