@@ -84,5 +84,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 32 shows the full plate of crispy tacos with chipotle sauce and salsa, sharp, well lit and with no hands in view. Cropping to the food leaves out most of the title caption, though the text sits ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 0.97
+    },
+    "notes": "Overhead shot of crispy chicken mini tacos on a blue-rimmed plate with chipotle sauce and pico de gallo, no people or text visible."
+  },
+  "photo_ok": true
 }

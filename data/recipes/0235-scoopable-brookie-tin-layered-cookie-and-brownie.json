@@ -80,5 +80,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 7 shows the finished, baked brookie tin from overhead. It is sharp and well lit, with golden cookie dough, glossy brownie and chocolate discs, and no hands in view. The small 'ASMR volume up' ca",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.05,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Overhead shot of a round tin filled with baked cookie dough and brownie mounds topped with chocolate chips and discs, with no people or text visible."
+  },
+  "photo_ok": true
 }

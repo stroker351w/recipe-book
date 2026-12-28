@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 31 is an overhead shot of the finished char siu over rice with cucumber slices in a white bowl. It is well lit, sharp and has no caption overlay. A hand only touches the bowl edge at the lower r",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.02,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "Bowl of sliced char siu pork over white rice with cucumber slices; only fingers holding the bowl at the right edge, no text present."
+  },
+  "photo_ok": true
 }

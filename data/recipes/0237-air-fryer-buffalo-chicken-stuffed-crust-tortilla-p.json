@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 26 shows the finished, golden air-fried tortilla pizza centered on a white plate. It is well lit and in focus, with no hands holding the food. The caption overlaps the bottom tip of the pizza, s",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "You get a stuffed crust Buffalo Chicken Pizza",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.06,
+      "right": 0.98,
+      "bottom": 0.77
+    },
+    "notes": "A cheesy triangular tortilla pizza slice sits on a white plate with a two-line caption over its lower tip, so the box is cut off above the caption and leaves out part of the slice's tip."
+  },
+  "photo_ok": false
 }

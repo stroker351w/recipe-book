@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 2 is a close, sharp, well-lit shot of the finished rigatoni ragù in a white bowl. It is topped with grated Parmesan and a fresh basil sprig, with no hands, people or text in view. The pasta fill",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.04,
+      "right": 1.0,
+      "bottom": 0.98
+    },
+    "notes": "Close-up of rigatoni with braised beef ragù topped with grated parmesan and fresh basil in a white bowl, with no people or text visible."
+  },
+  "photo_ok": true
 }

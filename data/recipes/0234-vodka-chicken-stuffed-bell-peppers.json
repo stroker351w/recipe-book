@@ -61,5 +61,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 31 shows both baked stuffed peppers on a dark plate, golden breadcrumb crust with parsley, well lit and sharp. The flaw is the 'Bake & enjoy!' caption across the top pepper, which the crop can't",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Bake & enjoy!",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.05,
+      "top": 0.08,
+      "right": 0.93,
+      "bottom": 1.0
+    },
+    "notes": "Two baked stuffed red bell peppers topped with golden breadcrumbs, melted cheese and parsley fill the frame, with a caption at the top that the box leaves out."
+  },
+  "photo_ok": false
 }

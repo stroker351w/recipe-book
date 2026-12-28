@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 2 shows the finished rigatoni with an intact burrata centered on top. The burrata is fresh, the dish is garnished with herbs and well lit, and no hands or utensils are in the shot. The caption s",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.03,
+      "right": 1.0,
+      "bottom": 0.98
+    },
+    "notes": "Skillet of rigatoni with sausage, vodka sauce and burrata fills the frame; only an unreadable fragment of cropped text shows at the very top edge, so the box starts just below it."
+  },
+  "photo_ok": true
 }

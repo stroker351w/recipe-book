@@ -47,5 +47,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 32 shows the plated burrata spaghetti in a white bowl with no text overlay, no hands and no motion blur, so the dish is clearly the subject. The lighting is a bit flat and the fork intrudes slig",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Close-up of spaghetti with roasted cherry tomatoes topped with burrata and black pepper on a white plate, with a fork at the top right; no people or text are visible."
+  },
+  "photo_ok": true
 }

@@ -68,5 +68,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Fully garnished baked tortilla cups with guacamole, sour cream and cilantro in a speckled dish. No hands, no text, sharp and well lit. Frame 27 is closer but crops the dish awkwardly. Frame 26 shows t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Baked tortilla cups filled with beef, peppers and melted cheese, topped with avocado cream, sour cream and cilantro, fill the frame with no people or text."
+  },
+  "photo_ok": true
 }

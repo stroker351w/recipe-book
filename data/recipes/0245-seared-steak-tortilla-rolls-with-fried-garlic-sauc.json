@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 30 shows the complete plated dish: grilled steak tortilla rolls, one cut open to show the steak filling, with fries and the garlic sauce bowl. No hands are in the shot, it is in focus and well l",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.05,
+      "right": 1.0,
+      "bottom": 0.8
+    },
+    "notes": "A plate of seared tortilla rolls with steak, fries, and a dipping sauce, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

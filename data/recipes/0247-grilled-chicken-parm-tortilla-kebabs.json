@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 32 shows the finished, glazed kebabs over a tray of more skewers, sharp and well lit with appetizing caramelized layers. Unlike frame 0, it has no caption overlay. Fingertips appear only at the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.12,
+      "top": 0.0,
+      "right": 0.96,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of glazed, layered grilled kebabs on skewers over a metal tray, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

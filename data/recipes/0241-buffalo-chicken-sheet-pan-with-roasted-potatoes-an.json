@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 27 shows the finished sheet pan close up, fully dressed with buffalo sauce, ranch, feta and herbs, and no hands or person in view. It is well lit and in focus. The crop to the pan cuts out the k",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "doesn't get any better than the cleanup with a meal made all-in-one pan",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A sheet pan of buffalo chicken, roasted potatoes, cauliflower, peppers and onions fills the frame, with a white caption overlaid at the lower left that the box cannot fully exclude because the food extends around it."
+  },
+  "photo_ok": false
 }
