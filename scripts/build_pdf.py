@@ -119,7 +119,7 @@ def recipe_html(r, root, band="", compact=False):
     return f"""
 <section class="recipe{' compact' if compact else ''}" id="r-{r['id']}">{band}
   <table class="top"><tr>
-    <td class="p"><img class="pic" src="{root}/{r['cover']}"></td>
+    {"" if r.get("no_photo") else f'<td class="p"><img class="pic" src="{root}/{r["cover"]}"></td>'}
     <td>
       <div class="cat">{escape(r['category'])}</div>
       <h1>{escape(r['title'])}</h1>

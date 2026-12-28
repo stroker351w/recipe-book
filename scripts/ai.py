@@ -1,6 +1,7 @@
 """Claude calls: turn video evidence into a recipe, and write volume titles/forewords."""
 import base64
 import json
+from pathlib import Path
 
 import anthropic
 
@@ -157,42 +158,91 @@ def write_volume_intro(number, recipes, earlier_titles, date_range, keep_title=N
     return _call_json([{"type": "text", "text": text}], VOLUME_SCHEMA, VOLUME_SYSTEM, max_tokens=4000)
 
 
+BOX = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["left", "top", "right", "bottom"],
+    "properties": {k: {"type": "number"} for k in ("left", "top", "right", "bottom")},
+}
+
 COVER_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
-    "required": ["best_frame", "score", "reason", "dish_box"],
+    "required": ["best_frame", "usable", "score", "reason", "dish_box"],
     "properties": {
         "best_frame": {"type": "integer"},
-        "dish_box": {
-            "type": "object",
-            "additionalProperties": False,
-            "required": ["left", "top", "right", "bottom"],
-            "properties": {k: {"type": "number"} for k in ("left", "top", "right", "bottom")},
-        },
+        "usable": {"type": "boolean"},
+        "dish_box": BOX,
         "score": {"type": "integer"},
         "reason": {"type": "string"},
     },
 }
 
-COVER_SYSTEM = """You pick the cover photo for a recipe in a printed family cookbook. The photo fills a \
-whole 8.5 x 11 inch page, so the finished dish must be the clear subject: plated, served or just out of \
-the oven, in focus, well lit and appetizing. Rank frames down for: a person or face as the main subject, \
-kitchens or scenery, raw ingredients or mid-prep mess, motion blur, big text overlays or captions, \
-black bars, phone screens. A person may appear only at the edge, never as the subject. Pick the single best frame and score it 1 to 10 as a cookbook cover \
-(10 = magazine quality food shot, 5 = usable, 1 = no food visible), scoring the photo as it will look \
-after cropping to dish_box.
-dish_box: where the finished dish is in the chosen frame, as fractions of its width and height \
-(0 = left/top edge, 1 = right/bottom edge), drawn tightly around the food itself (the plate, bowl or pan holding it), with no extra margin. The \
-printed photo is cropped to this box, so leave out faces, hands where possible, and captions."""
+COVER_SYSTEM = """You pick the photo for a recipe in a printed family cookbook. The printed photo is a \
+small portrait rectangle (about 2.35 x 2.75 in) cut out of the frame around dish_box, and it must show ONLY food.
+
+Hard rules for the photo after cropping:
+- No people: no faces, heads, torsos, arms, clothing or bodies. Hands or fingers holding or serving the food \
+are fine as long as they don't hide it.
+- No burned-in text: captions, subtitles, titles, watermarks or usernames must fall outside dish_box.
+- The finished (or at least cooked) dish is the subject, in focus.
+
+Choose the frame where a crop can satisfy all of this best, preferring finished, plated food. dish_box is \
+fractions of the frame's width and height (0 = left/top, 1 = right/bottom): draw it tightly around the food, \
+and shrink or shift it to keep people and text out even if that cuts off some of the plate. The box should \
+still be at least about 40% of the frame width so the print stays sharp.
+usable = false only if no frame can give a food-only crop like that (for example the video never shows the \
+food, or text and people cover it in every frame).
+score: 1 to 10 as a cookbook photo after cropping (10 = magazine quality, 5 = fine, 1 = no food)."""
 
 
 def pick_cover(title, frames):
-    """frames: [(seconds, Path)]. Returns {'best_frame', 'score', 'reason'}."""
+    """frames: [(seconds, Path)]. Returns {'best_frame', 'usable', 'score', 'reason', 'dish_box'}."""
     content = []
     for i, (t, path) in enumerate(frames):
         content.append({"type": "text", "text": f"Frame {i}"})
         content.append({"type": "image", "source": {
             "type": "base64", "media_type": "image/jpeg",
             "data": base64.standard_b64encode(path.read_bytes()).decode()}})
-    content.append({"type": "text", "text": f"Recipe: {title}. Which frame is the best cover?"})
-    return _call_json(content, COVER_SCHEMA, COVER_SYSTEM, max_tokens=2000, effort="low")
+    content.append({"type": "text", "text": f"Recipe: {title}. Which frame, and where is the dish?"})
+    return _call_json(content, COVER_SCHEMA, COVER_SYSTEM, max_tokens=3000, effort="medium")
+
+
+AUDIT_SCHEMA = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["food_visible", "person_visible", "caption_text", "profanity", "dish_box", "notes"],
+    "properties": {
+        "food_visible": {"type": "boolean"},
+        "person_visible": {"type": "boolean"},
+        "caption_text": {"type": "string"},
+        "profanity": {"type": "boolean"},
+        "dish_box": BOX,
+        "notes": {"type": "string"},
+    },
+}
+
+AUDIT_SYSTEM = """You check one photo before it prints in a family cookbook. Report exactly what you see.
+- food_visible: the dish (or cooked food) is clearly visible and is the main subject.
+- person_visible: any face, head, torso, arm, clothing or body is visible. Hands or fingers holding food do \
+NOT count, nor does a tiny sliver of sleeve at the very edge.
+- caption_text: every piece of burned-in text you can read (captions, subtitles, titles, watermarks, \
+usernames), verbatim; empty string if none. Text printed on packaging or jars counts only if it is a caption.
+- profanity: any swear word or crude language in that text, even partly hidden or censored.
+- dish_box: a box (fractions of width and height) around the food that leaves out people and text, as \
+tight as needed.
+- notes: one short sentence."""
+
+
+def audit_photo(title, path):
+    content = [
+        {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg",
+                                     "data": base64.standard_b64encode(Path(path).read_bytes()).decode()}},
+        {"type": "text", "text": f"Recipe: {title}. Check this photo."},
+    ]
+    return _call_json(content, AUDIT_SCHEMA, AUDIT_SYSTEM, max_tokens=2000, effort="low")
+
+
+def photo_passes(audit):
+    return audit["food_visible"] and not audit["person_visible"] and not audit["caption_text"].strip() \
+        and not audit["profanity"]

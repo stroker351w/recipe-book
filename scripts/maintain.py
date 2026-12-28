@@ -71,70 +71,102 @@ def crop_to_dish(path, box, aspect=2.35 / 2.75, min_frac=0.45):
     im.crop((int(x0), int(y0), int(x0 + w), int(y0 + h))).save(path, quality=93)
 
 
-def fix_cover(r):
+def _small(path, out):
+    from PIL import Image
+    im = Image.open(path).convert("RGB")
+    im.thumbnail((768, 1366))
+    im.save(out, quality=85)
+    return out
+
+
+def _audit_cover(r):
     import ai
+    work = WORK / r["id"]
+    work.mkdir(parents=True, exist_ok=True)
+    res = ai.audit_photo(r["title"], _small(DOCS / r["cover"], work / "audit.jpg"))
+    r["photo_audit"] = res
+    r["photo_ok"] = ai.photo_passes(res)
+    return res
+
+
+def fix_cover(r):
+    """Pick a food-only photo: try frames until a cropped result passes the audit."""
+    import ai
+    from PIL import Image
     if r.get("platform") == "Web":
-        r["cover_checked"] = "web"
-        return False
+        res = _audit_cover(r)
+        if not r["photo_ok"]:
+            crop_to_dish(DOCS / r["cover"], res["dish_box"], min_frac=0.38)
+            res = _audit_cover(r)
+            r["no_photo"] = not r["photo_ok"]
+        return True
     work = WORK / r["id"]
     try:
         dl = fetch(r, work)
     except Exception as e:
-        r["cover_checked"] = "video unavailable"
         print(f"  can't re-download: {str(e).splitlines()[0][:120]}")
-        return False
+        res = _audit_cover(r)  # fall back to cropping what we have
+        if not r["photo_ok"]:
+            crop_to_dish(DOCS / r["cover"], res["dish_box"], min_frac=0.38)
+            _audit_cover(r)
+        r["no_photo"] = not r["photo_audit"]["food_visible"] or r["photo_audit"]["profanity"]
+        return True
     if not dl["video"]:
-        r["cover_checked"] = "no video"
         return False
     crop = media.detect_crop(dl["video"])
     frames = media.extract_frames(dl["video"], work, count=32, crop=crop)
-    # The creator's own thumbnail is often the best shot of the finished dish.
     thumb = None
     if dl.get("thumbnail") and Path(dl["thumbnail"]).exists():
-        from PIL import Image
         im = Image.open(dl["thumbnail"]).convert("RGB")
         if min(im.size) >= 400:
             thumb = work / "thumb_full.jpg"
             im.save(thumb, quality=95)
-            small = work / "thumb_small.jpg"
-            im.thumbnail((768, 1366))
-            im.save(small, quality=85)
-            frames.append((-1.0, small))
-    pick = ai.pick_cover(r["title"], frames)
-    idx = min(max(pick["best_frame"], 0), len(frames) - 1)
-    if frames[idx][0] < 0:
-        shutil.copy(thumb, DOCS / r["cover"])
-        print("  using the video's thumbnail")
-    else:
-        media.save_full_frame(dl["video"], frames[idx][0], DOCS / r["cover"], crop=crop)
-    crop_to_dish(DOCS / r["cover"], pick.get("dish_box"))
+            frames.append((-1.0, _small(thumb, work / "thumb_small.jpg")))
+    tried, best = set(), None
+    for attempt in range(3):
+        options = [f for i, f in enumerate(frames) if i not in tried]
+        index_map = [i for i in range(len(frames)) if i not in tried]
+        if not options:
+            break
+        pick = ai.pick_cover(r["title"], options)
+        k = min(max(pick["best_frame"], 0), len(options) - 1)
+        idx = index_map[k]
+        tried.add(idx)
+        if not pick["usable"] and attempt == 0:
+            print(f"  no usable frame: {pick['reason'][:100]}")
+        out = DOCS / r["cover"]
+        if frames[idx][0] < 0:
+            shutil.copy(thumb, out)
+        else:
+            media.save_full_frame(dl["video"], frames[idx][0], out, crop=crop)
+        crop_to_dish(out, pick["dish_box"], min_frac=0.38)
+        res = _audit_cover(r)
+        r["cover_score"], r["cover_note"] = pick["score"], pick["reason"][:200]
+        print(f"  try {attempt + 1}: frame {idx}, score {pick['score']}, person {res['person_visible']}, "
+              f"text {res['caption_text'][:40]!r}")
+        if r["photo_ok"]:
+            break
+        bad = (not res["food_visible"]) * 4 + res["person_visible"] * 2 + bool(res["caption_text"].strip()) \
+            + res["profanity"] * 9
+        if best is None or bad < best[0]:
+            best = (bad, out.read_bytes(), dict(res), pick["score"], pick["reason"][:200])
+    if not r["photo_ok"] and best:
+        out.write_bytes(best[1])
+        r["photo_audit"], r["cover_score"], r["cover_note"] = best[2], best[3], best[4]
+    a = r["photo_audit"]
+    r["no_photo"] = (not a["food_visible"]) or a["profanity"]
     r["cover_checked"] = "ok"
     r["cover_cropped"] = True
-    r["cover_score"] = pick["score"]
-    r["cover_note"] = pick["reason"][:200]
-    print(f"  cover frame {idx} at {frames[idx][0]:.1f}s, score {pick['score']}")
     shutil.rmtree(work, ignore_errors=True)
     return True
 
 
-def crop_existing(r):
-    """No re-download: look at the current cover and crop people out around the food."""
-    import ai
-    path = DOCS / r["cover"]
-    from PIL import Image
-    im = Image.open(path).convert("RGB")
-    small = WORK / f"{r['id']}-small.jpg"
-    small.parent.mkdir(parents=True, exist_ok=True)
-    im.copy().resize((min(768, im.width), int(im.height * min(768, im.width) / im.width))).save(small, quality=85)
-    pick = ai.pick_cover(r["title"], [(0.0, small)])
-    before = im.size
-    crop_to_dish(path, pick.get("dish_box"))
-    r["cover_cropped"] = True
-    r["cover_score"] = pick["score"]
-    r["cover_note"] = pick["reason"][:200]
-    after = Image.open(path).size
-    print(f"  {before} -> {after}, score {pick['score']}")
-    return after != before
+def audit(r):
+    """Cheap check of the current photo; no download."""
+    res = _audit_cover(r)
+    print(f"  ok {r['photo_ok']}: person {res['person_visible']}, text {res['caption_text'][:50]!r}, "
+          f"profanity {res['profanity']}")
+    return False
 
 
 def redo(r):
@@ -171,11 +203,12 @@ def redo(r):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("job", choices=["covers", "redo", "crop"])
+    ap.add_argument("job", choices=["covers", "redo", "audit"])
     ap.add_argument("--ids", nargs="*", default=[])
     ap.add_argument("--volumes", nargs="*", type=int, default=[])
     ap.add_argument("--force", action="store_true", help="covers: redo ones already checked")
     ap.add_argument("--max-score", type=int, default=0, help="covers: only redo ones scored at or below this")
+    ap.add_argument("--failed", action="store_true", help="covers: only photos that failed the audit")
     ap.add_argument("--time-budget", type=int, default=0)
     ap.add_argument("--commit-every", type=int, default=0)
     args = ap.parse_args()
@@ -188,30 +221,24 @@ def main():
             print("Time budget used up; run again to continue.")
             break
         r = load_json(path, None)
-        if args.job == "crop":
-            if r.get("cover_cropped") or r.get("platform") == "Web":
+        if args.job == "covers" and args.failed:
+            if r.get("photo_ok") is not False:
                 continue
-            from PIL import Image
-            w, h = Image.open(DOCS / r["cover"]).size
-            if abs(w / h - 2.35 / 2.75) < 0.02:  # already cropped to the print shape
-                r["cover_cropped"] = True
-                save_json(path, r)
-                continue
-        if args.job == "covers" and args.max_score:
+        elif args.job == "covers" and args.max_score:
             if r.get("cover_checked") == "ok" and (r.get("cover_score") or 0) > args.max_score:
                 continue
         elif args.job == "covers" and r.get("cover_checked") and not args.force:
             continue
         print(f"- {r['id']}")
         try:
-            ok = {"covers": fix_cover, "redo": redo, "crop": crop_existing}[args.job](r)
+            ok = {"covers": fix_cover, "redo": redo, "audit": audit}[args.job](r)
         except Exception as e:
             traceback.print_exc()
             print(f"  failed: {e}")
             ok = False
         save_json(path, r)
-        if ok:
-            changed.add(r["id"])
+        if ok or args.job == "audit":
+            changed.add(r["id"]) if ok else None
             since += 1
         time.sleep(2)
         if args.commit_every and since >= args.commit_every:
