@@ -65,5 +65,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 0 shows the full platter of crispy golden tacos with the Alfredo dipping sauce, plated on parchment over a white fluted platter, and is sharp and evenly lit. It has two drawbacks. The title capt",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "CRISPY CHICKEN ALFREDO TACOS with a creamy Alfredo dipping sauce",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.04,
+      "top": 0.36,
+      "right": 0.79,
+      "bottom": 0.94
+    },
+    "notes": "Overhead shot of crispy chicken Alfredo tacos with a jar of dipping sauce on parchment; only hands are visible, and the box sits below the caption, cutting off the top of the sauce jar and the top taco."
+  },
+  "photo_ok": false
 }

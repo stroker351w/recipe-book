@@ -77,5 +77,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 6 shows the finished twice-baked potato, golden on top, with cheesy broccoli filling visible where a spoonful has been lifted. It is well lit, in focus, and appetizing. Only a fingertip at the c",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "because",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.08,
+      "top": 0.0,
+      "right": 0.93,
+      "bottom": 0.95
+    },
+    "notes": "A twice-baked potato filled with cheddar broccoli soup fills the frame, with a partially cut-off caption word 'because' at the bottom edge and no people visible."
+  },
+  "photo_ok": false
 }

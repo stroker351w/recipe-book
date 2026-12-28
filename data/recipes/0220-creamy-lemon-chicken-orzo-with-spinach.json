@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 7 shows the whole front plate of blackened chicken on creamy spinach orzo with a lemon slice and parsley. The dish is sharp, warmly lit and well centered, and the chicken and orzo fit almost ent",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.04,
+      "right": 0.98,
+      "bottom": 0.85
+    },
+    "notes": "Blackened sliced chicken with a lemon slice and parsley over creamy spinach orzo on a gray plate, with no people or text visible."
+  },
+  "photo_ok": true
 }

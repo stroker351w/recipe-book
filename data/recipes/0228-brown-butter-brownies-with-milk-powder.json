@@ -58,5 +58,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The finished slab of brownies, cut into squares and topped with flaky salt, is sharp and evenly lit in the lower part of the frame. Cropping to the tray removes the person's face. The crop comes out a",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.48,
+      "right": 0.97,
+      "bottom": 0.76
+    },
+    "notes": "A tray of sea-salt-topped brownies cut into squares is the main subject, with a woman's lower face, hair and fleece jacket visible behind it holding a piece, and no burned-in text."
+  },
+  "photo_ok": false
 }

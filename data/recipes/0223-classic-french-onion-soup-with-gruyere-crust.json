@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 31 shows both finished crocks of French onion soup with melted, browned Gruyère dripping down the sides, in focus with no face in the shot. The person in the background is motion-blurred, but th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.3,
+      "right": 1.0,
+      "bottom": 0.98
+    },
+    "notes": "Two crocks of French onion soup with melted, browned cheese spilling over the sides sit in front of an oven, with no people or caption text visible."
+  },
+  "photo_ok": true
 }

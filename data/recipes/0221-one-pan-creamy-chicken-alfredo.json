@@ -63,5 +63,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 2 shows the finished creamy chicken fettuccine in the pan, garnished with parsley, sharp and warmly lit, with no hand in view. Cropping to the pan cuts most of the overlay text, though the 'afte",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "15min dinner after",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.19,
+      "right": 1.0,
+      "bottom": 0.75
+    },
+    "notes": "A stainless skillet of creamy chicken fettuccine alfredo with herbs is the clear subject; the top caption is partly cropped, with '15min' inferred from the visible lower portion of the characters, and 'after' overlaps the lower area of the pan, so the box excludes the 'dinner' text but cannot fully exclude 'after' without cutting off food."
+  },
+  "photo_ok": false
 }

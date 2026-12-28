@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Plated serving bowl of creamy tomato shells on a festive plate with bread, plus the pan behind; well lit, in focus, no people. The 'Serve & Enjoy' caption overlaps the bowl and the candle is close by,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "SERVE & ENJOY",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.2,
+      "top": 0.39,
+      "right": 0.88,
+      "bottom": 0.73
+    },
+    "notes": "A bowl of creamy tomato pasta shells on a festive red plate with bread and a gold spoon; the box covers the bowl below the burned-in caption, so the top of the bowl is cropped out."
+  },
+  "photo_ok": false
 }

@@ -78,5 +78,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 0 shows the finished fried rice with its sauce drizzle and sesame seeds, filling the frame in sharp focus with good lighting. The title caption sits just above the food, so the crop starts below",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "A sheet pan of fried rice with chicken, peas, scallions, sesame seeds and a creamy sriracha drizzle fills the frame, with only fingertips holding the pan at the top right and no burned-in text."
+  },
+  "photo_ok": true
 }
