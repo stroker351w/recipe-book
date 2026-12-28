@@ -60,6 +60,7 @@
   "cover": "media/0173-s-mores-chocolate-chip-cookies.jpg",
   "qr": "media/0173-s-mores-chocolate-chip-cookies-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 1 shows four finished s'mores cookies laid out on parchment over a cooling rack. They are in focus, evenly lit and nicely textured, with melty Hershey's squares and marshmallow showing, and the "
+  "cover_score": 7,
+  "cover_note": "Four finished s'mores cookies, shot top-down and well lit on parchment. The crop leaves out the blurred hand at the bottom. A faint 'How to make' text overlay crosses the top cookies, which lowers the",
+  "cover_cropped": true
 }
