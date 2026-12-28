@@ -76,5 +76,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available. It is an appetizing, well-lit close-up of the finished meatloaf, with melted Gruyère, caramelized onions, parsley and gravy, and it is mostly in focus. Points come off because th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "THIS IS",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.08,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "Meatloaf with Gruyère, caramelized onions and gravy being poured is the clear subject; a partial arm/skin is visible at the top-left corner and a partly faded caption reads \"THIS IS\" over the dish, so the box cannot fully exclude the caption."
+  },
+  "photo_ok": false
 }

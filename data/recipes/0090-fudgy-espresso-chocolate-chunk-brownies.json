@@ -63,5 +63,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame: a close, well-lit, in-focus shot of a fudgy brownie with glossy melted chocolate chunks. It is appetizing. The brownie is held up by hands with dark nail polish, so fingers will intrude at",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "fudgey brownies",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.09,
+      "right": 0.94,
+      "bottom": 0.8
+    },
+    "notes": "A close-up of a chocolate chunk brownie held by two hands with dark nail polish (hands don't count as a person), with a clean 'fudgey brownies' caption at the top."
+  },
+  "photo_ok": false
 }

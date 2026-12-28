@@ -77,5 +77,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "The baked egg-shaped sourdough with its intricate bunny and flower scoring is sharp, well lit and clearly the subject. Hands hold it at the edges, but the sweater stays mostly out of the tight crop, g",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.01,
+      "top": 0.0,
+      "right": 0.99,
+      "bottom": 1.0
+    },
+    "notes": "An egg-shaped scored sourdough loaf with bunny and flower stencils fills the frame, held in two hands, with a cream knit sweater visible behind it at the top and left, so a person is shown and no text appears."
+  },
+  "photo_ok": false
 }

@@ -54,5 +54,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Only one frame is available. It shows the white piped marshmallow/meringue mounds on parchment in decent light, with the front mounds in focus. However, they look freshly piped rather than plated or s",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.21,
+      "right": 0.83,
+      "bottom": 0.69
+    },
+    "notes": "Six piped white meringue-like marshmallow dollops sit on parchment on a baking tray, with no people or text visible."
+  },
+  "photo_ok": true
 }

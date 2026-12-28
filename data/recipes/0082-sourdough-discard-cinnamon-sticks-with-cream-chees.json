@@ -68,5 +68,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame; finished glazed cinnamon sticks fill the frame, well lit and appetizing, but a large title text overlay sits across the middle of the dish and can't be cropped out, and the dish is cut off",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "SOUR DOUGH DISCARD CINNAMON STICKS",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.48,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of glazed cinnamon sticks filling the frame with a burned-in title caption across the middle, so the box covers only the food below the text."
+  },
+  "photo_ok": false
 }

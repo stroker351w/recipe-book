@@ -53,5 +53,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: finished tomato sauce in a clay pot, in focus with warm lighting and an appetizing glossy texture. A small 'oil' caption sits in the center, and the dark pot interior and dim light limit i",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "oil",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.3,
+      "right": 0.94,
+      "bottom": 0.78
+    },
+    "notes": "A thick red tomato sauce in a black clay pot is the clear subject, with a small burned-in caption reading \"oil\" over the sauce that the box cannot exclude."
+  },
+  "photo_ok": false
 }

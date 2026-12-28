@@ -95,5 +95,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Close-up of a plated cheesecake bar showing distinct layers of cookie base, cheesecake, chocolate ganache, whipped cream and a mini cookie, on a decorative white plate. It is well lit and appetizing, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.83
+    },
+    "notes": "Close-up of a layered cookie cheesecake bar with chocolate and whipped cream on a white plate, a fork lifting a bite, no people or text visible."
+  },
+  "photo_ok": true
 }

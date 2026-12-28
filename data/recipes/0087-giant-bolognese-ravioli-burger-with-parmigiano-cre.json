@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "The finished burger is the clear, sharp subject: a glossy brioche bun, stacked ravioli and dripping Parmigiano cream on a wooden board with truffle shavings, in warm, even light. There are no people, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.09,
+      "right": 0.99,
+      "bottom": 0.89
+    },
+    "notes": "A burger with a glossy brioche bun, white cream sauce and large yellow ravioli layers sits on a wooden board with truffle shavings; no people or burned-in text are visible."
+  },
+  "photo_ok": true
 }

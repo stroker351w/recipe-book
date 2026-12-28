@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "The golden, herb-flecked cheesy muffins sit fresh in the tin, in sharp focus and well lit. A gloved hand and torso appear in the upper part of the frame, but cropping to the pan removes most of that. ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.9
+    },
+    "notes": "A dark muffin tin holds golden, herb-flecked cheesy pull-apart garlic muffins, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

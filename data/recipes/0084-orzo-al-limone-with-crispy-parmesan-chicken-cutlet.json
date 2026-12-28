@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The only frame shows the finished dish clearly: crispy sliced Parmesan chicken cutlet over lemony orzo in a ceramic bowl. It is well lit and sharp. A large caption overlays the upper part of the food,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "[top line cut off, illegible] wants orzo al limone with a crispy Parmesan chicken cutlet. And nothing screams spring more than lemon pasta! 🍋",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.21,
+      "right": 1.0,
+      "bottom": 0.84
+    },
+    "notes": "Sliced crispy Parmesan chicken cutlet on lemon orzo fills the frame; no person is visible, and a burned-in caption covers the top, with its first line cut off and unreadable."
+  },
+  "photo_ok": false
 }

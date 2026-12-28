@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 0 shows the finished French onion soup up close, with melted Gruyere, toasted bread and parsley garnish. It is in focus and evenly lit, and the bowl is the largest and sharpest of any frame show",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.15,
+      "right": 1.0,
+      "bottom": 0.84
+    },
+    "notes": "French onion soup in a white crock is the clear subject, but the person's neck, striped shirt torso and forearm are visible behind and around it, so no tight crop can fully exclude them."
+  },
+  "photo_ok": false
 }

@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 32 shows the whole baked loaf on a wooden board with no hands in shot. The golden crust and melted cheese over caramelized onions are in sharp focus and well lit, so it reads as a finished-dish ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "SOURDOUGH BREAD INSPIRATION FRENCH ONION SOURDOUGH BREAD",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.07,
+      "right": 0.99,
+      "bottom": 0.96
+    },
+    "notes": "A cheese-topped French onion sourdough loaf on a wooden board fills the frame, with a two-line caption overlaid across its middle, so no box around the bread can exclude the text."
+  },
+  "photo_ok": false
 }

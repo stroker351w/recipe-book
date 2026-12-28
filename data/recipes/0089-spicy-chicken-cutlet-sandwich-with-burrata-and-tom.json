@@ -78,5 +78,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame. It is a well-lit, appetizing close-up of the finished chicken cutlet sandwich on a dark board. The cut half shows the burrata and tomato confit layers. Hands holding the top half intrude i",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.03,
+      "top": 0.0,
+      "right": 0.97,
+      "bottom": 1.0
+    },
+    "notes": "Hands hold a halved chicken cutlet sandwich with burrata and tomato confit above the other half on a dark board; no text or other body parts are visible."
+  },
+  "photo_ok": true
 }
