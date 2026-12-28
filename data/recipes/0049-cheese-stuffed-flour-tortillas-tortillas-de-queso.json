@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "Only frame available. A man's face dominates the upper half and a hand holds a cheese-pulling tortilla. The plated steak, beans, rice and avocado at the bottom is appetizing and well lit. However, the",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A plate of carne asada, beans, rice and avocado is shown with a large flour tortilla held above it, but a person in a plaid shirt is visible behind the tortilla, so no clean crop can exclude them; the background signs reading 'UCK' and 'MESA DE M' are props rather than captions, and nothing shows the cheese stuffing named in the recipe."
+  },
+  "photo_ok": false
 }

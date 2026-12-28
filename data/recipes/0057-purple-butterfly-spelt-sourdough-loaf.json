@@ -67,5 +67,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "A striking close-up of the baked purple loaf with its butterfly scoring and open crumb. The bread is in focus and warmly lit on a rustic board, with no people or text in the frame. The loaf is cut off",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of a purple-dusted scored sourdough loaf with butterfly-like flaps on a wooden board, with no people or text visible."
+  },
+  "photo_ok": true
 }

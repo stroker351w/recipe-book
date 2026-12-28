@@ -79,5 +79,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available. Glazed apple fritters look finished and appetizing, well lit and in focus on parchment. Hands holding the center fritter and a sweater-clad torso intrude, though cropping to the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.22,
+      "right": 1.0,
+      "bottom": 0.8
+    },
+    "notes": "Glazed apple fritters on parchment are the main subject, but a person's torso in a cream knit sweater is visible at the top behind the hands, and no burned-in text appears."
+  },
+  "photo_ok": false
 }

@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Golden, freshly baked pretzel buns on a parchment-lined sheet pan, in focus and warmly lit. Hands hold the front bun, and the stove in the background is distracting. The crop keeps the pan and buns an",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.02,
+      "top": 0.14,
+      "right": 0.86,
+      "bottom": 0.82
+    },
+    "notes": "Golden pretzel buns with cross scores on a parchment-lined tray, one held up by two hands, with no burned-in text."
+  },
+  "photo_ok": true
 }

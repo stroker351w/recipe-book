@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available; overhead shot of glazed cinnamon cereal treats on a cooling rack, sharp and well lit with an appetizing drizzle. A hand grips the bottom bar, so the crop stops above most of it, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.76,
+      "bottom": 1.0
+    },
+    "notes": "Overhead shot of glazed cinnamon cereal marshmallow bars on a cooling rack, with only fingers holding one bar at the bottom right and no burned-in text."
+  },
+  "photo_ok": true
 }

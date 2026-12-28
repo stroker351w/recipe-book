@@ -53,5 +53,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Single frame shows the finished chocolate chip cookie, sharp and sunlit with flaky salt and melty chocolate, on a pretty blue floral plate. No people or text. The plate's edges run past the frame, so ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.07,
+      "top": 0.09,
+      "right": 0.89,
+      "bottom": 0.71
+    },
+    "notes": "A thick chocolate chip cookie topped with flaky salt sits on parchment on a blue-and-white floral plate, with no people or text visible."
+  },
+  "photo_ok": true
 }

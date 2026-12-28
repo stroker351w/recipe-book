@@ -42,5 +42,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The finished hot dog chips are served in a red basket with a dipping sauce, well lit and in focus on a warm wood board. Green tongs and a hand intrude from the top. The tongs overlap the food and sauc",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.81
+    },
+    "notes": "A red basket lined with paper holds glossy crispy hot dog pieces beside a cup of mustard, with green tongs at the top and no people or text visible."
+  },
+  "photo_ok": true
 }

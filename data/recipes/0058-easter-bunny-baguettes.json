@@ -41,5 +41,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Charming, well-lit shot of three golden bunny-shaped baguettes with drawn faces in a linen-lined basket. The bread is in focus and clearly the subject, with no people or text. Eggs, a candle and tulip",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.16,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.8
+    },
+    "notes": "Three bunny-shaped baguettes with drawn faces sit in a cloth-lined basket, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

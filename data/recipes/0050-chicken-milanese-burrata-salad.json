@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Plated chicken milanese burrata salad is the clear subject, well lit and appetizing with balsamic drizzle. Caption text sits just above the bowl and the balsamic stream crosses the frame, and the seco",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "chicken milanese burrata salad",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.22,
+      "right": 1.0,
+      "bottom": 0.83
+    },
+    "notes": "A bowl of breaded chicken Milanese on arugula with cherry tomatoes, burrata and balsamic glaze, with a second bowl in the background and a caption overlaid near the top."
+  },
+  "photo_ok": false
 }

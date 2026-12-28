@@ -63,5 +63,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "A close-up of stacked, broken chocolate chip cookies with glossy melted chocolate and flaky salt. The shot is sharp, warmly lit and very appetizing. The title text sits above the cookies, so cropping ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "CHOCOLATE CHIP COOKIES",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.03,
+      "right": 1.0,
+      "bottom": 0.88
+    },
+    "notes": "A stack of broken chocolate chip cookies with melted chocolate and flaky salt, with a partially cropped title caption at the top."
+  },
+  "photo_ok": false
 }

@@ -42,5 +42,19 @@
   "cover_checked": "ok",
   "cover_score": 3,
   "cover_note": "No plated dish appears in any frame; frame 29 is the closest view of the cooked spaghetti, lifted from the pot on a wooden fork. It is in focus and fills the frame, but the oven mitt covers much of th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.22,
+      "top": 0.08,
+      "right": 0.72,
+      "bottom": 1.0
+    },
+    "notes": "Cooked spaghetti strands are lifted on a wooden spoon in front of an orange pot by a hand in a pink oven mitt; no person's body and no burned-in text are visible."
+  },
+  "photo_ok": true
 }

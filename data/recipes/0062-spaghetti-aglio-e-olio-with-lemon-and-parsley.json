@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "The only frame is a close-up of finished spaghetti aglio e olio in the pan. It is in focus, well lit and appetizing, with parsley and chili flakes visible. However, a large inappropriate caption sits ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "DON'T SEND NUDES",
+    "profanity": true,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.69
+    },
+    "notes": "Close-up of spaghetti with chili flakes and parsley fills the frame. There is no person in it, but a burned-in caption reads \"DON'T SEND NUDES\": crude language that isn't suitable for a family cookbook, so crop it out or use a different frame."
+  },
+  "photo_ok": false
 }

@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Close-up of a freshly baked chocolate chunk cookie with melted chocolate on parchment, well lit and appetizing. A caption overlay sits across the middle of the cookie and cannot be cropped out, and th",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "SHE'D BE THESE COOKIES",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.86
+    },
+    "notes": "A close-up of a chocolate chunk cookie on parchment with a yellow burned-in caption across the middle; no person is visible, and because the caption sits over the cookie, the dish box cannot fully exclude the text."
+  },
+  "photo_ok": false
 }

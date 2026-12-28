@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available, and it works: an overhead shot of the finished, plated mozzarella in carrozza, golden fried pieces under grated cheese on an oval plate against a rustic wood table. It is sharp a",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.14,
+      "top": 0.07,
+      "right": 0.86,
+      "bottom": 0.93
+    },
+    "notes": "Fried, cheese-covered mozzarella sandwiches on an oval plate on a wooden table; only fingers holding the plate at the bottom are visible, and there is no burned-in text."
+  },
+  "photo_ok": true
 }
