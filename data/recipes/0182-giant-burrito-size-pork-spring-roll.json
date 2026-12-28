@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 30 shows the finished fried giant spring roll, cut in half to reveal the pork, shrimp and vegetable filling. It is in focus and well lit. Hands hold the halves, so some fingers stay in the crop,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.01,
+      "top": 0.23,
+      "right": 0.99,
+      "bottom": 0.76
+    },
+    "notes": "Two halves of a giant cut spring roll showing pork, shrimp and vegetable filling are held up by hands, with a dark shirt/torso visible in the background and no caption text."
+  },
+  "photo_ok": false
 }

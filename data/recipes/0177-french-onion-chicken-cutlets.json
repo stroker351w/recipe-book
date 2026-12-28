@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of a plated French onion chicken cutlet with golden breading, melted bubbly cheese, caramelized onions and fresh thyme on a gray plate. It is sharp, well lit and appetizing, with no people or",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.02,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 0.93
+    },
+    "notes": "Breaded chicken cutlet topped with caramelized onions, melted cheese, grated parmesan and thyme on a gray plate, lifted by a spatula, with no people or text visible."
+  },
+  "photo_ok": true
 }

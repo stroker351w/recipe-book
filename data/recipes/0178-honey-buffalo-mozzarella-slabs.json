@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 28 shows the finished honey buffalo mozzarella slabs stacked on a wooden board next to a bowl of ranch, sharp and evenly lit, with no text overlay over the food. Cropping to the board area remov",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.11,
+      "top": 0.45,
+      "right": 0.99,
+      "bottom": 0.69
+    },
+    "notes": "Fried mozzarella slabs with a dip are the main subject, but two people's arms, torsos and clothing are visible above the food, and the sweatshirt letters are clothing print, not a caption."
+  },
+  "photo_ok": false
 }

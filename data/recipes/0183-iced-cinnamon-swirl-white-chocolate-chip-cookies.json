@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Close-up of a stack of halved iced cinnamon swirl cookies on parchment, showing the gooey white chocolate and cinnamon layers. The food is sharp and appetizing in warm natural light. Harsh shadows and",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "A stack of halved cinnamon swirl white chocolate chip cookies with icing on parchment, no people or text visible."
+  },
+  "photo_ok": true
 }

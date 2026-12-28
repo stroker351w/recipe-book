@@ -72,5 +72,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Only frame: a sharp, sunlit close-up of the sliced nested ravioli showing its colorful layers of beetroot, squash and pesto topped with grated cheese. The dish is the clear subject, with no people, te",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.23,
+      "right": 1.0,
+      "bottom": 0.76
+    },
+    "notes": "A close-up cross-section of a layered beet, squash and pesto pasta topped with grated cheese sits on a wooden board outdoors, with no people or text visible."
+  },
+  "photo_ok": true
 }

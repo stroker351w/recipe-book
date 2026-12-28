@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Four finished s'mores cookies, shot top-down and well lit on parchment. The crop leaves out the blurred hand at the bottom. A faint 'How to make' text overlay crosses the top cookies, which lowers the",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "HOW TO MAKE s'mores chocolate chip cookies",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.04,
+      "right": 0.99,
+      "bottom": 0.96
+    },
+    "notes": "Four s'mores chocolate chip cookies on parchment with a semi-transparent overlaid title partly obscured by the top cookies, so text cannot be fully excluded from the box."
+  },
+  "photo_ok": false
 }

@@ -45,5 +45,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available. The cast iron skillet full of charred Brussels sprouts with pancetta is in focus and well lit, and it looks appetizing. Cropping to the skillet removes most of the hands and the ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.18,
+      "right": 0.88,
+      "bottom": 0.86
+    },
+    "notes": "Cast-iron skillet of charred Brussels sprouts with pancetta is the clear subject; only a hand sprinkling seasoning appears at top left, the skillet's embossed LODGE logo is not a caption, and no burned-in text is present."
+  },
+  "photo_ok": true
 }

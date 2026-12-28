@@ -72,5 +72,19 @@
   "added_at": "2026-12-18T19:51:26+00:00",
   "cover": "media/0180-crispy-fried-onion-potatoes-au-gratin.jpg",
   "qr": "media/0180-crispy-fried-onion-potatoes-au-gratin-qr.svg",
-  "cover_checked": "web"
+  "cover_checked": "web",
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 1.0,
+      "bottom": 0.81
+    },
+    "notes": "Overhead shot of a baked potato gratin topped with crispy fried onions and chives in an oval white dish on a wooden board, with no people or text visible."
+  },
+  "photo_ok": true
 }

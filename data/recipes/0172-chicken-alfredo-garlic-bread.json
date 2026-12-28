@@ -84,5 +84,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Finished chicken alfredo garlic bread shot from overhead: melted cheese, browned chicken strips, sharp focus and good light. The crop leaves out the title text, though a hand holding a knife at the bo",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.2,
+      "top": 0.0,
+      "right": 0.81,
+      "bottom": 0.99
+    },
+    "notes": "Overhead shot of cheesy chicken Alfredo garlic bread on parchment, held only by a hand at the bottom, with a bowl of sauce in the corner and no burned-in text."
+  },
+  "photo_ok": true
 }

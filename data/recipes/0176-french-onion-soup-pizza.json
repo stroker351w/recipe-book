@@ -80,5 +80,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Overhead shot of the finished, sliced French onion soup pizza, sharp and evenly lit. The golden blistered crust, caramelized onions, melted cheese and chive garnish look appetizing, and there are no p",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0,
+      "top": 0,
+      "right": 1,
+      "bottom": 1
+    },
+    "notes": "Close-up of a sliced cheesy pizza topped with caramelized onion, grated cheese and chives, with no people or text visible."
+  },
+  "photo_ok": true
 }
