@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "Frame 29 is the only clear view of the finished harvest bowl, sitting on the counter with sweet potato, zucchini and chicken visible. The face stays outside the crop. The drawbacks are a fork and hand",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.08,
+      "top": 0.5,
+      "right": 0.98,
+      "bottom": 1.0
+    },
+    "notes": "A bowl of roasted sweet potato, zucchini, and seasoned chicken is the main subject, but a person's torso, midriff, and sweatshirt are clearly visible behind it, and the box cannot fully exclude the person because the fork and hand overlap the bowl."
+  },
+  "photo_ok": false
 }

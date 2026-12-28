@@ -58,5 +58,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Sharp, warmly lit overhead shot of the golden garlic-parmesan toasted sandwich with fresh parsley on a wooden board. The finished dish is clearly the subject, with no people, text or blur. Only the to",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.99,
+      "bottom": 1.0
+    },
+    "notes": "A toasted slice of garlic bread topped with grated Parmesan and chopped parsley sits on a wooden board; no mozzarella or marinara is visible, there are no people or text, and the bread fills nearly the whole frame."
+  },
+  "photo_ok": true
 }

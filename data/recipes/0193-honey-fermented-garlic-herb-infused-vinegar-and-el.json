@@ -63,5 +63,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "Frame 3 shows the finished honey-fermented garlic jar sitting on the counter, sharp and well lit, and the caption is clear of it. Cropped tightly, the hand and face drop out and the golden garlic in a",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "counter",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.22,
+      "top": 0.3,
+      "right": 0.8,
+      "bottom": 0.9
+    },
+    "notes": "A mason jar of garlic cloves in honey sits on a counter, with a burned-in caption reading 'counter' and only a fingertip visible at the left edge."
+  },
+  "photo_ok": false
 }

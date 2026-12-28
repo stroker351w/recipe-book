@@ -122,5 +122,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "The only frame, and a strong one: the cut sandwich halves show crispy chicken, creamy tomato sauce and vivid pesto, sharply focused and well lit. The tight crop leaves out the caption, the sleeve and ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 0.99
+    },
+    "notes": "A cut chicken cutlet sandwich with tomato cream sauce and pesto is held up; the forearm and a light-blue sleeve show in the lower right, and the box cannot fully exclude them because they sit beside the sandwich."
+  },
+  "photo_ok": false
 }

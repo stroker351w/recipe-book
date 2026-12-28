@@ -69,5 +69,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Golden, glossy, just-baked brioche rolls fill the frame and look appetizing and well lit. However, a blurred pastry brush intrudes on the right, a 'Nutella brioche' caption sits in the center and can'",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Nutella brioche",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of glazed brioche rolls in a pan being brushed with butter, with a centered 'Nutella brioche' caption that overlaps the food, so no box can exclude the text without losing most of the dish."
+  },
+  "photo_ok": false
 }

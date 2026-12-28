@@ -94,5 +94,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "The only frame shows the finished casserole fresh from the oven. The cheddar biscuits are golden, the gravy is bubbling, and the dish fills the frame with good warm lighting. Two things hold the score",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "CHICKEN POT PIE w/ cheddar bay biscuits",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A white baking dish of chicken pot pie topped with cheesy cheddar bay biscuits fills the frame, with a non-profane title caption overlaid at the upper center over the food, so no box can fully exclude it."
+  },
+  "photo_ok": false
 }

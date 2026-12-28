@@ -72,5 +72,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The only frame is an overhead shot of the finished dish: golden, crispy tacos on parchment in a steel tray, with a creamy chipotle dipping sauce. It is well lit, in focus and appetizing. Three things ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "crispy HONEY CHIPOTLE CHICKEN TACOS",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.15,
+      "top": 0.4,
+      "right": 0.8,
+      "bottom": 0.98
+    },
+    "notes": "Overhead shot of crispy tacos on parchment in a metal tray with a pot of chipotle sauce, captioned over the sauce; the box covers the tacos below the caption, and a faint pinkish blur at the bottom-left edge may be a fingertip but shows no person."
+  },
+  "photo_ok": false
 }

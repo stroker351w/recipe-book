@@ -72,5 +72,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "The only frame shows the finished lava cake served in a silver pedestal dish. It is sharp, warmly lit and appetizing, with a rich gooey texture. The ice cream scoop pressing down on top hides part of ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.1,
+      "top": 0.18,
+      "right": 0.94,
+      "bottom": 0.66
+    },
+    "notes": "A chocolate lava cake topped with a scoop of vanilla ice cream sits in a silver pedestal dish, with an ice cream scoop above it and no people or burned-in text."
+  },
+  "photo_ok": true
 }

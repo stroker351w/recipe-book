@@ -58,5 +58,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: golden fried buffalo chicken mozzarella sticks on a white plate, with an appealing cheese pull. The shot is in focus and decently lit. However, hands holding the pulled stick will remain i",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 0.72
+    },
+    "notes": "Breaded buffalo chicken mozzarella sticks on a white plate, one pulled apart by hands to show stretchy cheese, with no captions or other people visible."
+  },
+  "photo_ok": true
 }

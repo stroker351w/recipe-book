@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame available. A sharp, well-lit close-up of a thick cookie with glossy melted chocolate pools, with more cookies on a parchment-lined tray behind it. It is appetizing and clearly the finished ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.09,
+      "right": 0.98,
+      "bottom": 0.93
+    },
+    "notes": "Close-up of a thick chocolate chip cookie held in two hands with more cookies on parchment behind; no text or people beyond the hands."
+  },
+  "photo_ok": true
 }

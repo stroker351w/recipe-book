@@ -73,5 +73,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Plated golden fried ravioli with parmesan around a bowl of bright orange vodka sauce. In focus, warmly lit and appetizing, with no people or text. The plate extends slightly past the left and right ed",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.08,
+      "right": 1.0,
+      "bottom": 0.93
+    },
+    "notes": "Fried ravioli topped with grated cheese surround a bowl of orange dipping sauce on a gold-rimmed plate, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

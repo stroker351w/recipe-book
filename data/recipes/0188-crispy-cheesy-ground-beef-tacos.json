@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Overhead shot of plated crispy cheesy beef tacos on a white plate, garnished with cilantro, with lime wedges and a green dip. The shot is sharp, warm and well lit on a wood table. Hands grip the plate",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.93
+    },
+    "notes": "Crispy cheesy ground beef tacos on a white plate with lime wedges and a green dip, held by hands only, with no visible text."
+  },
+  "photo_ok": true
 }
