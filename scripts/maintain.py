@@ -188,8 +188,15 @@ def main():
             print("Time budget used up; run again to continue.")
             break
         r = load_json(path, None)
-        if args.job == "crop" and (r.get("cover_cropped") or r.get("platform") == "Web"):
-            continue
+        if args.job == "crop":
+            if r.get("cover_cropped") or r.get("platform") == "Web":
+                continue
+            from PIL import Image
+            w, h = Image.open(DOCS / r["cover"]).size
+            if abs(w / h - 2.35 / 2.75) < 0.02:  # already cropped to the print shape
+                r["cover_cropped"] = True
+                save_json(path, r)
+                continue
         if args.job == "covers" and args.max_score:
             if r.get("cover_checked") == "ok" and (r.get("cover_score") or 0) > args.max_score:
                 continue
