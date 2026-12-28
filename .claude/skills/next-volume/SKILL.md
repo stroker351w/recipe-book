@@ -45,15 +45,21 @@ Run the checker; it lists blockers and notes:
 
 Then fix, using the Action (it has the Claude key and downloads videos). Start runs with
 `gh workflow run recipes.yml --repo stroker351w/recipe-book -f maintenance="..."` and wait for each to finish
-(`gh run watch`). Runs queue one at a time; a newer pending run replaces an older pending one, so start the next
-only after the previous one has started.
+(`gh run watch`). Runs queue one at a time and a newer pending run replaces an older pending one, so start the next run only after
+the previous one has finished (each run starts from the latest main).
 
 | Problem | maintenance input |
 |---|---|
 | recipe with 0–1 steps or missing ingredients | `redo --ids 0412 0433` |
 | covers never checked (new volume) | `covers --volumes N` |
-| weak covers (score ≤ 5) | `covers --volumes N --max-score 5` |
-| people/kitchen in the photo, food small | `crop --volumes N` (crops existing covers to the dish) |
+| check every photo: people, burned-in captions, swearing | `audit --volumes N` (cheap, no downloads) |
+| redo photos that failed the audit | `covers --volumes N --failed` (run after the audit has finished) |
+
+**Photo rules (Chris):** food only. No faces, heads, torsos, arms or clothing (hands holding food are fine
+unless they hide it). No burned-in captions, subtitles or watermarks, and never any swearing in them. If no frame
+of the video gives a food-only crop, the recipe prints without a photo (`no_photo`). After the redo, re-run the audit
+and then **look at every photo yourself** in the rendered PDF pages (contact sheet of each page's photo); the
+audit can miss things. List any photo you're unsure of for Chris.
 
 **Duplicates:** compare ingredients, steps and source video, not just titles. A true repeat (same video, or the same
 recipe reposted) is removed: delete `data/recipes/<id>.json` and `docs/media/<id>*`, add an entry to
@@ -86,8 +92,8 @@ table in `scripts/build_cover.py`. If Lulu's template says otherwise, rebuild wi
 ## 4. Verify, then look
 
 1. `.venv/bin/python scripts/check_volume.py N` must end with `READY TO PRINT`.
-2. Render and actually look at pages (pymupdf `get_pixmap`): the first pages, a two-page recipe, and the cover.
-   Check titles don't overlap, photos show food, nothing is cut off.
+2. Render and actually look at pages (pymupdf `get_pixmap`): the first pages, a two-page recipe, the cover, and
+   every recipe photo. Check titles don't overlap, photos are food only with no people or captions, nothing is cut off.
 3. Commit (`data/ docs/ scripts/`), push, and confirm the PDFs are live:
    `https://stroker351w.github.io/recipe-book/pdf/volume-N.pdf` and `.../volume-N-cover.pdf`.
 

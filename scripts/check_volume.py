@@ -62,6 +62,17 @@ def check(number, dupes=False):
         w, h = Image.open(cover).size
         if w < 470:
             notes.append(f"{r['id']} cover only {w}px wide (under ~200 PPI at print size)")
+        au = r.get("photo_audit")
+        if r.get("no_photo"):
+            notes.append(f"{r['id']} prints without a photo (no food-only frame)")
+        elif au is None:
+            blockers.append(f"{r['id']} photo never audited -> maintain.py audit --volumes {number}")
+        elif au.get("profanity"):
+            blockers.append(f"{r['id']} photo caption has swearing: {au.get('caption_text', '')[:60]!r}")
+        elif r.get("photo_ok") is False:
+            notes.append(f"{r['id']} photo still has {'a person' if au['person_visible'] else ''}"
+                         f"{' and ' if au['person_visible'] and au['caption_text'] else ''}"
+                         f"{'text: ' + au['caption_text'][:50] if au['caption_text'] else ''}")
         if (r.get("cover_score") or 10) <= 4:
             notes.append(f"{r['id']} weak cover (score {r['cover_score']}): {r.get('cover_note', '')[:90]}")
 
