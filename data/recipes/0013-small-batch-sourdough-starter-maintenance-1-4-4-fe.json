@@ -44,5 +44,19 @@
   "cover_checked": "ok",
   "cover_score": 4,
   "cover_note": "Frame 32 shows the finished, bubbly, risen starter in its small lidded jar, with no caption and no hands. It is sharp and evenly lit, the clearest view of the 'finished' result. Raw starter is not an ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.1,
+      "top": 0.02,
+      "right": 0.9,
+      "bottom": 0.99
+    },
+    "notes": "A glass jar of bubbly sourdough starter with a wooden lid and a blue rubber band marking its level, with no people or text visible."
+  },
+  "photo_ok": true
 }

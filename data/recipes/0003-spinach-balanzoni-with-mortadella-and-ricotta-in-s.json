@@ -68,5 +68,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Plated green balanzoni with sage butter, hazelnuts and sage leaves. The shot is sharp, softly lit and appetizing, with no people or text. The spoon is slightly distracting, and the plate is cropped at",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of green spinach balanzoni in sage butter with hazelnuts and a spoon, no people or text visible."
+  },
+  "photo_ok": true
 }

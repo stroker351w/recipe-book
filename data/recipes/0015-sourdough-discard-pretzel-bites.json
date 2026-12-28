@@ -65,5 +65,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame: freshly baked golden pretzel bites on a parchment-lined sheet pan, well lit and in focus. The pink pastry brush mid-glaze adds a slight in-progress feel, and the pan is cropped at the edge",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.19,
+      "top": 0.01,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Golden baked pretzel bites on a parchment-lined sheet pan being brushed with butter by a pink pastry brush; no people or text visible."
+  },
+  "photo_ok": true
 }

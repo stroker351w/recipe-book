@@ -49,5 +49,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 28 shows several freshly baked sourdough loaves with golden crusts and decorative wheat-pattern scoring, in sharp focus with warm lighting and no person in the shot. The crop keeps only the loav",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.57,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Freshly baked scored sourdough loaves sit in the foreground in front of an empty deck oven, though the bread fills only the lower part of the frame and the oven dominates the upper portion."
+  },
+  "photo_ok": true
 }

@@ -70,5 +70,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 28 shows the finished, glazed focaccia filling the frame and is reasonably sharp, with appetizing cream cheese drizzle over the browned cinnamon swirls. Its drawbacks are the caption text across",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Stop making cinnamon buns & make this easy Cinnamon Bun Sourdough Focaccia instead",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.5,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of glaze-drizzled cinnamon focaccia filling the frame, with a burned-in caption across the middle and a fingertip at the top right edge."
+  },
+  "photo_ok": false
 }

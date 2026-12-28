@@ -55,5 +55,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 26 shows the finished cheese-stuffed arepas on a clean white plate, with one split open to reveal the filling. The food is in focus and well lit, and no hands overlap the plate, so the cropped d",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.29,
+      "top": 0.64,
+      "right": 0.7,
+      "bottom": 0.96
+    },
+    "notes": "Two cheese-stuffed arepas sit on a white plate in front of a person in a white T-shirt with a printed 'Chef Brad' logo, which is clothing text rather than a burned-in caption."
+  },
+  "photo_ok": false
 }

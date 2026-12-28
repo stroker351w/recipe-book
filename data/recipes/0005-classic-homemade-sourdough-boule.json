@@ -52,5 +52,19 @@
   "cover_checked": "video unavailable",
   "cover_cropped": true,
   "cover_score": 3,
-  "cover_note": "Only one frame is available. The sourdough boule is well lit and in focus on a wooden board, but it is mid-slice: a hand and knife cover much of the loaf, and a large caption is printed across the cen"
+  "cover_note": "Only one frame is available. The sourdough boule is well lit and in focus on a wooden board, but it is mid-slice: a hand and knife cover much of the loaf, and a large caption is printed across the cen",
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "I've never even had sourdough bread!!",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.18,
+      "top": 0.16,
+      "right": 0.85,
+      "bottom": 0.35
+    },
+    "notes": "A scored sourdough boule is being sliced on a wooden board; the forearm is visible beyond the hands, and the caption crosses the loaf's middle, so the box covers only the top part of the bread."
+  },
+  "photo_ok": false
 }

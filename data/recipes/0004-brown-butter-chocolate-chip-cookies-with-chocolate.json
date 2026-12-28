@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame. A sharp, well-lit close-up of a freshly baked cookie with melty chocolate pools and more cookies on the tray behind it, which is very appetizing. The hands holding it are visible at the ed",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.08,
+      "right": 1.0,
+      "bottom": 0.91
+    },
+    "notes": "Close-up of a chocolate chip cookie broken open with melted chocolate, held by two hands, with more cookies blurred in the background and no visible text."
+  },
+  "photo_ok": true
 }

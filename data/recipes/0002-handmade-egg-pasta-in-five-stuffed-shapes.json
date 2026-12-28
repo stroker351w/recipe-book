@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available; shows neatly shaped uncooked stuffed pasta parcels on a wooden board. Sharp, well lit and visually striking with no people or text, but the pasta is raw rather than plated and se",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.99,
+      "bottom": 1.0
+    },
+    "notes": "Uncooked stuffed egg pasta parcels with zigzag-cut edges sit on a wooden board, with no people or text visible."
+  },
+  "photo_ok": true
 }

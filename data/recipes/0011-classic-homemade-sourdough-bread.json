@@ -47,5 +47,19 @@
   "cover_checked": "ok",
   "cover_score": 2,
   "cover_note": "No finished, baked loaf appears in any frame; every shot is mid-prep dough work, and the person's face dominates each one. Frame 28 is the most usable: a smooth, well-lit mass of dough lifted over the",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.17,
+      "top": 0.14,
+      "right": 0.71,
+      "bottom": 0.66
+    },
+    "notes": "Raw sourdough dough being lifted from a glass bowl, the main subject, with a person's torso, hair, and forearms clearly visible behind it; no burned-in text."
+  },
+  "photo_ok": false
 }

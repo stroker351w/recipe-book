@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Close-up of a freshly baked focaccia with golden crust, roasted garlic cloves and rosemary. It is in focus with no people or text, and the bread fills the frame. The shot is tightly cropped, so the wh",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0,
+      "top": 0,
+      "right": 1,
+      "bottom": 1
+    },
+    "notes": "Close-up of golden focaccia topped with rosemary, garlic, herbs and chili flakes filling the whole frame, with no people or text."
+  },
+  "photo_ok": true
 }
