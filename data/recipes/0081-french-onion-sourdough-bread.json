@@ -72,5 +72,6 @@
   "qr": "media/0081-french-onion-sourdough-bread-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 32 shows the whole baked loaf on a wooden board with no hands in shot. The golden crust and melted cheese over caramelized onions are in sharp focus and well lit, so it reads as a finished-dish "
+  "cover_note": "Frame 32 shows the whole baked loaf on a wooden board with no hands in shot. The golden crust and melted cheese over caramelized onions are in sharp focus and well lit, so it reads as a finished-dish ",
+  "cover_cropped": true
 }

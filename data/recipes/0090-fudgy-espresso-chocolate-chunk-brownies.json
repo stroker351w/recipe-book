@@ -61,6 +61,7 @@
   "cover": "media/0090-fudgy-espresso-chocolate-chunk-brownies.jpg",
   "qr": "media/0090-fudgy-espresso-chocolate-chunk-brownies-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 1 shows a close-up of a finished brownie with glossy melted chocolate chunks and a fudgy texture. It is sharp, warmly lit and very appetizing, and it beats Frame 0's whole slab, which has a hand"
+  "cover_score": 7,
+  "cover_note": "Only frame: a close, well-lit, in-focus shot of a fudgy brownie with glossy melted chocolate chunks. It is appetizing. The brownie is held up by hands with dark nail polish, so fingers will intrude at",
+  "cover_cropped": true
 }

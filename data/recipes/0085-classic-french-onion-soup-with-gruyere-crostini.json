@@ -66,5 +66,6 @@
   "qr": "media/0085-classic-french-onion-soup-with-gruyere-crostini-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 0 shows the finished French onion soup up close, with melted Gruyere, toasted bread and parsley garnish. It is in focus and evenly lit, and the bowl is the largest and sharpest of any frame show"
+  "cover_note": "Frame 0 shows the finished French onion soup up close, with melted Gruyere, toasted bread and parsley garnish. It is in focus and evenly lit, and the bowl is the largest and sharpest of any frame show",
+  "cover_cropped": true
 }

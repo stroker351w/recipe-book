@@ -67,5 +67,6 @@
   "qr": "media/0082-sourdough-discard-cinnamon-sticks-with-cream-chees-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 2 is the best cover. It is a full-frame, in-focus shot of the finished glazed cinnamon sticks, with no hands in view and an appetizing drizzle. The large title text overlay across the center low"
+  "cover_note": "Only frame; finished glazed cinnamon sticks fill the frame, well lit and appetizing, but a large title text overlay sits across the middle of the dish and can't be cropped out, and the dish is cut off",
+  "cover_cropped": true
 }
