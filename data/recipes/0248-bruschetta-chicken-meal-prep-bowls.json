@@ -77,5 +77,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Finished bruschetta chicken bowl with balsamic drizzle, close-up, in focus and well lit, though the title and subtitle overlays cross the food and the kitchen background shows above the dish.",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Bruschetta Chicken Bowls 55 grams of protein | summer meal prep recipe I can't say I blame you because these bruschetta",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A glass dish of bruschetta chicken with potatoes fills the frame; the title and subtitle text are overlaid across the food, so no box can fully exclude the text, and a small fingertip at the right edge does not count as a person."
+  },
+  "photo_ok": false
 }

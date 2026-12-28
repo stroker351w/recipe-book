@@ -53,5 +53,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Finished, golden-crusted grilled cheese on a wooden board with a gooey cross-section piece held up, sharp and well lit. The caption sits above the crop. The hand holding the piece stays partly in fram",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "A large toasted buffalo chicken grilled cheese fills the frame, with only a hand with red nails holding a piece at the top right and no burned-in text."
+  },
+  "photo_ok": true
 }

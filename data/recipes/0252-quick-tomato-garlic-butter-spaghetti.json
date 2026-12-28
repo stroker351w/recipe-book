@@ -52,5 +52,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 7 shows the finished tomato garlic spaghetti in the pot, in focus, with no text overlay and bright tomatoes and parsley. The hand at the right edge is minor. Frames 25–31 have heavy motion blur,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.76,
+      "bottom": 1.0
+    },
+    "notes": "Spaghetti with tomatoes and herbs in a red pot, with only a blurred hand holding tongs at the right edge and no text."
+  },
+  "photo_ok": true
 }

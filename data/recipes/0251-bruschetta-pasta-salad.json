@@ -60,5 +60,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 32 is a styled, sharp, well-lit overhead shot of the finished bruschetta pasta salad, with bright tomatoes, basil and shaved parmesan in a dark skillet. There are no hands, no text and no motion",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of farfalle pasta with diced tomatoes, basil, and shaved parmesan in a dark pan with wooden spoons, with no people or text visible."
+  },
+  "photo_ok": true
 }

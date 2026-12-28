@@ -83,5 +83,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Frame 0 shows the full baking dish of golden, cheesy baked tacos straight from the oven, shot overhead in sharp focus with even light on a clean white surface. The caption sits above the dish, so crop",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.09,
+      "top": 0.1,
+      "right": 0.96,
+      "bottom": 0.89
+    },
+    "notes": "Top-down view of baked cheesy tacos in a white square dish, with only a sliver of a holding hand at the left edge and no text."
+  },
+  "photo_ok": true
 }

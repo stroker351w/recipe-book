@@ -48,5 +48,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 21 shows the finished taco bake fresh from the oven in its white dish. The bubbly golden cheese, zucchini and peppers are well lit and in focus, with no large caption; only a small 'top with che",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "top with cheese",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.87,
+      "bottom": 0.52
+    },
+    "notes": "Cheesy zucchini and pepper bake held with towel-covered hands; the box covers the upper part of the dish above the centered caption, since any box enclosing the full dish would include the text."
+  },
+  "photo_ok": false
 }

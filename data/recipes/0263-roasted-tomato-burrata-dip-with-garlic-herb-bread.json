@@ -62,5 +62,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Frame 0 shows the finished creamy burrata tomato dip in its pan with garlic herb bread being dipped. It is well lit and appetizing. The drawbacks are a hand at the right edge and a centered caption ov",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "Creamy Burrata Tomato Dip",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.13,
+      "right": 1.0,
+      "bottom": 0.87
+    },
+    "notes": "A creamy tomato burrata dip in an oval pan with a hand dipping garlic herb bread, overlaid with a caption and tomato and cheese emojis; the caption crosses the dish, so it cannot be fully excluded from the box."
+  },
+  "photo_ok": false
 }

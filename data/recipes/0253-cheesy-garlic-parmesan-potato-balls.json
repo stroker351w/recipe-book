@@ -84,5 +84,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 1 is a close overhead shot of a full plate of golden fried potato balls with the dipping sauce. The food fills the frame, is sharp and evenly lit. Drawbacks: hands intrude at the bottom corners,",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "garlic parmesan cheese balls",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.25,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Fried cheese balls with orange dipping sauce on a white plate, held only by fingers, with a caption over the sauce bowl that the crop leaves out."
+  },
+  "photo_ok": false
 }

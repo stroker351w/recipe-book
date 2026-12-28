@@ -59,5 +59,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 4 shows the finished rigatoni plated in a white bowl, garnished with fresh parsley, sharp and warmly lit. A fork and the edge of a hand intrude at the top. Cropping to the bowl removes most of t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.18,
+      "right": 1.0,
+      "bottom": 0.81
+    },
+    "notes": "A white bowl of creamy orange rigatoni garnished with parsley sits on a wooden board with a fork lifting the pasta; there is no visible person or burned-in text, though a dark reddish blur in the top background is out of focus and unidentifiable."
+  },
+  "photo_ok": true
 }

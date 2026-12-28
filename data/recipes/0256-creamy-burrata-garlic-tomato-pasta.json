@@ -56,5 +56,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 25 shows the finished creamy tomato pasta lifted in a glossy, sauce-coated twirl with flecks of basil. It is sharp, warmly lit by candlelight and has no text overlay. Only a sliver of the tongs ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of spaghetti in a creamy tomato sauce lifted with tongs from a pan, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }

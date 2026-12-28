@@ -64,5 +64,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 30 shows the finished, tossed steak salad filling the frame in a bowl, sharp and well lit, with colorful steak, tomatoes and cucumbers. It has only a small caption, and the person is at the edge",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "caption below and follow",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.33,
+      "right": 1.0,
+      "bottom": 0.95
+    },
+    "notes": "A steak salad with tomatoes, cucumber, chickpeas, red onion and feta fills the frame, but the person's torso and forearm are visible at the top and a burned-in caption overlays the food, so the box starts below the caption."
+  },
+  "photo_ok": false
 }

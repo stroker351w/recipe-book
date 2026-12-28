@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Overhead shot of the tossed, finished pasta salad: colorful tomatoes, mozzarella, rotini, basil, onion and olives, sharp and well lit. Only a fingertip and the spoon handle intrude at the lower left, ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.97
+    },
+    "notes": "Close-up of a fusilli caprese pasta salad with tomatoes, mozzarella, red onion, basil and olives being tossed with gold utensils; only a fingertip with red nail polish is visible at the bottom-left edge and no text appears."
+  },
+  "photo_ok": true
 }

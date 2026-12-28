@@ -51,5 +51,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Frame 28 shows the finished creamy tomato burrata spaghetti twirled on a fork above a pan of glossy sauce. It is sharp, warm and well lit, with no caption overlay, hands or people. It is a strong clos",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of creamy tomato spaghetti lifted with a fork from a pan, with no people or burned-in text visible."
+  },
+  "photo_ok": true
 }
