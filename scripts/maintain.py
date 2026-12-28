@@ -109,11 +109,32 @@ def fix_cover(r):
         media.save_full_frame(dl["video"], frames[idx][0], DOCS / r["cover"], crop=crop)
     crop_to_dish(DOCS / r["cover"], pick.get("dish_box"))
     r["cover_checked"] = "ok"
+    r["cover_cropped"] = True
     r["cover_score"] = pick["score"]
     r["cover_note"] = pick["reason"][:200]
     print(f"  cover frame {idx} at {frames[idx][0]:.1f}s, score {pick['score']}")
     shutil.rmtree(work, ignore_errors=True)
     return True
+
+
+def crop_existing(r):
+    """No re-download: look at the current cover and crop people out around the food."""
+    import ai
+    path = DOCS / r["cover"]
+    from PIL import Image
+    im = Image.open(path).convert("RGB")
+    small = WORK / f"{r['id']}-small.jpg"
+    small.parent.mkdir(parents=True, exist_ok=True)
+    im.copy().resize((min(768, im.width), int(im.height * min(768, im.width) / im.width))).save(small, quality=85)
+    pick = ai.pick_cover(r["title"], [(0.0, small)])
+    before = im.size
+    crop_to_dish(path, pick.get("dish_box"))
+    r["cover_cropped"] = True
+    r["cover_score"] = pick["score"]
+    r["cover_note"] = pick["reason"][:200]
+    after = Image.open(path).size
+    print(f"  {before} -> {after}, score {pick['score']}")
+    return after != before
 
 
 def redo(r):
@@ -150,7 +171,7 @@ def redo(r):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("job", choices=["covers", "redo"])
+    ap.add_argument("job", choices=["covers", "redo", "crop"])
     ap.add_argument("--ids", nargs="*", default=[])
     ap.add_argument("--volumes", nargs="*", type=int, default=[])
     ap.add_argument("--force", action="store_true", help="covers: redo ones already checked")
@@ -167,6 +188,8 @@ def main():
             print("Time budget used up; run again to continue.")
             break
         r = load_json(path, None)
+        if args.job == "crop" and (r.get("cover_cropped") or r.get("platform") == "Web"):
+            continue
         if args.job == "covers" and args.max_score:
             if r.get("cover_checked") == "ok" and (r.get("cover_score") or 0) > args.max_score:
                 continue
@@ -174,7 +197,7 @@ def main():
             continue
         print(f"- {r['id']}")
         try:
-            ok = fix_cover(r) if args.job == "covers" else redo(r)
+            ok = {"covers": fix_cover, "redo": redo, "crop": crop_existing}[args.job](r)
         except Exception as e:
             traceback.print_exc()
             print(f"  failed: {e}")
