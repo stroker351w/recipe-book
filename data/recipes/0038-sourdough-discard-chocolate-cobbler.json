@@ -66,5 +66,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Close-up of the baked chocolate cobbler in its glass dish with glossy molten sauce, sharp and well lit. A crop below the caption keeps the gooey interior and cakey top while leaving out the text. The ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "When you just need a “little” chocolate with your sourdough…",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.17,
+      "right": 1.0,
+      "bottom": 0.98
+    },
+    "notes": "Close-up of a glossy chocolate cobbler in a glass baking dish with a spoon, with a burned-in caption across the top and no people visible."
+  },
+  "photo_ok": false
 }

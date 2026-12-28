@@ -77,5 +77,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "A sliced chocolate layer cake with moist layers, ganache drip, buttercream rosettes and raspberries. It is in focus with warm, appetizing lighting and no people or text. A cake server and bottles in t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "A sliced chocolate layer cake topped with ganache, buttercream rosettes, raspberries and mint sits on a white plate with a metal cake server, with no people or text visible."
+  },
+  "photo_ok": true
 }

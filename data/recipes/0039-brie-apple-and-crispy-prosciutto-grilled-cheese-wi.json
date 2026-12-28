@@ -50,5 +50,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Only frame; a sharp, well-lit close-up of the cut grilled cheese showing melted cheese, prosciutto and arugula layers. Hands holding it intrude at the edges and the bracelets show at the right, so the",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.99,
+      "bottom": 1.0
+    },
+    "notes": "Close-up of a grilled cheese sandwich with brie, apple, prosciutto and greens held in hands; a wrist bracelet is visible at the lower right edge, and there is no caption text."
+  },
+  "photo_ok": true
 }

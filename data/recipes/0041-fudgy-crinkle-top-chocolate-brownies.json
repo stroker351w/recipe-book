@@ -53,5 +53,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Close-up of freshly cut fudgy brownies with glossy crinkle tops on a wooden board. The shot is sharp, warmly lit and appetizing, with no people or text. The board fills the frame, so the crop covers t",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
+    },
+    "notes": "Squares of crinkle-top chocolate brownies fill the frame on a wooden board, with no people or text visible."
+  },
+  "photo_ok": true
 }

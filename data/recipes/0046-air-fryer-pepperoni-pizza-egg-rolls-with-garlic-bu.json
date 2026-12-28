@@ -57,5 +57,19 @@
   "cover_checked": "ok",
   "cover_score": 6,
   "cover_note": "Only frame available. It shows the finished egg rolls in a parchment-lined fry basket with a ramekin of marinara on a wooden board. The light is clean and bright, and the dish is clearly the subject. ",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": true,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.14,
+      "top": 0.0,
+      "right": 0.84,
+      "bottom": 1.0
+    },
+    "notes": "Golden egg rolls in a paper-lined wire basket with a ramekin of red dipping sauce; a blurred pinkish shape at the top-right corner looks like part of a person's arm, so it is flagged and kept out of the box as much as possible, and no text appears."
+  },
+  "photo_ok": false
 }

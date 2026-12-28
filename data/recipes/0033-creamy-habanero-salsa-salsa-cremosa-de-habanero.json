@@ -47,5 +47,19 @@
   "cover_checked": "ok",
   "cover_score": 5,
   "cover_note": "Frame 3 shows the finished creamy habanero salsa in focus with a spoon lifting a glossy scoop, well lit against a dark background with no face. It is held back by the plastic deli container, the handw",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.1,
+      "right": 1.0,
+      "bottom": 0.92
+    },
+    "notes": "A deli container of creamy orange habanero salsa with a spoon, labeled by hand on blue tape (a container label, not a caption), with no people visible."
+  },
+  "photo_ok": true
 }

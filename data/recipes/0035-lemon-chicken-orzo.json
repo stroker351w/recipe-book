@@ -74,5 +74,19 @@
   "cover_checked": "ok",
   "cover_score": 8,
   "cover_note": "Plated finished dish of blackened sliced chicken over creamy orzo with parmesan and spinach in a dark bowl on marble. It is sharp, well lit and appetizing, with no people or text. The bowl is slightly",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.12,
+      "right": 0.94,
+      "bottom": 0.82
+    },
+    "notes": "A black bowl of sliced blackened chicken, spinach, and creamy orzo topped with shredded parmesan on a marble counter, with no people or text visible."
+  },
+  "photo_ok": true
 }

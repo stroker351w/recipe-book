@@ -76,5 +76,19 @@
   "cover_checked": "ok",
   "cover_score": 7,
   "cover_note": "Close-up of a glossy chocolate-glazed cinnamon roll on a plate. It is in focus and warmly lit, with an appetizing candle backdrop. A small caption runs across the lower part of the roll and the roll i",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "this recipe is the perfect marriage of hot",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.06,
+      "top": 0.09,
+      "right": 1.0,
+      "bottom": 0.73
+    },
+    "notes": "Close-up of a glossy chocolate-glazed cinnamon roll on a plate with a burned-in subtitle overlapping its lower part, so the box stops just above the caption and trims the bottom of the roll."
+  },
+  "photo_ok": false
 }

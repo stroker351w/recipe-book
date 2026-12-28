@@ -57,5 +57,19 @@
   "cover_checked": "ok",
   "cover_score": 9,
   "cover_note": "Only frame available, and a strong one: overhead shot of giant chocolate chip cookies fresh on a parchment-lined sheet pan, one broken open with melty chocolate strands. Sharp focus, even natural ligh",
-  "cover_cropped": true
+  "cover_cropped": true,
+  "photo_audit": {
+    "food_visible": true,
+    "person_visible": false,
+    "caption_text": "",
+    "profanity": false,
+    "dish_box": {
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.92,
+      "bottom": 1.0
+    },
+    "notes": "Two giant chocolate chip cookies with melted chocolate and flaky salt on a parchment-lined baking sheet, one broken in half; no people or text visible."
+  },
+  "photo_ok": true
 }
