@@ -47,20 +47,21 @@
   "qr": "media/0017-blender-brazilian-cheese-bread-pao-de-queijo-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Only frame. It shows the finished baked cheese breads fresh out of the oven in a muffin tin, sharp and well lit, filling most of the frame. A woman is blurred in the background and an oven mitt is vis",
+  "cover_note": "Frame 15 shows the finished, golden cheese breads in the muffin tin, in focus and with no caption. The crop is limited to the lower and middle rows of rolls so the woman's face, hair and body on the r",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.1,
-      "right": 0.95,
-      "bottom": 0.9
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.89
     },
-    "notes": "Six golden baked cheese breads in a dark muffin tin are the main subject, held up by a blurred woman whose lower face, hair and shoulders are visible top right behind the tray, so the box cannot fully exclude her."
+    "notes": "Six golden baked cheese breads sit in a dark muffin tin; only a hand's fingertips show at the top right and there is no burned-in text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

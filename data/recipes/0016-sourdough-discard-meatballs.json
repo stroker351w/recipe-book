@@ -47,21 +47,22 @@
   "cover": "media/0016-sourdough-discard-meatballs.jpg",
   "qr": "media/0016-sourdough-discard-meatballs-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 27 shows browned, cooked meatballs in a cast-iron skillet, close up, sharp and well lit. No people or raw prep are in view. The crop starts below the caption text, though the box still clips a f",
+  "cover_score": 7,
+  "cover_note": "Frame 28 shows the browned, cooked meatballs in the cast-iron skillet, close up and in focus, with no people. The caption sits above y≈0.35, so the box starts below it and still captures most of the m",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "bread crumbs or flour",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.04,
+      "top": 0.0,
       "right": 1.0,
-      "bottom": 0.92
+      "bottom": 0.97
     },
-    "notes": "Browned meatballs in a cast iron skillet with a partially cut-off caption at the top and no people visible."
+    "notes": "Close-up of browned herb-flecked meatballs frying in a cast-iron skillet, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

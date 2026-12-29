@@ -65,20 +65,21 @@
   "qr": "media/0038-sourdough-discard-chocolate-cobbler-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Close-up of the baked chocolate cobbler in its glass dish with glossy molten sauce, sharp and well lit. A crop below the caption keeps the gooey interior and cakey top while leaving out the text. The ",
+  "cover_note": "A plated square of chocolate cobbler sits in a white bowl, with a spoonful of glossy sauce over it and the baking dish behind. The crop sits below the 'Make this' caption and above the thumb at the bo",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "When you just need a “little” chocolate with your sourdough…",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.17,
-      "right": 1.0,
-      "bottom": 0.98
+      "left": 0.25,
+      "top": 0.34,
+      "right": 0.8,
+      "bottom": 0.89
     },
-    "notes": "Close-up of a glossy chocolate cobbler in a glass baking dish with a spoon, with a burned-in caption across the top and no people visible."
+    "notes": "A serving of chocolate cobbler sits on a white plate with a spoon lifting fudgy sauce, the baking dish behind it, and no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

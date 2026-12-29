@@ -60,21 +60,22 @@
   "cover": "media/0031-fudgy-sourdough-discard-brownies-with-chocolate-ga.jpg",
   "qr": "media/0031-fudgy-sourdough-discard-brownies-with-chocolate-ga-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 4,
-  "cover_note": "Frame 26 shows the finished ganache-topped brownie slab in focus and well lit, with a held brownie piece as a bonus. Large caption text overlays the dish and a hand appears at the right edge, which lo",
+  "cover_score": 5,
+  "cover_note": "Frame 18 shows the finished ganache-topped brownie slab in sharp focus. The crop sits below the caption and stays left of the knife and the cutting hand. It captures the glossy swirled ganache and the",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "POV: When you're craving chocolate but you're also a sourdough girl... Sourdough",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.12,
+      "top": 0.0,
       "right": 1.0,
-      "bottom": 0.9
+      "bottom": 0.85
     },
-    "notes": "A ganache-topped sourdough brownie slab with a held piece is clearly shown, but the caption overlays the center of the dish, so no box can fully exclude the text."
+    "notes": "Close-up of a chocolate brownie with glossy swirled ganache on a white surface, no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

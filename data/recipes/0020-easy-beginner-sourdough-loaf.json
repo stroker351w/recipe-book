@@ -50,20 +50,21 @@
   "qr": "media/0020-easy-beginner-sourdough-loaf-qr.svg",
   "cover_checked": "ok",
   "cover_score": 1,
-  "cover_note": "No frame shows any food. This is a Flex Tape meme video in which a black tape patch is jokingly labeled 'Sourdough bread', and every frame shows tape, water, buckets, pipes or a boat. Frame 17 is the ",
+  "cover_note": "This video is a Flex Tape meme, not a cooking video. It shows water leaks, a bucket, pipes and a sawed boat, with 'Sourdough bread' captions as a joke. No frame shows any bread or other food, so no fo",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": false,
     "person_visible": false,
-    "caption_text": "the kids? Sourdough bread",
+    "caption_text": "Too tired to cook?",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.18,
-      "right": 1.0,
-      "bottom": 0.82
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
     },
-    "notes": "No bread is visible, only a dark glossy cylindrical object with caption overlays (the top caption is partly cut off), so this photo does not show the sourdough loaf."
+    "notes": "No sourdough or any food is shown, only a hand holding an object that sprays a stream of water against a wall, so this photo does not fit the recipe and should not be printed."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": true
 }

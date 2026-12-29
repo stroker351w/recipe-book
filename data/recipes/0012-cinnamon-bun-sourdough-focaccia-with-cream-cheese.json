@@ -68,21 +68,22 @@
   "cover": "media/0012-cinnamon-bun-sourdough-focaccia-with-cream-cheese.jpg",
   "qr": "media/0012-cinnamon-bun-sourdough-focaccia-with-cream-cheese-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 28 shows the finished, glazed focaccia filling the frame and is reasonably sharp, with appetizing cream cheese drizzle over the browned cinnamon swirls. Its drawbacks are the caption text across",
+  "cover_score": 7,
+  "cover_note": "Frame 31 is the sharpest shot of the finished focaccia. It shows a glazed slice held over the iced pan, with good texture and cinnamon swirls. The box sits below the burned-in caption, and the only pe",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Stop making cinnamon buns & make this easy Cinnamon Bun Sourdough Focaccia instead",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.5,
+      "top": 0.0,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Close-up of glaze-drizzled cinnamon focaccia filling the frame, with a burned-in caption across the middle and a fingertip at the top right edge."
+    "notes": "A hand holds up a glaze-drizzled piece of cinnamon focaccia over the rest of the pan, with no caption text and no person visible beyond the fingers."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

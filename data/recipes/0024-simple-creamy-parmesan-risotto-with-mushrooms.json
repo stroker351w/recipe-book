@@ -56,21 +56,22 @@
   "cover": "media/0024-simple-creamy-parmesan-risotto-with-mushrooms.jpg",
   "qr": "media/0024-simple-creamy-parmesan-risotto-with-mushrooms-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Close-up of the finished creamy risotto topped with sautéed mushrooms and chives in a cast iron skillet. It is sharp, well lit and appetizing. A caption overlay near the bottom ('sauteed mushrooms and",
+  "cover_score": 8,
+  "cover_note": "Frame 32 has no burned-in caption or people. It is a sharp close-up of the finished creamy risotto topped with sautéed mushrooms and chives, filling the frame.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "sauteed mushrooms and chives.",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.0,
-      "right": 1.0,
-      "bottom": 0.83
+      "left": 0,
+      "top": 0,
+      "right": 1,
+      "bottom": 1
     },
-    "notes": "Close-up of creamy risotto topped with sliced mushrooms and chives, with a burned-in caption near the bottom center."
+    "notes": "Close-up of creamy mushroom risotto garnished with chives, with a spoon at the upper right edge and no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

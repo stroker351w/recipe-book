@@ -45,8 +45,8 @@
   "cover": "media/0011-classic-homemade-sourdough-bread.jpg",
   "qr": "media/0011-classic-homemade-sourdough-bread-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 2,
-  "cover_note": "No finished, baked loaf appears in any frame; every shot is mid-prep dough work, and the person's face dominates each one. Frame 28 is the most usable: a smooth, well-lit mass of dough lifted over the",
+  "cover_score": 3,
+  "cover_note": "The finished baked loaf never appears, so the best option is the mixed sourdough dough in the glass bowl. In frame 15 the area below the presenter's shirt and hands is food only: shaggy dough and flou",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -54,12 +54,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.17,
-      "top": 0.14,
-      "right": 0.71,
-      "bottom": 0.66
+      "left": 0.0,
+      "top": 0.29,
+      "right": 1.0,
+      "bottom": 0.78
     },
-    "notes": "Raw sourdough dough being lifted from a glass bowl, the main subject, with a person's torso, hair, and forearms clearly visible behind it; no burned-in text."
+    "notes": "Shaggy sourdough dough being mixed in a glass bowl, with a person's head, hair and torso visible behind it, so it is not food-only; the box keeps the bowl and dough and cuts out most of the person, though their torso likely still shows through the clear glass."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

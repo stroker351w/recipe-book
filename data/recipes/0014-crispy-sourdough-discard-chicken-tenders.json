@@ -56,20 +56,21 @@
   "qr": "media/0014-crispy-sourdough-discard-chicken-tenders-qr.svg",
   "cover_checked": "ok",
   "cover_score": 5,
-  "cover_note": "Frame 31 shows the finished golden chicken tenders on a white plate with a paper towel. It is in focus and well lit, and it carries no secondary caption, only the persistent title overlay across the m",
+  "cover_note": "Frame 25 shows the finished, golden pan-fried sourdough-battered chicken tenders on a paper-towel-lined plate, in sharp focus. The title and subtitle sit in the middle of the frame, so the crop is pla",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "The BEST way to use up SOURDOUGH DISCARD",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.05,
+      "top": 0.13,
       "right": 1.0,
-      "bottom": 0.8
+      "bottom": 1.0
     },
-    "notes": "Fried breaded chicken pieces on a paper towel-lined plate with a caption overlaid across the middle, which the full-width food box cannot fully exclude."
+    "notes": "Blurry close-up of a golden-brown breaded chicken tender on a white surface, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

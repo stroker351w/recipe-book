@@ -54,7 +54,7 @@
   "qr": "media/0010-buttery-cheese-stuffed-arepas-qr.svg",
   "cover_checked": "ok",
   "cover_score": 5,
-  "cover_note": "Frame 26 shows the finished cheese-stuffed arepas on a clean white plate, with one split open to reveal the filling. The food is in focus and well lit, and no hands overlap the plate, so the cropped d",
+  "cover_note": "Frame 30 shows the finished, golden-browned stuffed arepa on a white plate, in focus, with no text. The box is limited to the plate area below the chef's apron hem, so no person is in the crop. The to",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -63,11 +63,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.29,
-      "top": 0.64,
-      "right": 0.7,
-      "bottom": 0.96
+      "top": 0.63,
+      "right": 0.73,
+      "bottom": 0.94
     },
-    "notes": "Two cheese-stuffed arepas sit on a white plate in front of a person in a white T-shirt with a printed 'Chef Brad' logo, which is clothing text rather than a burned-in caption."
+    "notes": "A golden arepa sits on a white square plate in the foreground, while a person's torso in a white apron and part of an arm are visible behind it, and no burned-in text is present."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

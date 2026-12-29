@@ -72,21 +72,22 @@
   "cover": "media/0009-biga-pizza-dough-sandwich-with-pesto-tomato-prosci.jpg",
   "qr": "media/0009-biga-pizza-dough-sandwich-with-pesto-tomato-prosci-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 8,
-  "cover_note": "Close, well-lit shot of the finished pizza on a wooden board. The pesto, tomato, prosciutto, burrata and greens are vivid and in focus. The person's torso in the background and the watermark at bottom",
+  "cover_score": 9,
+  "cover_note": "Frame 32 shows the finished sandwich, with burrata, prosciutto, tomato, greens and pesto on the charred crust, on a wooden board. It is in sharp focus with no people and no watermark, so a tight crop ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "zaGab",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.07,
-      "right": 1.0,
-      "bottom": 0.78
+      "left": 0.03,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 1.0
     },
-    "notes": "Flatbread topped with pesto, tomato, cured ham, greens and burrata on a wooden board, with a partial 'zaGab' watermark in the bottom-right corner."
+    "notes": "A folded pizza-dough sandwich with pesto, tomato, prosciutto, greens and three burrata balls fills the frame on a wooden board, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

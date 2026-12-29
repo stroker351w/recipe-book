@@ -50,21 +50,22 @@
   "cover": "media/0008-100-hydration-sourdough-focaccia.jpg",
   "qr": "media/0008-100-hydration-sourdough-focaccia-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Only one frame is available. It shows a golden, freshly baked focaccia in its pan, well lit and in focus, which makes an appetizing subject. A hand and knife cut across the right side, though, and thi",
+  "cover_score": 7,
+  "cover_note": "Frame 27 shows the whole baked focaccia in its pan, deeply golden and blistered. The box sits above the caption and stops left of the hand. Part of the knife blade stays in the crop, but it is a utens",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "15 MINUTES WITH STEAM",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.06,
-      "top": 0.21,
-      "right": 0.97,
-      "bottom": 0.74
+      "left": 0.02,
+      "top": 0.11,
+      "right": 1.0,
+      "bottom": 0.81
     },
-    "notes": "A golden baked focaccia in a steel pan is being cut with a knife by a hand, with a stopwatch icon and a partly cut-off caption at the bottom."
+    "notes": "A golden, blistered focaccia sits in a steel hotel pan with a knife blade cutting at the right and a stopwatch graphic at the bottom; there is no readable caption text and no person."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }
