@@ -74,9 +74,9 @@
       "left": 0.0,
       "top": 0.0,
       "right": 1.0,
-      "bottom": 0.88
+      "bottom": 0.86
     },
-    "notes": "A bowl of steak salad with tomatoes, cucumber, chickpeas, onion and feta fills the frame; a hand holding the bowl at the top right does not count as a person, and a burned-in caption overlaps the food so it cannot be fully excluded from the box."
+    "notes": "A bowl of steak salad with tomatoes, cucumber, chickpeas, red onion and feta fills the frame, with a burned-in caption across the middle and part of a hand at the top right edge holding the bowl; the caption overlaps the food, so no box around the whole dish can fully exclude the text."
   },
   "photo_ok": false,
   "no_photo": false

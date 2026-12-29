@@ -90,15 +90,15 @@
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "BEEF BRISKET BURRITO BOWLS",
+    "caption_text": "EEF BRISKET BURRITO BOWLS",
     "profanity": false,
     "dish_box": {
-      "left": 0.03,
-      "top": 0.12,
+      "left": 0.0,
+      "top": 0.14,
       "right": 1.0,
-      "bottom": 0.84
+      "bottom": 0.93
     },
-    "notes": "A dark bowl of shredded brisket, Mexican rice, guacamole, pico de gallo, lime, corn and flatbread with a burned-in title caption at the top, whose first letter is cut off at the left edge; the box starts just below the caption and trims a little of the upper food to avoid it."
+    "notes": "A burrito bowl with Spanish rice, guacamole, pico de gallo, shredded brisket, lime and flatbread on a dark plate, with a cut-off caption across the top."
   },
   "photo_ok": false,
   "no_photo": false

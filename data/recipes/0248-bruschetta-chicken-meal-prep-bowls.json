@@ -81,15 +81,15 @@
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Bruschetta Chicken Bowls 55 grams of protein | summer meal prep have them again",
+    "caption_text": "Bruschetta Chicken Bowls\n55 grams of protein | summer meal prep\nhave them again",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.11,
+      "top": 0.12,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Sliced seasoned chicken breasts topped with melted cheese in a dark pan, with a burned-in title at the top and a subtitle overlaid in the center that cannot be fully excluded by the box."
+    "notes": "Close-up of sliced seasoned chicken breasts topped with melted cheese in a dark pan, with burned-in title and subtitle text; the subtitle overlaps the food, so the box only excludes the top title area."
   },
   "photo_ok": false,
   "no_photo": false
