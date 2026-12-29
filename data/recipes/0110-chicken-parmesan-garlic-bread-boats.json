@@ -59,21 +59,22 @@
   "cover": "media/0110-chicken-parmesan-garlic-bread-boats.jpg",
   "qr": "media/0110-chicken-parmesan-garlic-bread-boats-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame available; it shows the finished chicken parm garlic bread boat in close-up, in sharp focus and well lit, with melted cheese and herbs. Drawbacks: a large caption overlaps the top of the di",
+  "cover_score": 8,
+  "cover_note": "Frame 32 is a clean final shot with no text and no people: the finished chicken parm garlic bread boat with melted mozzarella, herbs and visible crispy cutlet and sauce sits in sharp focus on a wooden",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Hollowing Out Garlic Bread...",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.2,
-      "right": 0.98,
-      "bottom": 0.92
+      "top": 0.0,
+      "right": 0.94,
+      "bottom": 1.0
     },
-    "notes": "Hollowed garlic bread filled with breaded chicken, marinara and melted mozzarella is held by fingers on a wooden board, with a white caption at the top that the box mostly excludes."
+    "notes": "Chicken parmesan garlic bread boats topped with melted mozzarella and herbs sit on a wooden board, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

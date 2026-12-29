@@ -48,21 +48,22 @@
   "cover": "media/0134-crispy-chipotle-lime-chicken-mini-tacos.jpg",
   "qr": "media/0134-crispy-chipotle-lime-chicken-mini-tacos-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame: crispy finished mini tacos on parchment over a cutting board, well lit and appetizing. Text overlays sit at the top (title) and lower middle (caption) and partly overlap the food, so a cle",
+  "cover_score": 7,
+  "cover_note": "Frame 32 has no burned-in captions and shows the finished tacos up close, topped with guacamole, chipotle sauce and cilantro. The crop starts below the hand pouring from the ramekin. It keeps the hand",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "CRISPY CHIPOTLE LIME CHICKEN MINI TACOS 370 calories + 37g of protein | 4 ingredients | 15 minutes If you're craving something crispy, savory, and cheesy but",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.1,
+      "left": 0.06,
+      "top": 0.0,
       "right": 1.0,
-      "bottom": 0.88
+      "bottom": 1.0
     },
-    "notes": "Mini chicken tacos on parchment over a wooden board with no people; the title overlay sits at the top and a subtitle overlaps the bottom of the food, so the box trims both text areas."
+    "notes": "Crispy mini tacos topped with shredded chicken, guacamole, chipotle sauce and cilantro on parchment, held by a hand with no other body parts or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

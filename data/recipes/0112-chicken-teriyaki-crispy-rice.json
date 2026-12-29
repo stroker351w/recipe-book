@@ -63,21 +63,22 @@
   "cover": "media/0112-chicken-teriyaki-crispy-rice.jpg",
   "qr": "media/0112-chicken-teriyaki-crispy-rice-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame; finished crispy rice bites topped with chicken, spicy mayo, teriyaki and jalapeño are well lit and appetizing. A hand at the right edge holds one bite and a caption overlays the top piece;",
+  "cover_score": 7,
+  "cover_note": "This frame shows the finished crispy rice bites, topped with chicken, spicy mayo, teriyaki and jalapeño, in warm light and sharp focus. The box starts below the caption and the fingertip and stops lef",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "chicken teriyaki so you make this:",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.04,
-      "right": 0.88,
+      "top": 0.0,
+      "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Close-up of crispy rice bites topped with chicken, orange sauce, teriyaki glaze and jalapeño slices, held by fingers with red nails, with a partly cut-off caption at the top."
+    "notes": "Close-up of crispy rice bites topped with chicken, orange sauce, dark glaze and jalapeño slices on a dark surface, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

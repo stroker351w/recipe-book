@@ -54,21 +54,22 @@
   "cover": "media/0108-poutine-shot-glasses.jpg",
   "qr": "media/0108-poutine-shot-glasses-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Only frame available. The plated poutine shot glasses are golden, crispy and well lit on a white plate, but a hand covers the back cup and there is a 'not only' caption near the bottom rim. The crop k",
+  "cover_score": 9,
+  "cover_note": "Frame 32 is a clean final beauty shot of the finished poutine shot glasses, garnished with chives, crisp and in focus, with no captions. Only a hand holding the front piece is visible, which is allowe",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "not only",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.04,
-      "top": 0.1,
-      "right": 0.97,
-      "bottom": 0.79
+      "left": 0.11,
+      "top": 0.0,
+      "right": 0.98,
+      "bottom": 1.0
     },
-    "notes": "Four breaded potato shot glasses filled with gravy sit on a white plate while a hand with a ring sprinkles chives, and the caption reads 'not only'."
+    "notes": "Crispy breaded poutine shot glasses topped with chives on a white plate, one held up by a hand, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

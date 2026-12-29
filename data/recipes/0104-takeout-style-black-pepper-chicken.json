@@ -70,20 +70,21 @@
   "qr": "media/0104-takeout-style-black-pepper-chicken-qr.svg",
   "cover_checked": "ok",
   "cover_score": 8,
-  "cover_note": "The finished black pepper chicken fills a wide bowl. It is sharp, glossy and well lit, and the saucy chicken and green peppers look appetizing. A hand and arm in a white sleeve hold the bowl at the ri",
+  "cover_note": "Frame 0 is a close, in-focus shot of the finished black pepper chicken plated in a bowl with no text. The box is cut at the right edge to exclude the chef's shirt and hand.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.15,
+      "top": 0.07,
       "right": 1.0,
-      "bottom": 0.85
+      "bottom": 0.93
     },
-    "notes": "A bowl of glossy black pepper chicken with green peppers and onions fills the frame, while a person in a white shirt is partly visible at the upper right edge and no burned-in text appears."
+    "notes": "A bowl of glossy dark-sauced chicken with green peppers and onions sits on a wooden board, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -73,21 +73,22 @@
   "cover": "media/0130-pork-and-shrimp-wontons-in-chili-oil-sauce.jpg",
   "qr": "media/0130-pork-and-shrimp-wontons-in-chili-oil-sauce-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame: an appetizing, glossy close-up of chili-oil-sauced wontons with sesame seeds, sharp and well lit. Drawbacks are the extreme close-up angle and the wonton lifted on a spoon instead of a com",
+  "cover_score": 7,
+  "cover_note": "Frame 29 shows the cooked wontons plated in a blue-rimmed bowl with chili sauce being poured over them, sharp and appetizing with no people. The crop takes in the wontons and sauce and stops above the",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "and enjoy! ☺️",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.0,
+      "top": 0.07,
       "right": 1.0,
-      "bottom": 0.94
+      "bottom": 0.91
     },
-    "notes": "Close-up of a glossy chili-oil-coated wonton on a spoon with more wontons in the bowl, plus a small 'and enjoy!' caption at the bottom."
+    "notes": "Close-up of yellow wontons on a blue-rimmed white plate with chili oil sauce being poured over them, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -81,21 +81,22 @@
   "cover": "media/0103-budget-beijing-beef.jpg",
   "qr": "media/0103-budget-beijing-beef-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Frame 31 is the only frame showing the finished Beijing beef plated, in a decorative blue-and-white bowl topped with sesame seeds. It is sharp and well lit. However, the bowl is held in a hand, a sesa",
+  "cover_score": 4,
+  "cover_note": "No frame shows the finished, plated Beijing beef. Frame 28 gives the cleanest food-only crop: a sharp, colorful wok of sautéed onions and red peppers with the sauce being poured in. The crop keeps the",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.08,
-      "top": 0.22,
-      "right": 0.93,
-      "bottom": 0.78
+      "top": 0.4,
+      "right": 0.98,
+      "bottom": 0.75
     },
-    "notes": "A blue-and-white wave-pattern bowl of sesame-topped Beijing beef is held in a hand, and a person's dark apron and torso are visible in the upper right, with no burned-in text."
+    "notes": "A dark sauce is ladled into a wok of diced onions and red peppers, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -67,21 +67,22 @@
   "cover": "media/0114-homemade-double-breaded-mozzarella-sticks-with-cre.jpg",
   "qr": "media/0114-homemade-double-breaded-mozzarella-sticks-with-cre-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Golden, crispy stacked mozzarella sticks topped with grated parmesan, sharp and well lit on a butcher block. The apron-clad person sits behind the food, and a blurry sauce bowl intrudes at the left ed",
+  "cover_score": 7,
+  "cover_note": "Finished, golden mozzarella sticks are stacked on a wooden board, topped with grated parmesan and in sharp focus. The crop sits below the apron and arm and to the right of the blurred sauce bowl, so i",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.22,
+      "left": 0.02,
+      "top": 0.19,
       "right": 1.0,
-      "bottom": 0.78
+      "bottom": 0.73
     },
-    "notes": "A stacked pile of breaded fried bites topped with grated cheese sits on a butcher block, with a blurred person's torso in dark clothing visible at the top of the frame and no burned-in text."
+    "notes": "A stacked pile of golden breaded mozzarella sticks topped with grated parmesan sits on a wooden butcher block, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

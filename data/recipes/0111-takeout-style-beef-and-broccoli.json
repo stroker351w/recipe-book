@@ -75,21 +75,22 @@
   "cover": "media/0111-takeout-style-beef-and-broccoli.jpg",
   "qr": "media/0111-takeout-style-beef-and-broccoli-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 31 is the only shot of the finished dish: a bowl of glossy beef and broccoli with sesame seeds, in focus and well lit. Cropping to the bowl removes the host's face, though part of his hand under",
+  "cover_score": 4,
+  "cover_note": "No plated shot exists. Frame 24 shows the cooked, glazed beef in the wok, and a crop below the cook's hand can be food-only. The stirring ladle is motion-blurred across the middle and the broccoli isn",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
-      "top": 0.24,
-      "right": 0.99,
-      "bottom": 0.76
+      "left": 0.0,
+      "top": 0.3,
+      "right": 1.0,
+      "bottom": 0.72
     },
-    "notes": "A bowl of beef and broccoli with sesame seeds is held up by a person whose torso, apron, and tattooed forearms are visible; no burned-in text, and the box still includes the hands and some arm and apron at its edges because the bowl spans nearly the full width."
+    "notes": "Glossy sliced beef being stirred in a dark wok with a motion-blurred ladle covering the center; no broccoli is visible, no people, and no text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

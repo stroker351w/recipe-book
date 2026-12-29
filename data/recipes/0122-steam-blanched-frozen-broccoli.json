@@ -41,21 +41,22 @@
   "cover": "media/0122-steam-blanched-frozen-broccoli.jpg",
   "qr": "media/0122-steam-blanched-frozen-broccoli-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Frame 16 is the best available cover: a close-up of bright green steam-blanched broccoli in the steamer basket. It shows the cooked result with good color and no person. Steam haze softens it slightly",
+  "cover_score": 6,
+  "cover_note": "Frame 16 shows the steam-blanched broccoli florets close up in the steamer basket. They are bright green, in focus and fill the frame. No people appear in this frame, and the crop stops just above the",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "color, texture, and",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.05,
-      "right": 0.97,
-      "bottom": 0.78
+      "top": 0.03,
+      "right": 1.0,
+      "bottom": 1.0
     },
-    "notes": "Steamed broccoli florets in a steamer basket inside a pot with a caption at the bottom; the box ends above the caption, so a little broccoli below it is cut off."
+    "notes": "Broccoli florets steaming in a metal steamer basket with visible steam, no people or burned-in text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

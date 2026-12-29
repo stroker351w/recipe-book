@@ -50,8 +50,8 @@
   "cover": "media/0109-s-mores-cookie-dough-croissants.jpg",
   "qr": "media/0109-s-mores-cookie-dough-croissants-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 25 shows the finished croissant topped with toasted meringue, sitting alone on a white plate, seen from above, in focus and evenly lit. Tight cropping to the pastry leaves out the face overlay i",
+  "cover_score": 7,
+  "cover_note": "The finished croissant with toasted meringue sits on a white plate in sharp focus. The reaction-cam face in the lower right falls well below the box, and there is no burned-in text.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -59,12 +59,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
-      "top": 0.29,
-      "right": 0.99,
-      "bottom": 0.69
+      "left": 0.02,
+      "top": 0.31,
+      "right": 0.98,
+      "bottom": 0.7
     },
-    "notes": "A croissant topped with a toasted meringue swirl sits on a white plate, and part of a person's head with dark hair is visible in the bottom-right corner."
+    "notes": "A croissant topped with a piped, partly torched meringue sits on a white plate, and the top of a person's head with dark hair is visible at the bottom right corner."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

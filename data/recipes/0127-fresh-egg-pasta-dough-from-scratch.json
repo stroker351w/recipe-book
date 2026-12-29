@@ -44,21 +44,22 @@
   "cover": "media/0127-fresh-egg-pasta-dough-from-scratch.jpg",
   "qr": "media/0127-fresh-egg-pasta-dough-from-scratch-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 4,
-  "cover_note": "Frame 31 is the only one that shows the finished result: fresh cut pasta ribbons, in focus and well lit. Hands hold the pasta, though, a caption sits just below it, and it is uncooked and unplated, so",
+  "cover_score": 5,
+  "cover_note": "Frame 31 shows the finished fresh tagliatelle, held up in hands. The crop keeps the noodle bundle and the hands holding it, and stays above the burned-in caption. It cuts off the extended forearms on ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
-    "caption_text": "hat is how to properly pasta",
+    "person_visible": false,
+    "caption_text": "and that is how to properly",
     "profanity": false,
     "dish_box": {
-      "left": 0.05,
-      "top": 0.0,
-      "right": 0.92,
-      "bottom": 0.8
+      "left": 0.31,
+      "top": 0.07,
+      "right": 0.96,
+      "bottom": 0.96
     },
-    "notes": "Fresh-cut fettuccine-style pasta is held up by a hand, but the forearm extends to the lower right (counts as a person) and a cut-off subtitle with no profanity runs across the bottom."
+    "notes": "Hands hold a bundle of fresh uncooked egg pasta ribbons over a floured surface, with a partly cut-off caption along the bottom edge."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }
