@@ -50,16 +50,16 @@
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "and that is how to properly",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.31,
-      "top": 0.07,
-      "right": 0.96,
-      "bottom": 0.96
+      "left": 0.22,
+      "top": 0.0,
+      "right": 0.97,
+      "bottom": 1.0
     },
-    "notes": "Hands hold a bundle of fresh uncooked egg pasta ribbons over a floured surface, with a partly cut-off caption along the bottom edge."
+    "notes": "Hands hold freshly cut uncooked egg pasta ribbons over a floured surface, with no visible caption text or person beyond the hands."
   },
-  "photo_ok": false,
+  "photo_ok": true,
   "no_photo": false
 }

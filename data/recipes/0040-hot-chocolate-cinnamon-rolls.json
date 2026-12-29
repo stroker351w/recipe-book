@@ -83,12 +83,12 @@
     "caption_text": "comforting treats",
     "profanity": false,
     "dish_box": {
-      "left": 0.02,
-      "top": 0.17,
-      "right": 0.98,
-      "bottom": 0.8
+      "left": 0.0,
+      "top": 0.18,
+      "right": 1.0,
+      "bottom": 0.86
     },
-    "notes": "A glossy chocolate-glazed cinnamon roll sits on a white plate with a lit candle behind it, and the caption sits just below the plate."
+    "notes": "A glossy chocolate-frosted cinnamon roll sits on a white plate with a lit candle behind it, and the caption sits below the plate outside the dish box."
   },
   "photo_ok": false,
   "no_photo": false

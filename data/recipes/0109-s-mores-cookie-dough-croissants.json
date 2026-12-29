@@ -59,13 +59,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.02,
-      "top": 0.31,
-      "right": 0.98,
-      "bottom": 0.7
+      "left": 0.0,
+      "top": 0.29,
+      "right": 1.0,
+      "bottom": 0.71
     },
-    "notes": "A croissant topped with a piped, partly torched meringue sits on a white plate, and the top of a person's head with dark hair is visible at the bottom right corner."
+    "notes": "A croissant with partly torched meringue on a white plate is the clear subject, with a person's head (hair and forehead) visible in the bottom-right corner and no burned-in text."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }

@@ -62,13 +62,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.29,
-      "top": 0.63,
-      "right": 0.73,
-      "bottom": 0.94
+      "left": 0.0,
+      "top": 0.16,
+      "right": 1.0,
+      "bottom": 0.9
     },
-    "notes": "A golden arepa sits on a white square plate in the foreground, while a person's torso in a white apron and part of an arm are visible behind it, and no burned-in text is present."
+    "notes": "A golden arepa on a white plate fills the frame, with a person's white-clothed torso visible in the background at the top."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }

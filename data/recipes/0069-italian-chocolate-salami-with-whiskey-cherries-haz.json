@@ -73,13 +73,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.07,
-      "top": 0.14,
-      "right": 0.9,
-      "bottom": 0.66
+      "left": 0.0,
+      "top": 0.17,
+      "right": 1.0,
+      "bottom": 0.8
     },
-    "notes": "Two cut chocolate salami logs dusted with powdered sugar sit on a wooden board, with a person's torso in a grey shirt visible at the top of the frame and no burned-in text."
+    "notes": "Two powdered-sugar-dusted chocolate salami logs sliced to show hazelnuts and pistachios sit on a wooden board, with a person's torso in a grey shirt visible at the top."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }

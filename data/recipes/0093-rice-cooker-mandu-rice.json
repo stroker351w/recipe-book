@@ -58,12 +58,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.16,
+      "top": 0.33,
       "right": 1.0,
       "bottom": 0.78
     },
-    "notes": "A dome of mandu rice with green onions is the main subject, but a child's lower face and striped shirt are visible behind the plate, so the crop must cut them out."
+    "notes": "A dome of mandu rice with green onions sits on a dark plate, with a child's blurred face (lips and chin) and striped shirt visible behind it; no text is present."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }

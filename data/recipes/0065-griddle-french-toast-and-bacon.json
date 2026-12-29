@@ -56,12 +56,12 @@
     "caption_text": "this and spending the day relaxing by the pool",
     "profanity": false,
     "dish_box": {
-      "left": 0.03,
-      "top": 0.3,
-      "right": 0.99,
-      "bottom": 0.52
+      "left": 0.0,
+      "top": 0.435,
+      "right": 0.98,
+      "bottom": 0.55
     },
-    "notes": "Bacon on a flat-top griddle and French toast on a warming rack by a pool, with a caption overlapping the food area; no people visible."
+    "notes": "Bacon and French toast cook on an outdoor griddle by a pool with no people visible, but the caption overlaps the food, so the text-free box cuts off the top of the toast."
   },
   "photo_ok": false,
   "no_photo": false
