@@ -97,21 +97,22 @@
   "cover": "media/0232-crispy-cheesy-beef-tacos-with-pico-de-gallo-and-cr.jpg",
   "qr": "media/0232-crispy-cheesy-beef-tacos-with-pico-de-gallo-and-cr-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 32 is a clean overhead shot of the plated crispy beef tacos with the dipping sauce, with no hands in view. It is sharp, evenly lit and appetizing, and the golden tortillas and beef filling come ",
+  "cover_score": 8,
+  "cover_note": "Frame 32 shows the finished crispy beef tacos plated with the creamy dipping sauce, with no hands or utensils. The golden shells and beef filling are in sharp focus. The box starts below the 'How to m",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "crispy beef tacos",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.03,
+      "top": 0.0,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Overhead shot of crispy beef tacos with cheese and a dipping sauce; the partially cut-off caption at the top reads 'crispy beef tacos' and is excluded from the box."
+    "notes": "Overhead shot of crispy cheesy beef tacos with a creamy dipping sauce on a white plate; no people or text visible, and no pico de gallo is visible despite the recipe title."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

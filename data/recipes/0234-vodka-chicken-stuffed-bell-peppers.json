@@ -59,21 +59,22 @@
   "cover": "media/0234-vodka-chicken-stuffed-bell-peppers.jpg",
   "qr": "media/0234-vodka-chicken-stuffed-bell-peppers-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 31 shows both baked stuffed peppers on a dark plate, golden breadcrumb crust with parsley, well lit and sharp. The flaw is the 'Bake & enjoy!' caption across the top pepper, which the crop can't",
+  "cover_score": 8,
+  "cover_note": "Frame 29 shows both finished stuffed peppers in sharp focus, with golden breadcrumb crust, melted cheese and fresh parsley on a dark pan. The crop starts below the 'Bake & enjoy!' caption and the fing",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Bake & enjoy!",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.05,
-      "top": 0.08,
-      "right": 0.93,
+      "left": 0.0,
+      "top": 0.0,
+      "right": 0.97,
       "bottom": 1.0
     },
-    "notes": "Two baked stuffed red bell peppers topped with golden breadcrumbs, melted cheese and parsley fill the frame, with a caption at the top that the box leaves out."
+    "notes": "Close-up of two stuffed red bell peppers topped with golden breadcrumbs, melted cheese and parsley, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -76,20 +76,21 @@
   "qr": "media/0231-cheddar-broccoli-soup-twice-baked-potatoes-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 6 shows the finished twice-baked potato, golden on top, with cheesy broccoli filling visible where a spoonful has been lifted. It is well lit, in focus, and appetizing. Only a fingertip at the c",
+  "cover_note": "Frame 6 shows the finished twice-baked potato with a golden piped topping and cheddar-broccoli filling being scooped. It is in focus and well lit. The crop leaves out the fingertip at the top right an",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "because",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.08,
-      "top": 0.0,
-      "right": 0.93,
-      "bottom": 0.95
+      "left": 0.07,
+      "top": 0.03,
+      "right": 0.94,
+      "bottom": 1.0
     },
-    "notes": "A twice-baked potato filled with cheddar broccoli soup fills the frame, with a partially cut-off caption word 'because' at the bottom edge and no people visible."
+    "notes": "Close-up of a twice-baked potato filled with cheddar broccoli soup, with a spoon lifting a bite; no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

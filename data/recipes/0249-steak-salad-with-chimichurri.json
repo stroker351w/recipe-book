@@ -63,20 +63,21 @@
   "qr": "media/0249-steak-salad-with-chimichurri-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 30 shows the finished, tossed steak salad filling the frame in a bowl, sharp and well lit, with colorful steak, tomatoes and cucumbers. It has only a small caption, and the person is at the edge",
+  "cover_note": "The finished steak salad fills the bowl in focus, with steak, tomatoes, cucumber, chickpeas and herbs. The crop starts below the caption and stays clear of the person's torso and arm above the bowl, s",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "caption below and follow",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.33,
+      "top": 0.0,
       "right": 1.0,
-      "bottom": 0.95
+      "bottom": 0.88
     },
-    "notes": "A steak salad with tomatoes, cucumber, chickpeas, red onion and feta fills the frame, but the person's torso and forearm are visible at the top and a burned-in caption overlays the food, so the box starts below the caption."
+    "notes": "A bowl of steak salad with tomatoes, cucumber, chickpeas, onion and feta fills the frame; a hand holding the bowl at the top right does not count as a person, and a burned-in caption overlaps the food so it cannot be fully excluded from the box."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

@@ -56,20 +56,21 @@
   "qr": "media/0225-one-pan-stuffed-pepper-skillet-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 31 shows a plated bowl of the finished skillet with fresh parsley, well lit and in focus, with only a small caption that falls outside the bowl. Hands at the right edge and the pan below are mos",
+  "cover_note": "Frame 29 shows the finished skillet with melted cheese and fresh parsley. The right half of the pan is clear of the caption, which sits at the lower left, and of the arm, which stays at the upper left",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Enjoy.",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.22,
-      "right": 1.0,
-      "bottom": 0.97
+      "top": 0.0,
+      "right": 0.97,
+      "bottom": 1.0
     },
-    "notes": "A hand holds a bowl of beef, rice and pepper skillet over the pan, with only fingers visible and a small 'Enjoy.' caption at the bottom."
+    "notes": "Close-up of a cheesy stuffed pepper skillet with rice, ground meat, peppers and cilantro in a pan, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

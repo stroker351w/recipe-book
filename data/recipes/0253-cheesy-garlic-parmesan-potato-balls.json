@@ -82,21 +82,22 @@
   "cover": "media/0253-cheesy-garlic-parmesan-potato-balls.jpg",
   "qr": "media/0253-cheesy-garlic-parmesan-potato-balls-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 1 is a close overhead shot of a full plate of golden fried potato balls with the dipping sauce. The food fills the frame, is sharp and evenly lit. Drawbacks: hands intrude at the bottom corners,",
+  "cover_score": 6,
+  "cover_note": "Three golden fried cheese balls sit in a strainer over the pan, in sharp focus, with no hands in view. The box starts below the title text. The plated frames all have hands gripping the balls or the t",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "garlic parmesan cheese balls",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.25,
-      "right": 1.0,
-      "bottom": 1.0
+      "left": 0.03,
+      "top": 0.04,
+      "right": 0.93,
+      "bottom": 0.9
     },
-    "notes": "Fried cheese balls with orange dipping sauce on a white plate, held only by fingers, with a caption over the sauce bowl that the crop leaves out."
+    "notes": "Three golden breaded fried potato balls with herbs sit in a wire skimmer over a dark pot, with no people or burned-in text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

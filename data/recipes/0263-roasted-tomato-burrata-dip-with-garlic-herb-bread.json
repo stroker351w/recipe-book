@@ -60,21 +60,22 @@
   "cover": "media/0263-roasted-tomato-burrata-dip-with-garlic-herb-bread.jpg",
   "qr": "media/0263-roasted-tomato-burrata-dip-with-garlic-herb-bread-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 0 shows the finished creamy burrata tomato dip in its pan with garlic herb bread being dipped. It is well lit and appetizing. The drawbacks are a hand at the right edge and a centered caption ov",
+  "cover_score": 5,
+  "cover_note": "Frame 31 shows the finished creamy burrata tomato dip with herbs sprinkled on top and no caption. The sprinkling hand is in the upper right, so the box takes the left half of the pan, ending just left",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Creamy Burrata Tomato Dip",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.13,
+      "top": 0.02,
       "right": 1.0,
-      "bottom": 0.87
+      "bottom": 0.97
     },
-    "notes": "A creamy tomato burrata dip in an oval pan with a hand dipping garlic herb bread, overlaid with a caption and tomato and cheese emojis; the caption crosses the dish, so it cannot be fully excluded from the box."
+    "notes": "A creamy orange sauce with dried herbs fills a copper pan; it does not look like burrata dip or garlic bread, and only fingers sprinkling herbs appear at the top right."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

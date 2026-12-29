@@ -49,7 +49,7 @@
   "qr": "media/0237-air-fryer-buffalo-chicken-stuffed-crust-tortilla-p-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 26 shows the finished, golden air-fried tortilla pizza centered on a white plate. It is well lit and in focus, with no hands holding the food. The caption overlaps the bottom tip of the pizza, s",
+  "cover_note": "Frame 26 shows the finished, golden-browned stuffed-crust tortilla pizza plated on a white plate. It is in sharp focus and no people are visible. The crop stops above the burned-in caption, which trim",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -58,11 +58,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.06,
-      "right": 0.98,
-      "bottom": 0.77
+      "top": 0.15,
+      "right": 1.0,
+      "bottom": 0.87
     },
-    "notes": "A cheesy triangular tortilla pizza slice sits on a white plate with a two-line caption over its lower tip, so the box is cut off above the caption and leaves out part of the slice's tip."
+    "notes": "A triangular tortilla pizza slice with browned melted cheese, chili flakes and herbs sits on a white plate, with a burned-in caption at the bottom that the box crops out along with the slice's bottom tip."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

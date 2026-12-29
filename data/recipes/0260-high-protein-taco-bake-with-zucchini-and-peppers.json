@@ -47,7 +47,7 @@
   "qr": "media/0260-high-protein-taco-bake-with-zucchini-and-peppers-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 21 shows the finished taco bake fresh from the oven in its white dish. The bubbly golden cheese, zucchini and peppers are well lit and in focus, with no large caption; only a small 'top with che",
+  "cover_note": "Frame 21 shows the finished taco bake straight out of the oven: golden melted cheese with zucchini and peppers, in sharp focus. The crop covers the upper half of the casserole. It stops above the 'top",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -57,10 +57,11 @@
     "dish_box": {
       "left": 0.0,
       "top": 0.0,
-      "right": 0.87,
-      "bottom": 0.52
+      "right": 1.0,
+      "bottom": 0.87
     },
-    "notes": "Cheesy zucchini and pepper bake held with towel-covered hands; the box covers the upper part of the dish above the centered caption, since any box enclosing the full dish would include the text."
+    "notes": "A cheesy baked zucchini, pepper and ground meat casserole in a white dish fills the frame, with a small 'top with cheese' caption near the bottom center."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

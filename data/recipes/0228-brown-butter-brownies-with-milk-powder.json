@@ -57,7 +57,7 @@
   "qr": "media/0228-brown-butter-brownies-with-milk-powder-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "The finished slab of brownies, cut into squares and topped with flaky salt, is sharp and evenly lit in the lower part of the frame. Cropping to the tray removes the person's face. The crop comes out a",
+  "cover_note": "Frame 29 shows the finished slab of brownies, cut into squares and topped with flaky salt, sharp and well lit. Cropping to the lower part of the frame keeps the eater's face, arm and most of the sweat",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -65,12 +65,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.03,
-      "top": 0.48,
-      "right": 0.97,
-      "bottom": 0.76
+      "left": 0.0,
+      "top": 0.45,
+      "right": 0.98,
+      "bottom": 0.74
     },
-    "notes": "A tray of sea-salt-topped brownies cut into squares is the main subject, with a woman's lower face, hair and fleece jacket visible behind it holding a piece, and no burned-in text."
+    "notes": "A tray of sliced brownies is the main subject, with a woman in a brown fleece jacket (torso, hair, and chin visible) behind it holding a piece."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }
