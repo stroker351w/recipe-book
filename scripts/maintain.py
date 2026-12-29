@@ -161,6 +161,20 @@ def fix_cover(r):
     return True
 
 
+def tighten(r):
+    """Last resort for photos that still show people or text: crop tighter around the food from the
+    current image (accepting a softer print), re-check, and drop the photo if a person or swearing remains."""
+    a = r.get("photo_audit") or _audit_cover(r)
+    if r.get("photo_ok") or r.get("no_photo"):
+        return False
+    crop_to_dish(DOCS / r["cover"], a["dish_box"], min_frac=0.28)
+    a = _audit_cover(r)
+    r["no_photo"] = (not a["food_visible"]) or a["person_visible"] or a["profanity"]
+    print(f"  ok {r['photo_ok']}, person {a['person_visible']}, text {a['caption_text'][:40]!r}, "
+          f"no_photo {r['no_photo']}")
+    return True
+
+
 def audit(r):
     """Cheap check of the current photo; no download."""
     res = _audit_cover(r)
@@ -203,7 +217,7 @@ def redo(r):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("job", choices=["covers", "redo", "audit"])
+    ap.add_argument("job", choices=["covers", "redo", "audit", "tighten"])
     ap.add_argument("--ids", nargs="*", default=[])
     ap.add_argument("--volumes", nargs="*", type=int, default=[])
     ap.add_argument("--force", action="store_true", help="covers: redo ones already checked")
@@ -231,7 +245,7 @@ def main():
             continue
         print(f"- {r['id']}")
         try:
-            ok = {"covers": fix_cover, "redo": redo, "audit": audit}[args.job](r)
+            ok = {"covers": fix_cover, "redo": redo, "audit": audit, "tighten": tighten}[args.job](r)
         except Exception as e:
             traceback.print_exc()
             print(f"  failed: {e}")
