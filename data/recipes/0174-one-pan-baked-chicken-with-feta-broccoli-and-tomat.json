@@ -62,12 +62,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.61,
+      "top": 0.6,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "A woman's torso in a light blue cardigan with oven mitts is prominently visible behind the white baking dish of chicken, broccoli and roasted tomatoes, so crop to the bottom portion."
+    "notes": "A baking dish of chicken, broccoli and roasted tomatoes is held by a person in a light blue cardigan whose torso and arms take up the upper part of the frame, and no caption text is visible."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }

@@ -88,11 +88,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.15,
-      "right": 0.94,
-      "bottom": 0.9
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.95
     },
-    "notes": "A bowl of herb chicken thigh, mashed potatoes and roasted carrots is held by a hand at the bottom, with a burned-in caption across the middle of the food that the box cannot fully exclude."
+    "notes": "A gray bowl of herb chicken thighs, mashed potatoes and roasted carrots is the main subject, and a hand holds it at the bottom; the caption overlays the center of the food, so no box can leave out the text without cutting out most of the dish."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

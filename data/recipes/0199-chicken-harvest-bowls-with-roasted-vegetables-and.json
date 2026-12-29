@@ -76,13 +76,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.05,
-      "top": 0.5,
-      "right": 0.98,
-      "bottom": 0.98
+      "left": 0.0,
+      "top": 0.45,
+      "right": 1.0,
+      "bottom": 1.0
     },
-    "notes": "A bowl of roasted sweet potato, cucumber, greens and chicken is the main subject, but the person's torso, exposed midriff, sweatshirt and sweatpants are clearly visible behind it, and the small print on the sweatshirt is clothing, not a caption."
+    "notes": "A bowl of roasted sweet potatoes, cucumber, broccoli and chicken is the main subject, but a person's torso, midriff and gray crop top are clearly visible behind it."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }

@@ -54,15 +54,15 @@
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "pov: only 10 mins. to make lunch... one pot it is ✨",
+    "caption_text": "pov: only 10 mins. to make lunch… one pot it is ✨",
     "profanity": false,
     "dish_box": {
-      "left": 0.02,
-      "top": 0.12,
+      "left": 0.01,
+      "top": 0.11,
       "right": 0.99,
-      "bottom": 0.86
+      "bottom": 0.87
     },
-    "notes": "A twirled nest of spaghetti with herbs, black pepper and grated parmesan sits in a white bowl, with a non-profane caption burned in at the top."
+    "notes": "A twirled nest of spaghetti topped with parmesan, black pepper and herbs sits in a white bowl, with no people visible and a clean caption near the top edge."
   },
   "photo_ok": false,
   "no_photo": false

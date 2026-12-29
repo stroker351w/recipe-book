@@ -69,12 +69,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.1,
-      "right": 0.97,
-      "bottom": 0.8
+      "top": 0.04,
+      "right": 1.0,
+      "bottom": 0.82
     },
-    "notes": "Jars of candied jalapeños sit on a towel-lined tray, with a person's blue-clothed torso partly visible behind them at the top, so the box starts below the jar rims."
+    "notes": "Jars of sliced candied jalapeños sit on a blue towel on a tray, with a person's dark blue clothing visible at the top edge behind the jars."
   },
   "photo_ok": false,
-  "no_photo": false
+  "no_photo": true
 }
