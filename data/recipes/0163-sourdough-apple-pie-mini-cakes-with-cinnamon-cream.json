@@ -88,21 +88,22 @@
   "cover": "media/0163-sourdough-apple-pie-mini-cakes-with-cinnamon-cream.jpg",
   "qr": "media/0163-sourdough-apple-pie-mini-cakes-with-cinnamon-cream-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Frame 1 shows all the finished, frosted and apple-topped mini cakes on a cooling rack, sharp and well lit. Cropping to the lower third removes her face and the caption, which sits just above the cakes",
+  "cover_score": 7,
+  "cover_note": "Frame 29 shows the finished mini apple pie cakes, piped with cinnamon cream cheese icing and topped with apple filling, lined up on a cooling rack. The crop starts below the sweatshirt and arms. Only ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": true,
-    "caption_text": "Step by Step Tutorial + Recipe",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.39,
+      "top": 0.26,
       "right": 1.0,
-      "bottom": 0.89
+      "bottom": 0.82
     },
-    "notes": "Eight frosted mini loaf cakes topped with cinnamon apples sit on a cooling rack, while a person in a white sweatshirt leans behind them under a burned-in caption."
+    "notes": "Ten mini loaf cakes with cream cheese icing and apple topping sit on a cooling rack, while a person in a white sweatshirt with a tattooed forearm and long hair is visible behind them; no burned-in text."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

@@ -57,20 +57,21 @@
   "qr": "media/0143-spicy-cured-meat-grilled-cheese-with-hot-honey-chi-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Only frame, and a strong close-up of the finished grilled cheese: golden toasted bread, glossy aioli, layered cured meat and melted cheese, sharp and well lit against a soft blurred kitchen. The hand ",
+  "cover_note": "Frame 32 is a clean, text-free close-up of the finished grilled sandwich, showing its golden toast and melty, layered cured-meat filling in focus. Only fingers holding it are visible, and the box stop",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
-      "top": 0.0,
-      "right": 0.92,
-      "bottom": 1.0
+      "left": 0.16,
+      "top": 0.02,
+      "right": 0.87,
+      "bottom": 0.99
     },
-    "notes": "A hand holds a toasted cured-meat grilled cheese sandwich close to the camera, and part of the forearm and wrist with a white sleeve is visible at the lower right, so a person is shown; there is no burned-in text."
+    "notes": "A hand with red nail polish holds a toasted grilled cheese sandwich with cured meat, orange aioli and melted cheese; only the hand and wrist are visible and there is no burned-in text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

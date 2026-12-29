@@ -60,7 +60,7 @@
   "qr": "media/0136-candied-jalapenos-cowboy-candy-qr.svg",
   "cover_checked": "ok",
   "cover_score": 5,
-  "cover_note": "Frame 25 shows the finished candied jalapeños in open jars on the tray, with glossy syrup-coated slices visible on top. The person is out of the crop, and it is more appealing than the closed lids in ",
+  "cover_note": "Frame 25 shows open jars packed with candied jalapeño slices and syrup on a towel, with no text and no hands near the jars. The box starts below her apron and hands and frames the front row of jars pl",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -69,11 +69,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.13,
-      "right": 1.0,
-      "bottom": 0.86
+      "top": 0.1,
+      "right": 0.97,
+      "bottom": 0.8
     },
-    "notes": "Jars of sliced candied jalapeños fill the frame, with a person's torso in a blue shirt and clasped hands visible at the top, which the box excludes; no caption text."
+    "notes": "Jars of candied jalapeños sit on a towel-lined tray, with a person's blue-clothed torso partly visible behind them at the top, so the box starts below the jar rims."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

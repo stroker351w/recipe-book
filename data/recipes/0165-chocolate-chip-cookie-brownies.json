@@ -73,21 +73,22 @@
   "cover": "media/0165-chocolate-chip-cookie-brownies.jpg",
   "qr": "media/0165-chocolate-chip-cookie-brownies-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Appetizing, well-lit overhead shot of sliced chocolate chip cookie brownies with melty chocolate and flaky salt, in sharp focus with no people. The thin script caption across the upper middle overlaps",
+  "cover_score": 9,
+  "cover_note": "Frame 32 is a clean, text-free, people-free close-up of the finished cut brownies with melted chocolate and flaky salt, sharp and appetizing; it fills the frame, so a large portrait crop works well.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "chocolate chip cookie brownies 🍫🍪",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.19,
+      "top": 0.0,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Overhead shot of sliced chocolate chip cookie brownies topped with flaky salt, with a caption overlaid near the top and no people visible."
+    "notes": "Close-up of chocolate chip cookie brownie squares topped with melted chocolate and flaky salt, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -40,21 +40,22 @@
   "cover": "media/0168-bruschetta-and-ricotta-toast.jpg",
   "qr": "media/0168-bruschetta-and-ricotta-toast-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame: the finished bruschetta and ricotta toast is sharp, well lit and appetizing, shot top-down on a wooden board. It loses points for the caption overlay across the middle of the toast, which ",
+  "cover_score": 8,
+  "cover_note": "Frame 32 shows the finished toast, fully topped with ricotta, bruschetta and fresh basil. It has no title overlay and no hands. The box sits above the knife at the bottom, so the crop shows only food.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "BRUSCHETTA & RICOTTA TOAST",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.07,
+      "left": 0.03,
       "top": 0.0,
-      "right": 0.82,
+      "right": 0.9,
       "bottom": 1.0
     },
-    "notes": "The toast fills the frame, but a burned-in title caption runs across its middle (about 47–50% down), so any box covering the dish will also include the text."
+    "notes": "Close-up of ricotta toast topped with tomato bruschetta and basil ribbons on a wooden board, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

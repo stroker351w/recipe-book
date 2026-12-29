@@ -92,20 +92,21 @@
   "qr": "media/0170-tiramisu-oreo-brookie-bars-qr.svg",
   "cover_checked": "ok",
   "cover_score": 8,
-  "cover_note": "Sharp, well-lit close-up of the layered brookie bars showing cookie, Oreo, brownie and tiramisu cream layers with a chocolate drizzle. Very appetizing. The caption sits below the food, so the crop lea",
+  "cover_note": "Frame 32 is a close-up of a finished bar. The tiramisu cream, brownie, Oreo and cookie layers are all visible, with a chocolate drizzle on top. The title text and fork sit above the bar, so the crop s",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "taste amazing so",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.15,
+      "top": 0.05,
       "right": 1.0,
-      "bottom": 0.84
+      "bottom": 0.93
     },
-    "notes": "Close-up of layered tiramisu Oreo brookie bars drizzled with chocolate, with a subtitle caption burned in at the bottom."
+    "notes": "Close-up of a layered tiramisu Oreo brookie bar with chocolate drizzle and cocoa dusting, with only fork tines at the top edge and no people or text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

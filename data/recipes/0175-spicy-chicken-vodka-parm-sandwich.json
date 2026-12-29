@@ -81,8 +81,8 @@
   "cover": "media/0175-spicy-chicken-vodka-parm-sandwich.jpg",
   "qr": "media/0175-spicy-chicken-vodka-parm-sandwich-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Frame 12 shows a sharp, well-lit cross-section of the finished sandwich with its stacked chicken cutlets, melted mozzarella and the vodka sauce just starting to pour on. The sauce does not yet cover t",
+  "cover_score": 6,
+  "cover_note": "Frame 12 shows the cut cross-section of the chicken parm sandwich with stacked cutlets and vodka sauce being poured on. The crop sits above the caption, and the holding hand stays below the box. Only ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -90,12 +90,13 @@
     "caption_text": "I'm not a therapist but have you tried a giant spicy chicken vodka parm sammy with 6x chicken cutlets and extra vodka sauce?",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
+      "left": 0.0,
       "top": 0.0,
       "right": 1.0,
-      "bottom": 1.0
+      "bottom": 0.68
     },
-    "notes": "A hand holds a cut chicken vodka parm sandwich with a caption overlaid across the middle that cannot be fully excluded from the food box."
+    "notes": "A close-up of a chicken parm sandwich with vodka sauce being poured on it, overlaid with a clean burned-in caption across the lower third."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

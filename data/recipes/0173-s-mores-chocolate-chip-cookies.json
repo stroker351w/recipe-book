@@ -61,20 +61,21 @@
   "qr": "media/0173-s-mores-chocolate-chip-cookies-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Four finished s'mores cookies, shot top-down and well lit on parchment. The crop leaves out the blurred hand at the bottom. A faint 'How to make' text overlay crosses the top cookies, which lowers the",
+  "cover_note": "Frame 2 shows the finished s'mores cookies laid out on parchment with no people. The title text sits over the top row, so the box covers the middle and bottom cookies below it, keeping the crop food-o",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "HOW TO MAKE s'mores chocolate chip cookies",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.04,
+      "top": 0.0,
       "right": 0.99,
-      "bottom": 0.96
+      "bottom": 0.9
     },
-    "notes": "Four s'mores chocolate chip cookies on parchment with a semi-transparent overlaid title partly obscured by the top cookies, so text cannot be fully excluded from the box."
+    "notes": "Overhead shot of s'mores chocolate chip cookies with Hershey's pieces and marshmallow on parchment over a cooling rack, with no people and no caption text (the Hershey's lettering is on the chocolate itself)."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

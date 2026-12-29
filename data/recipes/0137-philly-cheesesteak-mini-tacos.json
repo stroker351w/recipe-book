@@ -53,21 +53,22 @@
   "cover": "media/0137-philly-cheesesteak-mini-tacos.jpg",
   "qr": "media/0137-philly-cheesesteak-mini-tacos-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Only frame; crispy cheesy mini tacos are well lit, in focus and appetizing, but a knife cuts across the middle and the title text overlay at the top plus the caption near the bottom overlap the food, ",
+  "cover_score": 8,
+  "cover_note": "Frame 32 is the only frame showing the finished tacos with crema, hot sauce and herbs and no burned-in title or caption. The tacos are well lit and in focus on the board. A hand holds one taco, which ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "500 calories | 56g of protein | 6 ingredients | LOW fat | 15 minutes\nIf you're craving something crispy, savory, and cheesy, but",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.03,
-      "top": 0.04,
+      "left": 0.0,
+      "top": 0.0,
       "right": 1.0,
-      "bottom": 0.83
+      "bottom": 1.0
     },
-    "notes": "Rows of crispy beef and cheese mini tacos sit on parchment with a knife across them; no people visible, but two burned-in captions overlap the food, so the box cannot fully exclude the bottom caption without cropping tacos."
+    "notes": "Close-up of crispy mini tacos with ground meat, cream sauce, hot sauce and cilantro, one held up by a hand with a ring and manicured nails; no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

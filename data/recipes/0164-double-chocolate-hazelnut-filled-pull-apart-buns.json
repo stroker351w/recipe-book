@@ -60,20 +60,21 @@
   "qr": "media/0164-double-chocolate-hazelnut-filled-pull-apart-buns-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Only frame available. It shows golden pull-apart buns studded with chocolate chips and dusted with powdered sugar, in sharp focus with appetizing texture. The falling sugar adds some haze at the top, ",
+  "cover_note": "Finished pull-apart buns dusted with powdered sugar, with one bun pulled away to reveal the chocolate-streaked interior. The shot is in focus and close up. The crop stops above the watermark and the f",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "chefburcinarda",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
       "top": 0.0,
       "right": 1.0,
-      "bottom": 0.92
+      "bottom": 1.0
     },
-    "notes": "Close-up of chocolate chip pull-apart buns being dusted with powdered sugar, with a username watermark at the bottom."
+    "notes": "Close-up of powdered-sugar-dusted chocolate chip pull-apart buns with a torn-open center, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

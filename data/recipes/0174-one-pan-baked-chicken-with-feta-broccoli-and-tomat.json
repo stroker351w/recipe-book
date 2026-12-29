@@ -53,7 +53,7 @@
   "qr": "media/0174-one-pan-baked-chicken-with-feta-broccoli-and-tomat-qr.svg",
   "cover_checked": "ok",
   "cover_score": 5,
-  "cover_note": "Frame 21 shows the finished bake fresh from the oven, with blistered tomatoes, roasted broccoli and golden chicken and feta. It is in focus and the whole dish is visible. The crop excludes the person'",
+  "cover_note": "Frame 21 is the only clear view of the finished bake: roasted chicken, blistered tomatoes, charred broccoli and melted feta, with the whole dish in view and no text. The tight box sits below her sweat",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -62,11 +62,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.68,
-      "right": 0.98,
+      "top": 0.61,
+      "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "A smiling woman in a blue cardigan holds a white baking dish of chicken, broccoli and roasted tomatoes; she is clearly visible above the dish, there is no burned-in text, and the box covers the full dish but still includes her oven mitts."
+    "notes": "A woman's torso in a light blue cardigan with oven mitts is prominently visible behind the white baking dish of chicken, broccoli and roasted tomatoes, so crop to the bottom portion."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

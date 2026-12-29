@@ -57,8 +57,8 @@
   "cover": "media/0162-quick-fermenting-50-starter-sourdough-boule-batard.jpg",
   "qr": "media/0162-quick-fermenting-50-starter-sourdough-boule-batard-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Only frame: a top-down view of a sliced sourdough boule on a wooden board, with a nicely open crumb and soft, even light. It is the finished bread, but the loaf is cut off at the left edge, there is a",
+  "cover_score": 6,
+  "cover_note": "Frame 31 is the only shot of the finished bread with no person in it. It is a close-up of the open crumb of the baked boule. The box covers the top half of the loaf, which keeps the centered 'Boule' c",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -67,11 +67,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.0,
-      "right": 1.0,
-      "bottom": 1.0
+      "top": 0.13,
+      "right": 0.96,
+      "bottom": 0.92
     },
-    "notes": "Close-up of a sliced sourdough boule's open crumb with more loaf at right; the 'Boule' caption sits over the center of the bread, so no box excludes it while still capturing the dish."
+    "notes": "Close-up of sliced sourdough boule showing open crumb on a wooden surface, with a 'Boule' caption at bottom right."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

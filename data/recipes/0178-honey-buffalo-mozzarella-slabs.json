@@ -65,20 +65,21 @@
   "qr": "media/0178-honey-buffalo-mozzarella-slabs-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 28 shows the finished honey buffalo mozzarella slabs stacked on a wooden board next to a bowl of ranch, sharp and evenly lit, with no text overlay over the food. Cropping to the board area remov",
+  "cover_note": "Frame 28 shows the finished honey buffalo mozzarella slabs stacked on a cutting board with no text overlay. The box sits below the people's torsos and covers the slabs plus some board, so the very top",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.11,
-      "top": 0.45,
-      "right": 0.99,
-      "bottom": 0.69
+      "left": 0.02,
+      "top": 0.1,
+      "right": 0.94,
+      "bottom": 0.5
     },
-    "notes": "Fried mozzarella slabs with a dip are the main subject, but two people's arms, torsos and clothing are visible above the food, and the sweatshirt letters are clothing print, not a caption."
+    "notes": "Four breaded, fried mozzarella slabs stacked in two piles on a wooden cutting board, with no people or burned-in text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }
