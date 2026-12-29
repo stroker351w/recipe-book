@@ -70,21 +70,22 @@
   "cover": "media/0201-sticky-black-forest-pudding-egg-free-and-dairy-fre.jpg",
   "qr": "media/0201-sticky-black-forest-pudding-egg-free-and-dairy-fre-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Only frame: an appetizing plated close-up of a sticky black forest pudding with a scoop of melting ice cream, sharp and well lit. A small caption overlays the lower part of the pudding and cannot be c",
+  "cover_score": 8,
+  "cover_note": "Frame 8 shows the finished pudding plated with vanilla ice cream and glossy chocolate sauce, sharp and well lit. The box stops above the caption line and left of the fingertip at the right edge, so th",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "this is my sticky Black forest pudding",
+    "caption_text": "and I haven't stopped thinking about it since I made it",
     "profanity": false,
     "dish_box": {
-      "left": 0.09,
-      "top": 0.01,
-      "right": 0.98,
-      "bottom": 0.7
+      "left": 0.0,
+      "top": 0.17,
+      "right": 0.99,
+      "bottom": 0.86
     },
-    "notes": "The caption overlaps the lower pudding, so the box is cropped above it, and the ice cream topping may not match the recipe's dairy-free label."
+    "notes": "A chocolate-sauced pudding topped with a scoop of pale yellow ice cream fills the frame, with no people visible; a subtitle near the bottom is excluded from the dish box, which cuts off a small strip of sauce and plate."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

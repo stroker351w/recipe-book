@@ -81,20 +81,21 @@
   "qr": "media/0203-crispy-garlic-parmesan-chicken-tenders-with-creamy-qr.svg",
   "cover_checked": "ok",
   "cover_score": 8,
-  "cover_note": "Only frame, but a strong one: an overhead shot of golden, crispy parmesan-dusted chicken tenders with fries and a creamy chili dipping sauce on a white scalloped plate. It is sharp, well lit and appet",
+  "cover_note": "Frame 0 shows the finished plate in sharp focus: golden tenders topped with parmesan and parsley, fries, and the chili dipping sauce. The crop starts below the burned-in title and skips the small bit ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "garlic parmesan chicken tenders",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.09,
+      "top": 0.0,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Close-up of parmesan-topped chicken tenders with fries and a pink dipping sauce, with a script caption at the top and no people visible."
+    "notes": "Close-up of breaded parmesan chicken tenders with fries and a dipping sauce, with no people or burned-in text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

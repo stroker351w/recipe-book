@@ -120,21 +120,22 @@
   "cover": "media/0186-crispy-chicken-parmesan-sandwich-with-creamy-tomat.jpg",
   "qr": "media/0186-crispy-chicken-parmesan-sandwich-with-creamy-tomat-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "The only frame, and a strong one: the cut sandwich halves show crispy chicken, creamy tomato sauce and vivid pesto, sharply focused and well lit. The tight crop leaves out the caption, the sleeve and ",
+  "cover_score": 8,
+  "cover_note": "The finished sandwich is in sharp focus, with crispy cutlet, mozzarella, tomato cream sauce and pesto clearly visible. The caption sits above the box, and only the hands holding the sandwich fall insi",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
+      "left": 0.08,
       "top": 0.0,
-      "right": 0.95,
-      "bottom": 0.99
+      "right": 0.93,
+      "bottom": 1.0
     },
-    "notes": "A cut chicken cutlet sandwich with tomato cream sauce and pesto is held up; the forearm and a light-blue sleeve show in the lower right, and the box cannot fully exclude them because they sit beside the sandwich."
+    "notes": "A crispy chicken parmesan sandwich with tomato sauce, mozzarella and pesto is held by hands over brown parchment, with no people or text otherwise visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

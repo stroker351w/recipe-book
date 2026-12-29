@@ -62,7 +62,7 @@
   "qr": "media/0221-one-pan-creamy-chicken-alfredo-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 2 shows the finished creamy chicken fettuccine in the pan, garnished with parsley, sharp and warmly lit, with no hand in view. Cropping to the pan cuts most of the overlay text, though the 'afte",
+  "cover_note": "Finished creamy chicken fettuccine alfredo garnished with parsley, shown in the pan in sharp focus with no hands. The crop sits between the 'dinner' title above and the 'after' caption below.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -71,11 +71,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.19,
+      "top": 0.26,
       "right": 1.0,
       "bottom": 0.75
     },
-    "notes": "A stainless skillet of creamy chicken fettuccine alfredo with herbs is the clear subject; the top caption is partly cropped, with '15min' inferred from the visible lower portion of the characters, and 'after' overlaps the lower area of the pan, so the box excludes the 'dinner' text but cannot fully exclude 'after' without cutting off food."
+    "notes": "A skillet of creamy chicken fettuccine Alfredo sits on a marble board with no people visible; the top caption is partly cut off and reads as \"15min\" (uncertain), and the box overlaps slightly with the \"after\" caption, so some cropping of text may be needed."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

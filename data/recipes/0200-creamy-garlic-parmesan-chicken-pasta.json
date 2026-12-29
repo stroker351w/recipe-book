@@ -79,21 +79,22 @@
   "cover": "media/0200-creamy-garlic-parmesan-chicken-pasta.jpg",
   "qr": "media/0200-creamy-garlic-parmesan-chicken-pasta-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Overhead shot of the finished creamy rigatoni with seared chicken in a skillet: well lit, sharp and appetizing. The pan runs off the left and right edges, and a small caption near the top sits inside ",
+  "cover_score": 8,
+  "cover_note": "Frame 1 shows the finished dish clearly with no hands or people: sliced golden chicken topped with creamy sauce over rigatoni in the pan. The box starts just below the burned-in title and covers the c",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "chicken pasta",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.05,
+      "top": 0.0,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Overhead shot of creamy rigatoni with sliced seared chicken in a pan; the caption at the top is partly cut off and only 'chicken pasta' is legible."
+    "notes": "Close-up of a pan of creamy rigatoni with sliced seared chicken breasts in a sauce, with no people or burned-in text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

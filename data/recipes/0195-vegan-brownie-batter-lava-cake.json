@@ -100,21 +100,22 @@
   "cover": "media/0195-vegan-brownie-batter-lava-cake.jpg",
   "qr": "media/0195-vegan-brownie-batter-lava-cake-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame: a tight, appetizing close-up of the molten chocolate lava cake with a gooey center and a fork. It is in focus and reasonably lit. The title text overlay near the top can't be cropped out w",
+  "cover_score": 7,
+  "cover_note": "Frame 25 shows the finished cake, glossy ganache inside a frosting rim with brownie chunks on top. It is in focus with no hands. The box starts below the title text and cuts out the background bowls a",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "Brownie Batter Lava Cake\nno dairy | no egg | vegan",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.3,
+      "top": 0.0,
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "Close-up of a molten chocolate lava cake with a fork, with a title caption across the upper portion and no people visible."
+    "notes": "Close-up of a chocolate cake with a glossy ganache center, brownie chunks, and a piped chocolate frosting rim, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

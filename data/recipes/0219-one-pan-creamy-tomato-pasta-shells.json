@@ -49,20 +49,21 @@
   "qr": "media/0219-one-pan-creamy-tomato-pasta-shells-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Plated serving bowl of creamy tomato shells on a festive plate with bread, plus the pan behind; well lit, in focus, no people. The 'Serve & Enjoy' caption overlaps the bowl and the candle is close by,",
+  "cover_note": "Overhead shot of the finished creamy tomato shells in a white pan, garnished with parsley, sharp and well lit. Cropping to the upper portion of the pan keeps out the 'SERVE & ENJOY' caption below. No ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "SERVE & ENJOY",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.2,
-      "top": 0.39,
-      "right": 0.88,
-      "bottom": 0.73
+      "left": 0.22,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 1.0
     },
-    "notes": "A bowl of creamy tomato pasta shells on a festive red plate with bread and a gold spoon; the box covers the bowl below the burned-in caption, so the top of the bowl is cropped out."
+    "notes": "Close-up of creamy tomato pasta shells with herbs in a white pan, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

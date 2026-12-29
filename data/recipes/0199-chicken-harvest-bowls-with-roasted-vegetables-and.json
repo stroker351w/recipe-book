@@ -68,7 +68,7 @@
   "qr": "media/0199-chicken-harvest-bowls-with-roasted-vegetables-and-qr.svg",
   "cover_checked": "ok",
   "cover_score": 4,
-  "cover_note": "Frame 29 is the only clear view of the finished harvest bowl, sitting on the counter with sweet potato, zucchini and chicken visible. The face stays outside the crop. The drawbacks are a fork and hand",
+  "cover_note": "Frame 29 is the only clear view of the finished harvest bowl, with roasted sweet potato, zucchini and chicken on grains, sitting on the counter. The box is drawn low and tight around the bowl to keep ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -76,12 +76,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.08,
+      "left": 0.05,
       "top": 0.5,
       "right": 0.98,
-      "bottom": 1.0
+      "bottom": 0.98
     },
-    "notes": "A bowl of roasted sweet potato, zucchini, and seasoned chicken is the main subject, but a person's torso, midriff, and sweatshirt are clearly visible behind it, and the box cannot fully exclude the person because the fork and hand overlap the bowl."
+    "notes": "A bowl of roasted sweet potato, cucumber, greens and chicken is the main subject, but the person's torso, exposed midriff, sweatshirt and sweatpants are clearly visible behind it, and the small print on the sweatshirt is clothing, not a caption."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

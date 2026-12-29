@@ -49,7 +49,7 @@
   "qr": "media/0218-one-pan-creamy-garlic-parmesan-pasta-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 29 shows the finished pasta plated in a white bowl. It is twirled neatly with parsley and cracked pepper, sharp and evenly lit, and no hand or grinder is in the shot. The main drawback is the ca",
+  "cover_note": "Frame 31 shows the finished, plated spaghetti nest in a white bowl, garnished with parmesan, pepper and parsley, and it is sharp and free of hands. The caption sits just above the pasta's top edge, so",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -57,12 +57,13 @@
     "caption_text": "pov: only 10 mins. to make lunch... one pot it is ✨",
     "profanity": false,
     "dish_box": {
-      "left": 0.07,
-      "top": 0.17,
-      "right": 0.95,
-      "bottom": 0.85
+      "left": 0.02,
+      "top": 0.12,
+      "right": 0.99,
+      "bottom": 0.86
     },
-    "notes": "A swirl of creamy spaghetti with herbs and black pepper sits in a white bowl, with a caption overlay at the top and no people visible."
+    "notes": "A twirled nest of spaghetti with herbs, black pepper and grated parmesan sits in a white bowl, with a non-profane caption burned in at the top."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

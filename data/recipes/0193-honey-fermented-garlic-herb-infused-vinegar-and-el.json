@@ -62,20 +62,21 @@
   "qr": "media/0193-honey-fermented-garlic-herb-infused-vinegar-and-el-qr.svg",
   "cover_checked": "ok",
   "cover_score": 4,
-  "cover_note": "Frame 3 shows the finished honey-fermented garlic jar sitting on the counter, sharp and well lit, and the caption is clear of it. Cropped tightly, the hand and face drop out and the golden garlic in a",
+  "cover_note": "Frame 9 gives a close, in-focus view of the finished honey-fermented garlic in its jar. The box starts below the caption and the face and stops short of the tattooed forearm on the right, so only the ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "counter",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.22,
-      "top": 0.3,
-      "right": 0.8,
-      "bottom": 0.9
+      "left": 0.03,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 0.88
     },
-    "notes": "A mason jar of garlic cloves in honey sits on a counter, with a burned-in caption reading 'counter' and only a fingertip visible at the left edge."
+    "notes": "A hand holds a glass jar of peeled garlic cloves submerged in honey, with no visible text or people beyond the hand."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

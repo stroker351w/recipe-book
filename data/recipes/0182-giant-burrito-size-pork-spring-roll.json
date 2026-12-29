@@ -64,8 +64,8 @@
   "cover": "media/0182-giant-burrito-size-pork-spring-roll.jpg",
   "qr": "media/0182-giant-burrito-size-pork-spring-roll-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Frame 30 shows the finished fried giant spring roll, cut in half to reveal the pork, shrimp and vegetable filling. It is in focus and well lit. Hands hold the halves, so some fingers stay in the crop,",
+  "cover_score": 6,
+  "cover_note": "Frame 31 shows the finished, golden fried giant spring roll on the cutting board, in focus. Cropping below the sauce bowl leaves the person and his hands out of the photo, and the frame has no burned-",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -73,12 +73,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
-      "top": 0.23,
-      "right": 0.99,
-      "bottom": 0.76
+      "left": 0.07,
+      "top": 0.12,
+      "right": 0.94,
+      "bottom": 0.78
     },
-    "notes": "Two halves of a giant cut spring roll showing pork, shrimp and vegetable filling are held up by hands, with a dark shirt/torso visible in the background and no caption text."
+    "notes": "A large fried spring roll sits on a cutting board in front of a bowl of red dipping sauce, and a blurry pinkish shape in the top-left corner looks like part of a person's hand in the background, so the box excludes it."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }
