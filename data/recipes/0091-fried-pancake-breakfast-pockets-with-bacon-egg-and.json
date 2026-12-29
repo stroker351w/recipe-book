@@ -50,20 +50,21 @@
   "qr": "media/0091-fried-pancake-breakfast-pockets-with-bacon-egg-and-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Only frame available. The finished fried pancake pockets, topped with egg, bacon and shredded cheese, sit on a white plate. They are sharp, well lit and golden. The person in camo is in the background",
+  "cover_note": "Finished pancake pockets filled with egg, bacon and cheese, drizzled with syrup, on a white plate, in focus. The crop starts below the apron and runs from the plate edge past the hands holding the pla",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.19,
-      "top": 0.06,
-      "right": 0.74,
-      "bottom": 0.77
+      "left": 0.22,
+      "top": 0.0,
+      "right": 0.95,
+      "bottom": 0.95
     },
-    "notes": "Fried pancake breakfast pockets with egg, bacon and shredded cheese sit in a metal holder on a white plate, with a person's camouflage-clothed torso visible blurred in the background at the top and no burned-in text."
+    "notes": "Golden fried pancake pockets filled with bacon, egg and shredded cheese sit in a metal holder on a white plate, with only fingers visible at the edges and no text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

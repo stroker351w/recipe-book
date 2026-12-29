@@ -66,21 +66,22 @@
   "cover": "media/0082-sourdough-discard-cinnamon-sticks-with-cream-chees.jpg",
   "qr": "media/0082-sourdough-discard-cinnamon-sticks-with-cream-chees-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame; finished glazed cinnamon sticks fill the frame, well lit and appetizing, but a large title text overlay sits across the middle of the dish and can't be cropped out, and the dish is cut off",
+  "cover_score": 8,
+  "cover_note": "Frame 30 shows the finished, glaze-drizzled cinnamon sticks on parchment, in sharp focus, with no caption overlay and no people. Frames 0–2 and 32 have the title text across the food, and frame 31 inc",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "SOUR DOUGH DISCARD CINNAMON STICKS",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.48,
+      "top": 0.06,
       "right": 1.0,
-      "bottom": 1.0
+      "bottom": 0.96
     },
-    "notes": "Close-up of glazed cinnamon sticks filling the frame with a burned-in title caption across the middle, so the box covers only the food below the text."
+    "notes": "Cinnamon sticks drizzled with cream cheese glaze on parchment paper fill the frame, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -51,21 +51,22 @@
   "cover": "media/0088-slow-simmered-garlic-tomato-sauce.jpg",
   "qr": "media/0088-slow-simmered-garlic-tomato-sauce-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame: finished tomato sauce in a clay pot, in focus with warm lighting and an appetizing glossy texture. A small 'oil' caption sits in the center, and the dark pot interior and dim light limit i",
+  "cover_score": 5,
+  "cover_note": "Frame 28 gives the clearest finished sauce: the clay pot full of thick tomato sauce sits at the table. Cropping to the lower-left pot keeps out the woman serving and the 'and' caption above. Frame 27'",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "oil",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.03,
-      "top": 0.3,
-      "right": 0.94,
-      "bottom": 0.78
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.93
     },
-    "notes": "A thick red tomato sauce in a black clay pot is the clear subject, with a small burned-in caption reading \"oil\" over the sauce that the box cannot exclude."
+    "notes": "A dark clay pot of thick tomato sauce is the main subject, with a bowl of fusilli being sauced in the background and no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

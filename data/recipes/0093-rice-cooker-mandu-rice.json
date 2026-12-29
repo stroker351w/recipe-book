@@ -49,7 +49,7 @@
   "qr": "media/0093-rice-cooker-mandu-rice-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 32 shows the plated mandu rice dome close up, sharp and well lit, with scallion garnish and no text overlay. After cropping to the plate, only the hands holding it remain at the edges. Frames 3 ",
+  "cover_note": "Frame 32 is the sharpest, closest shot of the finished mandu rice: a neat dome on a dark plate, garnished with green onion, with no caption text. The box hugs the rice and the plate centre. It stays b",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -57,12 +57,13 @@
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.18,
-      "top": 0.3,
-      "right": 0.87,
-      "bottom": 0.66
+      "left": 0.0,
+      "top": 0.16,
+      "right": 1.0,
+      "bottom": 0.78
     },
-    "notes": "A dome of mandu rice topped with scallions sits on a dark plate held by a child whose face and striped shirt are visible behind it, with no burned-in text."
+    "notes": "A dome of mandu rice with green onions is the main subject, but a child's lower face and striped shirt are visible behind the plate, so the crop must cut them out."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

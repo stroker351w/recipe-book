@@ -66,20 +66,21 @@
   "qr": "media/0085-classic-french-onion-soup-with-gruyere-crostini-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 0 shows the finished French onion soup up close, with melted Gruyere, toasted bread and parsley garnish. It is in focus and evenly lit, and the bowl is the largest and sharpest of any frame show",
+  "cover_note": "Frame 28 shows the finished French onion soup with a melted Gruyere crostini in a white crock on a wooden board, with no people or text. The bowl is cut off at the left edge. The served shots (frames ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.15,
-      "right": 1.0,
-      "bottom": 0.84
+      "top": 0.04,
+      "right": 0.9,
+      "bottom": 0.95
     },
-    "notes": "French onion soup in a white crock is the clear subject, but the person's neck, striped shirt torso and forearm are visible behind and around it, so no tight crop can fully exclude them."
+    "notes": "A white crock of French onion soup topped with a cheese-covered bread slice sits on a wooden board, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

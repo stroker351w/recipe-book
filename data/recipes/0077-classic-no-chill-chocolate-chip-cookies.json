@@ -57,21 +57,22 @@
   "cover": "media/0077-classic-no-chill-chocolate-chip-cookies.jpg",
   "qr": "media/0077-classic-no-chill-chocolate-chip-cookies-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Only frame, and a strong one: an overhead shot of freshly baked chocolate chip cookies with glossy melted chocolate and flaky salt on crinkled parchment. It is sharp, warmly lit and appetizing. The bo",
+  "cover_score": 8,
+  "cover_note": "Overhead shot of finished, golden chocolate chip cookies with melty chocolate and flaky salt on parchment, with no people. The title text sits in the upper quarter of the frame, so the crop starts bel",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "CHIP COOKIES",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.03,
-      "right": 0.94,
-      "bottom": 1.0
+      "top": 0.0,
+      "right": 0.99,
+      "bottom": 0.99
     },
-    "notes": "Five chocolate chip cookies on crinkled parchment with a partially cropped caption reading \"CHIP COOKIES\" at the top edge."
+    "notes": "Three chocolate chip cookies with flaky salt on crinkled parchment, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -74,21 +74,22 @@
   "cover": "media/0080-smoked-french-onion-meatloaf-with-gruyere-and-grav.jpg",
   "qr": "media/0080-smoked-french-onion-meatloaf-with-gruyere-and-grav-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Only frame available. It is an appetizing, well-lit close-up of the finished meatloaf, with melted Gruyère, caramelized onions, parsley and gravy, and it is mostly in focus. Points come off because th",
+  "cover_score": 8,
+  "cover_note": "Caption-free close-up of the finished meatloaf with melted Gruyère, caramelized onions, parsley and gravy pouring over it. It is well lit and in sharp focus, with no people in the crop; only part of t",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
-    "caption_text": "THIS IS",
+    "person_visible": false,
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.08,
+      "top": 0.14,
       "right": 1.0,
-      "bottom": 0.92
+      "bottom": 0.97
     },
-    "notes": "Meatloaf with Gruyère, caramelized onions and gravy being poured is the clear subject; a partial arm/skin is visible at the top-left corner and a partly faded caption reads \"THIS IS\" over the dish, so the box cannot fully exclude the caption."
+    "notes": "A meatloaf topped with melted cheese, caramelized onions and parsley sits in a metal pan while gravy is poured over it from a green pitcher, with no people or burned-in text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

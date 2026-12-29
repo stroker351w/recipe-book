@@ -71,8 +71,8 @@
   "cover": "media/0081-french-onion-sourdough-bread.jpg",
   "qr": "media/0081-french-onion-sourdough-bread-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 32 shows the whole baked loaf on a wooden board with no hands in shot. The golden crust and melted cheese over caramelized onions are in sharp focus and well lit, so it reads as a finished-dish ",
+  "cover_score": 6,
+  "cover_note": "Frame 32 shows the finished, baked French onion loaf on a board with no people. The burned-in title sits across the loaf's middle (about 46–51% of the height), so the crop is limited to the upper half",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -81,11 +81,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.07,
-      "right": 0.99,
-      "bottom": 0.96
+      "top": 0.3,
+      "right": 1.0,
+      "bottom": 0.72
     },
-    "notes": "A cheese-topped French onion sourdough loaf on a wooden board fills the frame, with a two-line caption overlaid across its middle, so no box around the bread can exclude the text."
+    "notes": "A cheese-topped French onion sourdough loaf sits on a wooden board with a two-line caption across its lower half, so the box stops above the text and leaves out the lower part of the loaf."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

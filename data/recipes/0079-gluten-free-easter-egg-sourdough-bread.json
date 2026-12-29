@@ -75,21 +75,22 @@
   "cover": "media/0079-gluten-free-easter-egg-sourdough-bread.jpg",
   "qr": "media/0079-gluten-free-easter-egg-sourdough-bread-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 8,
-  "cover_note": "The baked egg-shaped sourdough with its intricate bunny and flower scoring is sharp, well lit and clearly the subject. Hands hold it at the edges, but the sweater stays mostly out of the tight crop, g",
+  "cover_score": 7,
+  "cover_note": "Frame 26 shows the finished baked Easter-egg loaf up close with crisp bunny, flower and zigzag scoring and no on-screen text. The tight crop fills the frame with bread, leaving out most of the sweater",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
+      "left": 0.0,
       "top": 0.0,
-      "right": 0.99,
+      "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "An egg-shaped scored sourdough loaf with bunny and flower stencils fills the frame, held in two hands, with a cream knit sweater visible behind it at the top and left, so a person is shown and no text appears."
+    "notes": "An egg-shaped, flour-dusted sourdough loaf scored with bunnies, flowers and wavy lines fills the frame, held by hands at the edges, with no visible text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

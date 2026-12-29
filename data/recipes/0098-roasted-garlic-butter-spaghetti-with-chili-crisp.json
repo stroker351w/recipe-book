@@ -58,7 +58,7 @@
   "qr": "media/0098-roasted-garlic-butter-spaghetti-with-chili-crisp-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Frame 24 shows the finished spaghetti, topped with chili crisp and parmesan, filling the lower frame in a close, sharp shot. Cropped to the pan, it is the clearest finished-dish image. The crop is wid",
+  "cover_note": "Frame 24 shows the finished spaghetti with chili crisp and parmesan filling the pan across the full frame width, close up and in focus. The box hugs the pasta and stays below the pan rim, which keeps ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -69,9 +69,10 @@
       "left": 0.0,
       "top": 0.48,
       "right": 1.0,
-      "bottom": 0.97
+      "bottom": 0.82
     },
-    "notes": "Spaghetti with parmesan and chili crisp in a stainless pan is the main subject, but a man's lower face and grey hoodie (brand logo on clothing, not a caption) are visible behind it."
+    "notes": "A pan of spaghetti with chili crisp and grated cheese is the main subject, but a man's face and hoodie (with a 'Kith' clothing logo, not a caption) are clearly visible behind it."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

@@ -44,20 +44,21 @@
   "qr": "media/0075-strawberry-jam-jar-margarita-qr.svg",
   "cover_checked": "ok",
   "cover_score": 5,
-  "cover_note": "Only one frame is available. It shows the finished strawberry jam margarita, close up and well lit, with a salt-and-lime rim and ice. The crop can't avoid the large caption across the lower glass, and",
+  "cover_note": "Frame 19 is a close-up of the finished jam-jar margarita, with a salted lime rim and ice in pink liquid. The crop stays above the main caption and right of the side caption. The pink sweater may show ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
-    "caption_text": "CAN ALREADY TELL\nPOV: You make a “jar-garita” with a jelly jar 🫙🍋‍🟩🍹",
+    "person_visible": false,
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.24,
+      "left": 0.0,
       "top": 0.0,
-      "right": 0.92,
-      "bottom": 0.73
+      "right": 0.97,
+      "bottom": 1.0
     },
-    "notes": "A pink margarita in a salt-rimmed jelly jar fills the frame, with a partly visible arm or body at the far left edge and caption text overlaid on the lower part of the jar."
+    "notes": "Close-up of a pink strawberry margarita with ice in a jam jar with a salt-and-lime rim, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

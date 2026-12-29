@@ -70,21 +70,22 @@
   "cover": "media/0101-backyard-discada-mexican-mixed-meat-plow-disc-stew.jpg",
   "qr": "media/0101-backyard-discada-mexican-mixed-meat-plow-disc-stew-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Frame 26 shows the finished, juicy discada simmering in the plow disc from overhead. It is in focus and well lit, and no faces are visible. A spatula, a hand and a caption sit low in the frame, and th",
+  "cover_score": 6,
+  "cover_note": "Frame 26 shows the finished, saucy discada simmering in the plow disc. It has no caption, and the only person in view is a small hand at the right edge, which the crop excludes. Steam softens the imag",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "You want it to be juicy.",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.0,
-      "right": 1.0,
-      "bottom": 0.79
+      "top": 0.1,
+      "right": 0.99,
+      "bottom": 0.96
     },
-    "notes": "Diced mixed meat and peppers simmering in a saucy disc with a slotted spatula, captioned 'You want it to be juicy.' with no people visible."
+    "notes": "Steaming diced meat stew cooking in a large disc with a slotted spatula, no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

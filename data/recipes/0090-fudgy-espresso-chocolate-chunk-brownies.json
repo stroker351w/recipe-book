@@ -62,20 +62,21 @@
   "qr": "media/0090-fudgy-espresso-chocolate-chunk-brownies-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Only frame: a close, well-lit, in-focus shot of a fudgy brownie with glossy melted chocolate chunks. It is appetizing. The brownie is held up by hands with dark nail polish, so fingers will intrude at",
+  "cover_note": "Frame 0 shows the finished, baked brownie slab from overhead, in sharp focus, with glossy crackly top and melted chocolate chunks. The crop sits below the 'fudgey brownies' caption and to the right of",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "fudgey brownies",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.09,
-      "right": 0.94,
-      "bottom": 0.8
+      "top": 0.0,
+      "right": 0.98,
+      "bottom": 1.0
     },
-    "notes": "A close-up of a chocolate chunk brownie held by two hands with dark nail polish (hands don't count as a person), with a clean 'fudgey brownies' caption at the top."
+    "notes": "Overhead close-up of a pan of chocolate chunk brownies cut down the middle, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }
