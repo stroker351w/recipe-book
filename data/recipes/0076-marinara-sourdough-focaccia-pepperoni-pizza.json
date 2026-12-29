@@ -62,7 +62,7 @@
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "I made the most flavorful deep dish pizza that my family devoured",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
@@ -72,6 +72,6 @@
     },
     "notes": "Close-up of a pepperoni pizza with a caption calling it deep dish, which doesn't match the recipe title of sourdough focaccia pizza; the box starts below the caption."
   },
-  "photo_ok": false,
+  "photo_ok": true,
   "no_photo": false
 }

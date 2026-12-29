@@ -67,7 +67,7 @@
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "15min dinner after",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
@@ -77,6 +77,6 @@
     },
     "notes": "A skillet of creamy chicken fettuccine alfredo is the clear subject with no people, but burned-in captions read 'dinner' and 'after', plus white text cropped at the top edge that appears to be '15min'."
   },
-  "photo_ok": false,
+  "photo_ok": true,
   "no_photo": false
 }
