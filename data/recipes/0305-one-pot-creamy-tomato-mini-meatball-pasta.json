@@ -64,21 +64,22 @@
   "cover": "media/0305-one-pot-creamy-tomato-mini-meatball-pasta.jpg",
   "qr": "media/0305-one-pot-creamy-tomato-mini-meatball-pasta-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 7 shows the finished pasta plated in a speckled bowl with a basil garnish and cracked pepper. It is in sharp focus and warmly lit, with no hands or faces in the shot. The one drawback is the 'on",
+  "cover_score": 6,
+  "cover_note": "The plated shots (frames 5–8) have the title overlay sitting right over the dish, so they can't be cropped cleanly. Frame 31 shows the finished creamy tomato pasta and meatballs in the pot, in focus, ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "one pot Creamy Tomato Mini Meatball Pasta",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.03,
+      "left": 0.0,
       "top": 0.0,
-      "right": 0.98,
-      "bottom": 0.86
+      "right": 1.0,
+      "bottom": 1.0
     },
-    "notes": "A close-up of creamy tomato pasta with mini meatballs, basil and a spoon, with the title caption overlaid in the center, so the caption cannot be fully excluded from the dish box."
+    "notes": "Overhead shot of a skillet of creamy tomato pasta shells with mini meatballs and a wooden spoon, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

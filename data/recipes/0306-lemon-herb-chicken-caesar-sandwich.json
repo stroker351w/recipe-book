@@ -112,20 +112,21 @@
   "qr": "media/0306-lemon-herb-chicken-caesar-sandwich-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "Frame 8 shows the finished sandwich cut in half, revealing the juicy chicken cutlet, creamy Caesar dressing, lettuce and toasted bread. It is sharp, evenly lit and appetizing, and the crop sits below ",
+  "cover_note": "Frame 9 shows a cross-section of the finished sandwich with juicy chicken, Caesar slaw and toasted bread. The crop starts below the title text and stops above the sleeve. Only the hands holding the fo",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "lemon & herb chicken caesar sandwich",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
       "top": 0.1,
-      "right": 1.0,
-      "bottom": 0.91
+      "right": 0.99,
+      "bottom": 0.93
     },
-    "notes": "Two halves of a chicken caesar sandwich are held up by hands, with a light blue shirt cuff visible at the bottom and a partly cropped caption at the top; the box crops out the caption but cannot fully exclude the hands, which overlap the sandwich."
+    "notes": "Hands hold two halves of a chicken caesar sandwich; the top caption line is partly cut off and reads as \"lemon & herb\", with a small sleeve edge visible at the bottom."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

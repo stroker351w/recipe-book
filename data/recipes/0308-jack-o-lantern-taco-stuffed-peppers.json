@@ -54,21 +54,22 @@
   "cover": "media/0308-jack-o-lantern-taco-stuffed-peppers.jpg",
   "qr": "media/0308-jack-o-lantern-taco-stuffed-peppers-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Frame 28 shows the finished jack-o'-lantern stuffed pepper plated on rice with avocado and the pepper lid. The cheese is melted and golden, the shot is in focus and well lit, and no fork blocks the di",
+  "cover_score": 8,
+  "cover_note": "The finished jack-o'-lantern stuffed pepper is plated on rice with avocado and a roasted pepper, and topped with sour cream. This frame has no caption overlay, and the hand holding the fork sits at th",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "spooky fall dinner",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.18,
-      "top": 0.34,
-      "right": 0.88,
-      "bottom": 0.9
+      "left": 0.0,
+      "top": 0.0,
+      "right": 1.0,
+      "bottom": 0.92
     },
-    "notes": "A jack-o'-lantern carved stuffed orange pepper with melted cheese sits on white rice in a white bowl, with only fingers touching an avocado slice at left and a clean caption at top."
+    "notes": "A jack-o'-lantern carved orange stuffed pepper with taco filling, sour cream, cheese, rice, avocado and a pepper lid sits in a white bowl, with a fork lifting cheesy filling at top and no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }
