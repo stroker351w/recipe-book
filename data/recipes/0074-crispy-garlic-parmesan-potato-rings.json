@@ -66,21 +66,22 @@
   "cover": "media/0074-crispy-garlic-parmesan-potato-rings.jpg",
   "qr": "media/0074-crispy-garlic-parmesan-potato-rings-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame. The golden potato rings topped with parmesan and herbs, served in a dish, are the actual recipe and are sharp and appetizing at the top of the frame. The foreground dip bowl is out of focu",
+  "cover_score": 9,
+  "cover_note": "Frame 32 is a clean, in-focus close-up of the finished potato rings topped with parmesan and parsley. It has no hands, people or text, so the whole frame of food can be used for a sharp, appetizing cr",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "garlic parm potato rings 🥔",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
       "top": 0.0,
       "right": 1.0,
-      "bottom": 0.6
+      "bottom": 1.0
     },
-    "notes": "Close-up of fried potato rings topped with grated parmesan and herbs in a white dish, with a creamy chive dip in the foreground and a caption overlaid just above the dip."
+    "notes": "Close-up of golden fried potato rings topped with shredded parmesan and herbs, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

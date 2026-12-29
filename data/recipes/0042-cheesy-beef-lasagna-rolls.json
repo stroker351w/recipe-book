@@ -56,20 +56,21 @@
   "qr": "media/0042-cheesy-beef-lasagna-rolls-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "The finished rolls are the clear subject: golden, bubbly cheese with fresh herb garnish, in sharp focus and well lit. The parchment and air-fryer basket setting is a little casual. There is a small 'c",
+  "cover_note": "Frame 32 has no burned-in text and shows the finished cheesy rolls up close, with one pulled apart to reveal the beef filling. The only people in it are hands holding the food, which is allowed. The c",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "cookbook",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.01,
+      "left": 0.05,
       "top": 0.0,
       "right": 1.0,
-      "bottom": 0.99
+      "bottom": 1.0
     },
-    "notes": "Baked cheesy rolls with parsley on parchment fill the frame; a small 'cookbook' watermark overlays the food center, so the box cannot fully exclude it, and the dish looks like cheesy breadsticks rather than clearly beef lasagna rolls."
+    "notes": "Close-up of cheesy beef-filled rolls being pulled apart by manicured fingers, with no burned-in text or other body parts visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

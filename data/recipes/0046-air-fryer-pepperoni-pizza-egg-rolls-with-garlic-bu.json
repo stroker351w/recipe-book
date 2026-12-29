@@ -56,20 +56,21 @@
   "qr": "media/0046-air-fryer-pepperoni-pizza-egg-rolls-with-garlic-bu-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Only frame available. It shows the finished egg rolls in a parchment-lined fry basket with a ramekin of marinara on a wooden board. The light is clean and bright, and the dish is clearly the subject. ",
+  "cover_note": "Frame 31 is the only clear shot of the finished, air-fried egg rolls with no caption: they sit in a paper-lined basket with a bowl of marinara. The crop's right edge stays left of the hand at the top-",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.14,
       "top": 0.0,
-      "right": 0.84,
+      "right": 0.99,
       "bottom": 1.0
     },
-    "notes": "Golden egg rolls in a paper-lined wire basket with a ramekin of red dipping sauce; a blurred pinkish shape at the top-right corner looks like part of a person's arm, so it is flagged and kept out of the box as much as possible, and no text appears."
+    "notes": "Golden egg rolls in a parchment-lined wire basket with a ramekin of red dipping sauce on a wooden board, with no text and no people visible apart from a small pinkish blur at the top right edge."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -65,20 +65,21 @@
   "qr": "media/0069-italian-chocolate-salami-with-whiskey-cherries-haz-qr.svg",
   "cover_checked": "ok",
   "cover_score": 6,
-  "cover_note": "Only frame available. It shows a clear, appetizing cross-section of the chocolate salami, with hazelnuts, pistachios and cherries visible. The slices are held in floury hands, which cannot be fully cr",
+  "cover_note": "Frame 31 is the only frame showing the finished, sliced chocolate salami with its nutty mosaic cut faces, and it has no caption. The box sits below the table edge, keeping out the cook's torso and his",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": true,
-    "caption_text": "Instead it's a MOSAIC of beautiful chocolate nuts",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.23,
-      "right": 0.98,
-      "bottom": 0.76
+      "left": 0.07,
+      "top": 0.14,
+      "right": 0.9,
+      "bottom": 0.66
     },
-    "notes": "Two halves of chocolate salami with hazelnuts and pistachios are held up by hands, with a person's dark-clothed torso visible behind them and a yellow caption burned in near the bottom; the first letter of the caption is cut off at the left edge."
+    "notes": "Two cut chocolate salami logs dusted with powdered sugar sit on a wooden board, with a person's torso in a grey shirt visible at the top of the frame and no burned-in text."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

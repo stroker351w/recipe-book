@@ -84,8 +84,8 @@
   "cover": "media/0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp.jpg",
   "qr": "media/0073-steak-bacon-and-mac-and-cheese-sandwich-with-crisp-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 5,
-  "cover_note": "Only frame available. The open-faced sandwich of sliced steak, bacon and mac and cheese on a brioche bun is sharp, well lit and appetizing on a wooden board. It is still mid-assembly, though: there is",
+  "cover_score": 7,
+  "cover_note": "Frame 24 is a close-up of the assembled open sandwich: grilled bread, mac and cheese, sliced medium-rare steak and crispy bacon on a wooden board. Starting the box just below the hands and torso at th",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -94,11 +94,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.17,
+      "top": 0.07,
       "right": 1.0,
-      "bottom": 0.84
+      "bottom": 0.86
     },
-    "notes": "A loaded steak, bacon and mac-and-cheese sandwich on a wooden board is the main subject, but the person's torso in a light shirt and an arm are visible in the top-left and top-center behind the hands, and there is no burned-in text."
+    "notes": "A loaded sandwich of mac and cheese, sliced steak and bacon on a toasted bun sits on a wooden board; a person's torso and clothing are visible at the upper left beyond the hands, and there is no burned-in text."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

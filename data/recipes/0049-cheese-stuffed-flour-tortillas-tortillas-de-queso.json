@@ -50,12 +50,12 @@
   "cover": "media/0049-cheese-stuffed-flour-tortillas-tortillas-de-queso.jpg",
   "qr": "media/0049-cheese-stuffed-flour-tortillas-tortillas-de-queso-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 4,
-  "cover_note": "Only frame available. A man's face dominates the upper half and a hand holds a cheese-pulling tortilla. The plated steak, beans, rice and avocado at the bottom is appetizing and well lit. However, the",
+  "cover_score": 6,
+  "cover_note": "Close-up of a stack of freshly cooked, char-spotted flour tortillas, the finished tortillas for this recipe. There is no face or text in this crop, and only a fingertip appears at the edge. Frame 27 s",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
@@ -64,7 +64,8 @@
       "right": 1.0,
       "bottom": 1.0
     },
-    "notes": "A plate of carne asada, beans, rice and avocado is shown with a large flour tortilla held above it, but a person in a plaid shirt is visible behind the tortilla, so no clean crop can exclude them; the background signs reading 'UCK' and 'MESA DE M' are props rather than captions, and nothing shows the cheese stuffing named in the recipe."
+    "notes": "Stacked flour tortillas with charred spots are the main subject, a fingertip is visible at the top-left holding one, and a skillet with meat sits in the background; no visible cheese filling or text."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -79,21 +79,22 @@
   "cover": "media/0045-crispy-fried-burrata-in-creamy-tomato-sauce.jpg",
   "qr": "media/0045-crispy-fried-burrata-in-creamy-tomato-sauce-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "The finished dish is the clear subject: a bowl of tomato sauce topped with golden fried burrata, grated cheese and basil, sharp and well lit. The main drawback is the text overlay 'my reaction to maki",
+  "cover_score": 6,
+  "cover_note": "Frame 0 shows the finished plated dish with no people. The caption sits mid-frame, so the crop stays above it. That area shows the rear bowl's whole golden fried burrata in tomato cream sauce with bas",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "my reaction to making ✨FRIED BURRATA✨",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
       "top": 0.0,
       "right": 1.0,
-      "bottom": 1.0
+      "bottom": 0.97
     },
-    "notes": "A bowl of creamy tomato sauce with crispy fried burrata, parmesan, basil and chili crisp fills the frame; a caption sits in the middle of the dish, so no box can exclude it, and the box is set to the full frame."
+    "notes": "Two bowls of creamy tomato sauce topped with crispy fried burrata, parmesan, basil and chili flakes; no people visible, and only a tiny illegible text fragment appears at the bottom edge, which the box excludes."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

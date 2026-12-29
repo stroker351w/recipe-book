@@ -62,20 +62,21 @@
   "qr": "media/0048-brown-butter-sourdough-chocolate-chip-cookies-qr.svg",
   "cover_checked": "ok",
   "cover_score": 8,
-  "cover_note": "A close-up of stacked, broken chocolate chip cookies with glossy melted chocolate and flaky salt. The shot is sharp, warmly lit and very appetizing. The title text sits above the cookies, so cropping ",
+  "cover_note": "Frame 0 shows the finished cookies, golden and studded with chocolate chips, laid on parchment in sharp focus with no people. The box starts below the burned-in title, so the crop shows only cookies.",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "CHOCOLATE CHIP COOKIES",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.03,
+      "top": 0.0,
       "right": 1.0,
-      "bottom": 0.88
+      "bottom": 1.0
     },
-    "notes": "A stack of broken chocolate chip cookies with melted chocolate and flaky salt, with a partially cropped title caption at the top."
+    "notes": "Five chocolate chip cookies on crinkled parchment paper fill the frame, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

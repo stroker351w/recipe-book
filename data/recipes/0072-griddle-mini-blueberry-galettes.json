@@ -63,21 +63,22 @@
   "cover": "media/0072-griddle-mini-blueberry-galettes.jpg",
   "qr": "media/0072-griddle-mini-blueberry-galettes-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Plated galette topped with ice cream, sunlit and appetizing, with the sheet pan of galettes behind it. A large title overlay crosses the middle of the dish and can't be cropped out. A fork intrudes on",
+  "cover_score": 7,
+  "cover_note": "Frame 31 shows a whole finished galette dusted with powdered sugar, in focus and in sunlight on parchment. The box sits above the burned-in title and contains no people. The ice-cream frames have the ",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "BLACKSTONE GRIDDLE MINI BLUEBERRY GALETTES",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.14,
-      "top": 0.12,
-      "right": 1.0,
-      "bottom": 0.63
+      "left": 0.06,
+      "top": 0.07,
+      "right": 0.91,
+      "bottom": 0.74
     },
-    "notes": "A mini blueberry galette topped with ice cream sits on a white scalloped plate with a fork, overlaid by a title caption across the middle that the box cannot fully exclude without cutting the dish."
+    "notes": "A golden mini blueberry galette sits on parchment with partial galettes at the lower corners, and no people or text are visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

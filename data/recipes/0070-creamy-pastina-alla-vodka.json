@@ -57,20 +57,21 @@
   "qr": "media/0070-creamy-pastina-alla-vodka-qr.svg",
   "cover_checked": "ok",
   "cover_score": 7,
-  "cover_note": "The plated pastina alla vodka is the clear subject, in sharp focus and well lit, with a basil garnish, grated parmesan and an appetizing spoonful lifted in the foreground. Points come off for the smal",
+  "cover_note": "Frame 3 has no caption overlay and no people. It shows a sharp, glossy spoonful of creamy pastina alla vodka topped with parmesan, held over the plated dish. The crop keeps the spoon and the bowl of f",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "vodka.",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.0,
+      "top": 0.04,
       "right": 1.0,
-      "bottom": 0.77
+      "bottom": 0.95
     },
-    "notes": "Close-up of creamy orange pastina alla vodka with basil and grated cheese, a spoonful lifted above the plate, and a burned-in caption reading 'vodka.' near the bottom center that the box cannot fully exclude."
+    "notes": "Close-up of a spoonful of creamy orange pastina held over a bowl of the same dish, with no people or burned-in text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -77,21 +77,22 @@
   "cover": "media/0054-gluten-free-vegan-sourdough-apple-fritter-doughnut.jpg",
   "qr": "media/0054-gluten-free-vegan-sourdough-apple-fritter-doughnut-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Only frame available. Glazed apple fritters look finished and appetizing, well lit and in focus on parchment. Hands holding the center fritter and a sweater-clad torso intrude, though cropping to the ",
+  "cover_score": 7,
+  "cover_note": "Close-up of a torn, glazed apple fritter doughnut showing the fluffy crumb and apple chunks, with more fritters on the marble behind; no text and no clothing, and only fingertips holding the food appe",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
-    "person_visible": true,
+    "person_visible": false,
     "caption_text": "",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.22,
-      "right": 1.0,
-      "bottom": 0.8
+      "left": 0.12,
+      "top": 0.26,
+      "right": 0.95,
+      "bottom": 1.0
     },
-    "notes": "Glazed apple fritters on parchment are the main subject, but a person's torso in a cream knit sweater is visible at the top behind the hands, and no burned-in text appears."
+    "notes": "Close-up of a torn-open apple fritter doughnut held in hands, with more fritters blurred in the background and no visible text or people beyond the hands."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }

@@ -57,8 +57,8 @@
   "cover": "media/0060-brown-butter-chocolate-chunk-cookies.jpg",
   "qr": "media/0060-brown-butter-chocolate-chunk-cookies-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 6,
-  "cover_note": "Close-up of a freshly baked chocolate chunk cookie with melted chocolate on parchment, well lit and appetizing. A caption overlay sits across the middle of the cookie and cannot be cropped out, and th",
+  "cover_score": 7,
+  "cover_note": "A close-up of a finished brown butter cookie with a glossy melted chocolate pool. It is in sharp focus on parchment and no person is visible. The box stops just above the burned-in caption, so the low",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -67,11 +67,12 @@
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.0,
+      "top": 0.32,
       "right": 1.0,
-      "bottom": 0.86
+      "bottom": 0.73
     },
-    "notes": "A close-up of a chocolate chunk cookie on parchment with a yellow burned-in caption across the middle; no person is visible, and because the caption sits over the cookie, the dish box cannot fully exclude the text."
+    "notes": "Close-up of a chocolate chunk cookie on parchment with a burned-in caption across its lower portion; the box stops above the caption, so it cuts off the bottom of the cookie."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

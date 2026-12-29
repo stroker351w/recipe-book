@@ -48,7 +48,7 @@
   "qr": "media/0065-griddle-french-toast-and-bacon-qr.svg",
   "cover_checked": "ok",
   "cover_score": 3,
-  "cover_note": "No plated dish appears anywhere in the video. Frame 19 is the best of what's available: the finished French toast stacked on the warming rack and the cooked bacon on the griddle, with no person or han",
+  "cover_note": "The later frames show cooked bacon and golden French toast on the griddle with no people visible. The caption sits right on top of the food in every frame, so the crop has to start just below the text",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
@@ -56,12 +56,13 @@
     "caption_text": "this and spending the day relaxing by the pool",
     "profanity": false,
     "dish_box": {
-      "left": 0.0,
-      "top": 0.52,
-      "right": 0.97,
-      "bottom": 0.65
+      "left": 0.03,
+      "top": 0.3,
+      "right": 0.99,
+      "bottom": 0.52
     },
-    "notes": "Bacon on a griddle and French toast on a warming rack by a pool; a caption overlaps the top of the food, so the box is cropped to exclude it and cuts off the upper edge of the toast."
+    "notes": "Bacon on a flat-top griddle and French toast on a warming rack by a pool, with a caption overlapping the food area; no people visible."
   },
-  "photo_ok": false
+  "photo_ok": false,
+  "no_photo": false
 }

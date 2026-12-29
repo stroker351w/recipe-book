@@ -60,21 +60,22 @@
   "cover": "media/0050-chicken-milanese-burrata-salad.jpg",
   "qr": "media/0050-chicken-milanese-burrata-salad-qr.svg",
   "cover_checked": "ok",
-  "cover_score": 7,
-  "cover_note": "Plated chicken milanese burrata salad is the clear subject, well lit and appetizing with balsamic drizzle. Caption text sits just above the bowl and the balsamic stream crosses the frame, and the seco",
+  "cover_score": 9,
+  "cover_note": "Frame 32 is a clean, professionally styled overhead shot of the finished salad. It has no caption text and no people. The lower bowl, with sliced breaded chicken, burrata, tomatoes, arugula and a bals",
   "cover_cropped": true,
   "photo_audit": {
     "food_visible": true,
     "person_visible": false,
-    "caption_text": "chicken milanese burrata salad",
+    "caption_text": "",
     "profanity": false,
     "dish_box": {
       "left": 0.0,
-      "top": 0.22,
+      "top": 0.07,
       "right": 1.0,
-      "bottom": 0.83
+      "bottom": 0.96
     },
-    "notes": "A bowl of breaded chicken Milanese on arugula with cherry tomatoes, burrata and balsamic glaze, with a second bowl in the background and a caption overlaid near the top."
+    "notes": "Overhead shot of a chicken Milanese burrata salad with arugula, cherry tomatoes and balsamic glaze in a ceramic bowl, with no people or text visible."
   },
-  "photo_ok": false
+  "photo_ok": true,
+  "no_photo": false
 }
